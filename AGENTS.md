@@ -4,7 +4,7 @@
 
 ## Files
 
-- [keywords.md](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/keywords.md): start here. 692 keywords, each with up to 3 IDs
+- [keywords.md](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/keywords.md): start here. 692 keywords, each with up to 3 IDs and their colors
 - [emojis.jsonl](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.jsonl): every emoji, one per line. Best for text search
 - [emojis.json](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.json): the same data grouped by pack
 - [emojis.csv](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.csv): the same data as a table
@@ -12,11 +12,12 @@
 
 One line of emojis.jsonl:
 
-{"id": "5456140674028019486", "emoji": "⚡️", "keyword": "high voltage sign", "animated": true, "pack": "NewsEmoji"}
+{"id": "5456140674028019486", "emoji": "⚡️", "keyword": "high voltage sign", "colors": ["yellow", "orange"], "animated": true, "pack": "NewsEmoji"}
 
 - id: the custom emoji ID, always a string
 - emoji: the standard emoji linked to it, used as the fallback
 - keyword: the Unicode name of that standard emoji, in English
+- colors: the main colors of the artwork, measured from its picture. Empty if the first frame is blank
 - animated: true or false
 - pack: the pack name. Its Telegram link is https://t.me/addemoji/PACK_NAME
 
@@ -24,7 +25,56 @@ One line of emojis.jsonl:
 
 1. Turn the request into a simple English word, such as fire, crown, heart or money.
 2. Look for that word in keywords.md and take an ID from its row.
-3. For more choices, or for a matching look, search emojis.jsonl and take IDs from the same pack.
+3. For a color, search emojis.jsonl for the word and the color together, such as a crown with "blue". Gold artwork is often listed as orange or yellow.
+4. For icons that match each other, choose one pack by its style below and take every ID from it.
+
+## See the artwork
+
+You can look at the real pictures before you choose. With a bot token in the BOT_TOKEN environment variable, run:
+
+    python tools/preview.py crown --color gold
+
+It downloads the matching pictures from Telegram and saves them in previews/ with a numbered sheet.png. Open sheet.png to compare them. Never ask the user to paste the token in chat, and never commit previews/ or the token.
+
+## Pack styles
+
+- NewsEmoji (100): glossy colorful news icons, thick outlines
+- PlushPepes (85): cartoon plush frogs in many colors
+- Tag_store_top_1_by_fStikBot (47): black and white glossy objects and icons
+- GiftNews_icons (139): white symbols on rounded colored app tiles
+- bfla9pWACCDBDCBCACG_by_e4zybot (91): glossy colorful news icons, thick outlines
+- ucuccVip (130): mixed set: badges, letters, flags, status dots
+- PortalsPepesGold (60): cartoon frogs and characters in small scenes
+- Emoji_iRaQsTore_by_fStikBot (198): mixed set: arrows, crowns, payment logos, photos
+- aMkmACAJAHCBFFCACG_by_e4zybot (18): marketplace logos as icons, ribbons and shields
+- cwdinfo_aemoji (118): crypto and service logos, badges, orange digits
+- ComEmoji (72): flat round crypto and app logos
+- Ahmedabd23 (69): mixed logos: clubs, brands, cartoons
+- TonZnatokEmoji2 (189): blue cartoon frogs, stars and channel icons
+- kockrlandemojipack (200): green meme frogs, hand drawn
+- iqthon (200): Arabic and English names in decorated lettering
+- DMJTGStarsEmoji (36): golden stars, coins and star rewards
+- Patriot_Pack (199): mixed set: hearts, animals, faces, memes, brands
+- LoadingEmoji (108): loading spinners, dots and progress rings
+- DecorationEmojiPack (200): decorations: arrows, neon signs, social icons
+- Dollar_by_mf3bot (15): black shadow character with green eyes
+- business_emojis (150): flat business and shop illustrations
+- BirthdayCollection (60): birthday candles, cakes, balloons and gifts
+- opbrww (130): Arabic labels in gold and neon, game items
+- Ora_store (16): payment method logos on tiles
+- AlaaFadel (196): mixed set: coins, app icons, fruits, fire letters
+- ajdjaiuxsux_by_fStikBot (16): black horned cat in different glow colors
+- zeno78679977_by_fStikBot (200): soft pink and gothic decorations, angels, photos
+- SPermStatus (197): verified badges and stars in many colors
+- gifts_emoji_by_stickerparsebot (162): shiny 3D gift objects: teddy bears, helmets, rings
+- iartash (126): dark objects, bears, memes and photos
+- Edited_Emojis (68): edited classic yellow smileys and planets
+- zakarowich (44): light blue icons, digits and smileys
+- Tyler_Emojis (74): black and yellow marketplace items and characters
+- RansomNote (80): cut-out paper letters, digits and signs
+- CenterOfEmoji22890889 (149): mixed set: stars, badges, status icons
+- FestiveFontEmoji (60): gold balloon letters, digits and signs
+- IconsInTg (201): thin light blue outline interface icons
 
 ## How to use an ID
 
@@ -40,5 +90,5 @@ Button:
 
 - Use only IDs found in these files. Never make up or change an ID.
 - Keep IDs as strings. They are larger than JavaScript's safe integers.
-- The keyword describes the linked standard emoji. The artwork can look different, so tell the user to check it at the pack link.
+- The keyword describes the linked standard emoji. The artwork can look different, so check it with tools/preview.py or tell the user to check it at the pack link.
 - The bot can send custom emoji if its owner has Telegram Premium.
