@@ -4,167 +4,233 @@
 
 See them in Telegram: https://t.me/addemoji/gifts_emoji_by_stickerparsebot
 
-| # | Emoji | ID | Keyword | Colors | Animated |
-|--|--|--|--|--|--|
-| 1 | 🎁 | `5470077185773579690` | wrapped present | brown, orange | yes |
-| 2 | 🎁 | `5397880872881923935` | wrapped present | brown, orange | yes |
-| 3 | 🎁 | `5449453637581453726` | wrapped present | brown, blue, red | yes |
-| 4 | 🎁 | `5391165773119004350` | wrapped present | white, gray | yes |
-| 5 | 🎁 | `5359523765501861338` | wrapped present | orange, red, blue | yes |
-| 6 | 🎁 | `5316873932798729654` | wrapped present | green, orange | yes |
-| 7 | 🎁 | `5289610343692145581` | wrapped present | pink | yes |
-| 8 | 🎁 | `5224197467788053096` | wrapped present | blue, red, white | yes |
-| 9 | 🎁 | `5224515325432727134` | wrapped present | pink, white | yes |
-| 10 | 🎁 | `5379808015572571742` | wrapped present | orange, brown, red | yes |
-| 11 | 🎁 | `5303021778505864562` | wrapped present | gray, black, red | yes |
-| 12 | 🎁 | `5265000004992402454` | wrapped present | white, beige, gray | yes |
-| 13 | 🎁 | `5244571143372842043` | wrapped present | gray, white | yes |
-| 14 | 🎁 | `5199453551310441401` | wrapped present | beige | yes |
-| 15 | 🎁 | `5199471023237400634` | wrapped present | gray, blue, black | yes |
-| 16 | 🎁 | `5202001055327486701` | wrapped present | blue, pink | yes |
-| 17 | 🎁 | `5424917782204547462` | wrapped present | brown, black, beige | yes |
-| 18 | 🎁 | `5425026762704717062` | wrapped present | black, blue | yes |
-| 19 | 🎁 | `5424697196979196685` | wrapped present | black | yes |
-| 20 | 🎁 | `5307534839946182151` | wrapped present | red | yes |
-| 21 | 🎁 | `5309924276281837193` | wrapped present | black, gray | yes |
-| 22 | 🎁 | `5307525253579179294` | wrapped present | blue, black | yes |
-| 23 | 🎁 | `5307993121546602743` | wrapped present | black, brown | yes |
-| 24 | 🎁 | `5257960240061641421` | wrapped present | black | yes |
-| 25 | 🎁 | `5255980157058975232` | wrapped present | black | yes |
-| 26 | 🎁 | `5255956938465771781` | wrapped present | orange, cyan | yes |
-| 27 | 🎁 | `5255736834276753310` | wrapped present | orange, beige | yes |
-| 28 | 🎁 | `5258467604548318339` | wrapped present | pink | yes |
-| 29 | 🎁 | `5255965163328145290` | wrapped present | brown, cyan, white | yes |
-| 30 | 🎁 | `5438515519814663394` | wrapped present | orange, yellow, beige | yes |
-| 31 | 🎁 | `5436133861664784168` | wrapped present | blue, cyan | yes |
-| 32 | 🎁 | `5438244872450505366` | wrapped present | beige, red, gray | yes |
-| 33 | 🎁 | `5438548896005520451` | wrapped present | gray, white, gold | yes |
-| 34 | 🎁 | `5438343910101381922` | wrapped present | orange, red, brown | yes |
-| 35 | 🎁 | `5422481118408507694` | wrapped present | white, cyan, blue | yes |
-| 36 | 🎁 | `5422645211929015791` | wrapped present | green | yes |
-| 37 | 🎁 | `5422541471288950420` | wrapped present | cyan, yellow | yes |
-| 38 | 🎁 | `5325608341500622919` | wrapped present | orange | yes |
-| 39 | 🎁 | `5323332249351911841` | wrapped present | beige, white | yes |
-| 40 | 🎁 | `5321504719292630445` | wrapped present | brown, red, beige | yes |
-| 41 | 🎁 | `5321494617529548333` | wrapped present | beige, orange | yes |
-| 42 | 🎁 | `5253821549445676291` | wrapped present | red, orange, beige | yes |
-| 43 | 🎁 | `5253542346506662509` | wrapped present | white, beige, cyan | yes |
-| 44 | 🎁 | `5255731972373769318` | wrapped present | orange, yellow, red | yes |
-| 45 | 🎁 | `5228808106590373197` | wrapped present | orange, brown | yes |
-| 46 | 🎁 | `5197427559402335156` | wrapped present | orange, yellow, beige | yes |
-| 47 | 🎁 | `5197698786587080211` | wrapped present | pink, gray | yes |
-| 48 | 🎁 | `5197194209534178837` | wrapped present | orange, beige | yes |
-| 49 | 🎁 | `5465579650640014900` | wrapped present | blue, pink, white | yes |
-| 50 | 🎁 | `5429319273279421882` | wrapped present | orange, red | yes |
-| 51 | 🎁 | `5429600722486327312` | wrapped present | yellow, orange, pink | yes |
-| 52 | 🎁 | `5429515712198637494` | wrapped present | beige | yes |
-| 53 | 🎁 | `5429319870279875032` | wrapped present | brown, orange | yes |
-| 54 | 🎁 | `5431414916672151690` | wrapped present | orange, red, yellow | yes |
-| 55 | 🎁 | `5427041574812937101` | wrapped present | orange, yellow | yes |
-| 56 | 🎁 | `5422452097314485034` | wrapped present | orange, yellow | yes |
-| 57 | 🎁 | `5384273407170868743` | wrapped present | green, orange | yes |
-| 58 | 🎁 | `5384363622958921579` | wrapped present | green, gold | yes |
-| 59 | 🎁 | `5357527194119729439` | wrapped present | pink | yes |
-| 60 | 🎁 | `5359442302857143621` | wrapped present | pink, gray | yes |
-| 61 | 🎁 | `5359446125378038818` | wrapped present | red, pink | yes |
-| 62 | 🎁 | `5357433941789797685` | wrapped present | pink, beige | yes |
-| 63 | 🎁 | `5359405095555461560` | wrapped present | red, beige, pink | yes |
-| 64 | 🎁 | `5359347023302651838` | wrapped present | gray, yellow, green | yes |
-| 65 | 🎁 | `5341524979198487377` | wrapped present | beige, brown, red | yes |
-| 66 | 🎁 | `5321245393462259565` | wrapped present | brown, black | yes |
-| 67 | 🎁 | `5323262434658510670` | wrapped present | orange, red | yes |
-| 68 | 🎩 | `5323308210419950885` | top hat | black, pink | yes |
-| 69 | 🎁 | `5323292194486903352` | wrapped present | blue, black | yes |
-| 70 | 🎁 | `5323313411625348624` | wrapped present | blue, white | yes |
-| 71 | 🎁 | `5321097049586822704` | wrapped present | blue | yes |
-| 72 | 🎁 | `5296647080670949648` | wrapped present | pink, beige, orange | yes |
-| 73 | 🎁 | `5294015936460776914` | wrapped present | gray, blue, white | yes |
-| 74 | 🎁 | `5294441992921574999` | wrapped present | pink | yes |
-| 75 | 🎁 | `5294138656561326408` | wrapped present | orange, brown, gray | yes |
-| 76 | 🎁 | `5296547205501445320` | wrapped present | pink, red | yes |
-| 77 | 🎁 | `5296322591596766337` | wrapped present | orange, yellow | yes |
-| 78 | 🎁 | `5294380007953556867` | wrapped present | red, pink | yes |
-| 79 | 🎁 | `5296319202867569954` | wrapped present | pink, purple | yes |
-| 80 | 🎁 | `5296247210625755745` | wrapped present | pink, red | yes |
-| 81 | 🎁 | `5294238205313311939` | wrapped present | cyan, black | yes |
-| 82 | 🎁 | `5294206907886627216` | wrapped present | orange, yellow | yes |
-| 83 | 🎁 | `5294485410745967787` | wrapped present | pink, blue, red | yes |
-| 84 | 🎁 | `5294445901341811600` | wrapped present | orange | yes |
-| 85 | 🎁 | `5294461797015777032` | wrapped present | pink | yes |
-| 86 | 🎁 | `5294329013806852963` | wrapped present | orange, yellow, pink | yes |
-| 87 | 🎁 | `5294473217333816365` | wrapped present | white, blue | yes |
-| 88 | 🎁 | `5294502156823456113` | wrapped present | red, green | yes |
-| 89 | 🍾 | `5296397942503007722` | bottle with popping cork | green, beige | yes |
-| 90 | 🎁 | `5294539733492326706` | wrapped present | red, green, pink | yes |
-| 91 | 🎁 | `5294352275349727298` | wrapped present | blue, cyan | yes |
-| 92 | 🎁 | `5294428807371975193` | wrapped present | red, green | yes |
-| 93 | 🎁 | `5294179922607107797` | wrapped present | green, cyan | yes |
-| 94 | 🎁 | `5296503542863914083` | wrapped present | red, cyan, green | yes |
-| 95 | 🎁 | `5296408950504186559` | wrapped present | red, beige, orange | yes |
-| 96 | 🎁 | `5294406409117524942` | wrapped present | yellow | yes |
-| 97 | 🎁 | `5294152950212488707` | wrapped present | red, beige | yes |
-| 98 | 🎁 | `5296704152196376592` | wrapped present | orange, red, green | yes |
-| 99 | 🎁 | `5296605986423859518` | wrapped present | orange, red | yes |
-| 100 | 🎁 | `5294179776578216709` | wrapped present | green | yes |
-| 101 | 🎁 | `5294178625526982264` | wrapped present | red, blue, white | yes |
-| 102 | 🎁 | `5294122623448411968` | wrapped present | cyan, red, blue | yes |
-| 103 | 🎁 | `5294083354562422010` | wrapped present | red | yes |
-| 104 | 🎁 | `5294326496956016271` | wrapped present | red, brown, yellow | yes |
-| 105 | 🎁 | `5294234752159607809` | wrapped present | pink, orange | yes |
-| 106 | 🎁 | `5294290067043413049` | wrapped present | red | yes |
-| 107 | 🎁 | `5296511892280338603` | wrapped present | white, pink, beige | yes |
-| 108 | 🎁 | `5294447494774678466` | wrapped present | orange, green, yellow | yes |
-| 109 | 🎁 | `5296599750131346123` | wrapped present | yellow, orange, gray | yes |
-| 110 | 🎁 | `5296612373040231095` | wrapped present | brown, beige, orange | yes |
-| 111 | 🎁 | `5294202441120638009` | wrapped present | cyan, gray, white | yes |
-| 112 | 🎁 | `5294251085920233518` | wrapped present | pink, purple, gray | yes |
-| 113 | 🎁 | `5294094929499285855` | wrapped present | green | yes |
-| 114 | 🎁 | `5294503363709264657` | wrapped present | red, gray, yellow | yes |
-| 115 | 🎁 | `5294433321382604037` | wrapped present | beige, white | yes |
-| 116 | 🎁 | `5294256059492360435` | wrapped present | yellow, orange | yes |
-| 117 | 🎁 | `5294406460657133642` | wrapped present | black, gray | yes |
-| 118 | 🎁 | `5294072196237386909` | wrapped present | pink, orange, yellow | yes |
-| 119 | 🎁 | `5294260161186127696` | wrapped present | white, beige, gray | yes |
-| 120 | 🎁 | `5294409866566199716` | wrapped present | orange, black | yes |
-| 121 | 🎁 | `5294409398414764955` | wrapped present | pink, blue, white | yes |
-| 122 | 🎁 | `5294180699996186933` | wrapped present | pink, red, brown | yes |
-| 123 | 🎁 | `5352754531971132486` | wrapped present | blue, gray | yes |
-| 124 | 🎁 | `5294244098008444529` | wrapped present | beige, brown, gray | yes |
-| 125 | 🎁 | `5296356358629646853` | wrapped present | orange, blue | yes |
-| 126 | 🧪 | `5294475296097985110` | test tube | green, white | yes |
-| 127 | 💀 | `5293995333502659023` | skull | white, purple | yes |
-| 128 | 🐸 | `5294420144422938617` | frog face | green | yes |
-| 129 | 🍭 | `5294156557985016362` | lollipop | red, orange, brown | yes |
-| 130 | 🍲 | `5293999143138649509` | pot of food | blue, green | yes |
-| 131 | 👁 | `5294271804842469571` | eye | white, yellow | yes |
-| 132 | 💎 | `5294460341021862670` | gem stone | blue, cyan, white | yes |
-| 133 | 🫦 | `5294223327546599315` | biting lip | red | yes |
-| 134 | 😏 | `5294323842666227457` | smirking face | orange, red | yes |
-| 135 | 🔤 | `5294002579112487045` | input symbol for latin letters | purple, gray, red | yes |
-| 136 | 🌺 | `5294392837020870268` | hibiscus | purple | yes |
-| 137 | 🔮 | `5296408130165434029` | crystal ball | purple, blue | yes |
-| 138 | 🧹 | `5294021605817608143` | broom | orange, brown, red | yes |
-| 139 | 📍 | `5294364790884426968` | round pushpin | orange, brown | yes |
-| 140 | 🐈‍⬛ | `5294226540182136848` | cat + black large square | black, gray | yes |
-| 141 | 🎩 | `5294407942420850746` | top hat | purple | yes |
-| 142 | 🕯 | `5294022250062703366` | candle | beige, purple | yes |
-| 143 | 🍄 | `5294047418571056509` | mushroom | red, white | yes |
-| 144 | 🎁 | `5346086380495738936` | wrapped present | green | yes |
-| 145 | 💝 | `5294230409947668687` | heart with ribbon | pink, yellow | yes |
-| 146 | 🧸 | `5294227158657427099` | teddy bear | brown, orange | yes |
-| 147 | 🍭 | `5294374037949017337` | lollipop | blue, pink, green | yes |
-| 148 | 🎁 | `5294240288372451028` | wrapped present | red, orange | yes |
-| 149 | 🌸 | `5294490169569732285` | cherry blossom | pink | yes |
-| 150 | 🌹 | `5294313740903148551` | rose | red, green | yes |
-| 151 | 🎂 | `5294428399350082756` | birthday cake | white, gray, pink | yes |
-| 152 | 💐 | `5294024019589228430` | bouquet | pink, green, orange | yes |
-| 153 | 🚀 | `5296738580654221916` | rocket | blue, orange, red | yes |
-| 154 | 🏆 | `5294442254914578054` | trophy | orange, brown, yellow | yes |
-| 155 | 💍 | `5294511176254778616` | ring | gray, cyan, blue | yes |
-| 156 | 💎 | `5296474019258721875` | gem stone | blue, cyan | yes |
-| 157 | 🎂 | `5294481347706905801` | birthday cake | beige, pink | yes |
-| 158 | 🗓 | `5294536301813458471` | spiral calendar pad | white, purple, red | yes |
-| 159 | 🕯 | `5294525628819727848` | candle | blue, white | yes |
-| 160 | 🎁 | `5237933507640073006` | wrapped present | blue, cyan | yes |
-| 161 | 🎁 | `5418106084332184694` | wrapped present | gold, orange | yes |
-| 162 | 🎁 | `5289679849147903691` | wrapped present | beige, yellow, orange | yes |
+The number in the table is the number printed on the picture above it. Copy the ID exactly.
+
+Message: `<tg-emoji emoji-id="ID">FALLBACK</tg-emoji>`
+
+Button: `"icon_custom_emoji_id": "ID"`
+
+## gifts_emoji_by_stickerparsebot, picture 1
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/1.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5470077185773579690` | soldier teddy bear with rifle | 🎁 | yes |
+| 2 | `5397880872881923935` | football teddy bear with ball | 🎁 | yes |
+| 3 | `5449453637581453726` | builder teddy bear with hammer | 🎁 | yes |
+| 4 | `5391165773119004350` | bunny costume teddy bear with eggs | 🎁 | yes |
+| 5 | `5359523765501861338` | clown teddy bear with red balloon | 🎁 | yes |
+| 6 | `5316873932798729654` | leprechaun teddy bear green hat | 🎁 | yes |
+| 7 | `5289610343692145581` | pink teddy bear with flowers | 🎁 | yes |
+| 8 | `5224197467788053096` | white teddy bear with red heart | 🎁 | yes |
+| 9 | `5224515325432727134` | I LOVE U pink heart with flowers | 🎁 | yes |
+| 10 | `5379808015572571742` | brown toy horse | 🎁 | yes |
+| 11 | `5303021778505864562` | UFC mystery box | 🎁 | yes |
+| 12 | `5265000004992402454` | white fur hat | 🎁 | yes |
+| 13 | `5244571143372842043` | silver Telegram plane brooch | 🎁 | yes |
+| 14 | `5199453551310441401` | white hockey mask | 🎁 | yes |
+| 15 | `5199471023237400634` | RIP gravestone with raven and candles | 🎁 | yes |
+| 16 | `5202001055327486701` | coffin open red inside | 🎁 | yes |
+| 17 | `5424917782204547462` | black cape cartoon man figure | 🎁 | yes |
+| 18 | `5425026762704717062` | black Telegram long sleeve shirt | 🎁 | yes |
+| 19 | `5424697196979196685` | black sneakers shoes | 🎁 | yes |
+| 20 | `5307534839946182151` | brown gold star book | 🎁 | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 2
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/2.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5309924276281837193` | black Telegram backpack | 🎁 | yes |
+| 2 | `5307525253579179294` | dark blue briefcase | 🎁 | yes |
+| 3 | `5307993121546602743` | black gold fountain pen | 🎁 | yes |
+| 4 | `5257960240061641421` | black sunglasses | 🎁 | yes |
+| 5 | `5255980157058975232` | black hooded dog sitting Telegram | 🎁 | yes |
+| 6 | `5255956938465771781` | orange blue surfboard | 🎁 | yes |
+| 7 | `5255736834276753310` | sand castle | 🎁 | yes |
+| 8 | `5258467604548318339` | pink flamingo float | 🎁 | yes |
+| 9 | `5255965163328145290` | coconut cocktail with umbrella | 🎁 | yes |
+| 10 | `5438515519814663394` | gold hand sign four fingers | 🎁 | yes |
+| 11 | `5436133861664784168` | blue classic car trophy | 🎁 | yes |
+| 12 | `5438244872450505366` | smoking joint cigarette | 🎁 | yes |
+| 13 | `5438548896005520451` | plastic bag with green angry herb | 🎁 | yes |
+| 14 | `5438343910101381922` | brown cartoon dog with cap and braids | 🎁 | yes |
+| 15 | `5422481118408507694` | crystal eagle | 🎁 | yes |
+| 16 | `5422645211929015791` | cute statue of liberty | 🎁 | yes |
+| 17 | `5422541471288950420` | green torch with gold flame | 🎁 | yes |
+| 18 | `5325608341500622919` | gold pacifier with diamond | 🎁 | yes |
+| 19 | `5323332249351911841` | coffee ice cream cup Telegram | 🎁 | yes |
+| 20 | `5321504719292630445` | chocolate ice cream bar | 🎁 | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 3
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/3.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5321494617529548333` | ice cream in gold bowl | 🎁 | yes |
+| 2 | `5253821549445676291` | red gold star | 🎁 | yes |
+| 3 | `5253542346506662509` | white dove on postage stamp | 🎁 | yes |
+| 4 | `5255731972373769318` | gold star medal with red ribbon | 🎁 | yes |
+| 5 | `5228808106590373197` | 1 MAY with red flowers | 🎁 | yes |
+| 6 | `5197427559402335156` | colorful Easter egg with butterfly | 🎁 | yes |
+| 7 | `5197698786587080211` | Easter basket with bunny | 🎁 | yes |
+| 8 | `5197194209534178837` | Easter cake with flowers | 🎁 | yes |
+| 9 | `5465579650640014900` | toy rocket white pink | 🎁 | yes |
+| 10 | `5429319273279421882` | orange brick | 🎁 | yes |
+| 11 | `5429600722486327312` | jack in the box clown | 🎁 | yes |
+| 12 | `5429515712198637494` | toy monkey with cymbals | 🎁 | yes |
+| 13 | `5429319870279875032` | smiling poop with flies | 🎁 | yes |
+| 14 | `5431414916672151690` | instant noodles | 🎁 | yes |
+| 15 | `5427041574812937101` | gold crescent moon with mosque | 🎁 | yes |
+| 16 | `5422452097314485034` | gold crescent moon necklace | 🎁 | yes |
+| 17 | `5384273407170868743` | pot of gold with green hat | 🎁 | yes |
+| 18 | `5384363622958921579` | green four leaf clover pin | 🎁 | yes |
+| 19 | `5357527194119729439` | pink cat-ear motorcycle helmet | 🎁 | yes |
+| 20 | `5359442302857143621` | pink hair dryer with bow | 🎁 | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 4
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/4.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5359446125378038818` | number 8 made of red roses | 🎁 | yes |
+| 2 | `5357433941789797685` | flower cupcake number 8 | 🎁 | yes |
+| 3 | `5359405095555461560` | cherry cake with chocolate heart | 🎁 | yes |
+| 4 | `5359347023302651838` | money bouquet with yellow bow | 🎁 | yes |
+| 5 | `5341524979198487377` | copper lantern Ramadan | 🎁 | yes |
+| 6 | `5321245393462259565` | gold muscle arm trophy | 🎁 | yes |
+| 7 | `5323262434658510670` | golden Spartan helmet | 🎁 | yes |
+| 8 | `5323308210419950885` | black top hat | 🎩 | yes |
+| 9 | `5323292194486903352` | dark blue bow tie | 🎁 | yes |
+| 10 | `5323313411625348624` | blue light sword | 🎁 | yes |
+| 11 | `5321097049586822704` | dark blue socks | 🎁 | yes |
+| 12 | `5296647080670949648` | heart locket with cats | 🎁 | yes |
+| 13 | `5294015936460776914` | keyboard key with red heart | 🎁 | yes |
+| 14 | `5294441992921574999` | pink peony flowers in vase | 🎁 | yes |
+| 15 | `5294138656561326408` | gold silver ring | 🎁 | yes |
+| 16 | `5296547205501445320` | LOVE YOU gift bag with dog | 🎁 | yes |
+| 17 | `5296322591596766337` | gold nail bracelet | 🎁 | yes |
+| 18 | `5294380007953556867` | red heart chocolate box | 🎁 | yes |
+| 19 | `5296319202867569954` | pink love potion bottle | 🎁 | yes |
+| 20 | `5296247210625755745` | pink teddy bear with red bow | 🎁 | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 5
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/5.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5294238205313311939` | diamond ring in teal box | 🎁 | yes |
+| 2 | `5294206907886627216` | gold heart lock with key | 🎁 | yes |
+| 3 | `5294485410745967787` | jar of red hearts Telegram | 🎁 | yes |
+| 4 | `5294445901341811600` | orange luxury handbag | 🎁 | yes |
+| 5 | `5294461797015777032` | pink high heels with butterfly wings | 🎁 | yes |
+| 6 | `5294329013806852963` | pink gold heart brooch | 🎁 | yes |
+| 7 | `5294473217333816365` | 2025 ice snake with santa hat | 🎁 | yes |
+| 8 | `5294502156823456113` | 2025 candy numbers | 🎁 | yes |
+| 9 | `5296397942503007722` | champagne bottle popping | 🍾 | yes |
+| 10 | `5294539733492326706` | green snake with santa hat | 🎁 | yes |
+| 11 | `5294352275349727298` | 2025 blue gift box with snake | 🎁 | yes |
+| 12 | `5294428807371975193` | red virtual pet toy | 🎁 | yes |
+| 13 | `5294179922607107797` | candy cane with green bow | 🎁 | yes |
+| 14 | `5296503542863914083` | red Christmas stocking with candy | 🎁 | yes |
+| 15 | `5296408950504186559` | gingerbread heart cookie | 🎁 | yes |
+| 16 | `5294406409117524942` | sparkler | 🎁 | yes |
+| 17 | `5294152950212488707` | red hot chocolate mug with cream | 🎁 | yes |
+| 18 | `5296704152196376592` | gold Christmas bells with red bow | 🎁 | yes |
+| 19 | `5296605986423859518` | gingerbread man cookie | 🎁 | yes |
+| 20 | `5294179776578216709` | green Christmas wreath | 🎁 | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 6
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/6.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5294178625526982264` | red Santa hat | 🎁 | yes |
+| 2 | `5294122623448411968` | snow globe with house | 🎁 | yes |
+| 3 | `5294083354562422010` | red winter mittens | 🎁 | yes |
+| 4 | `5294326496956016271` | gold jingle bell with red bow | 🎁 | yes |
+| 5 | `5294234752159607809` | colorful jester hat | 🎁 | yes |
+| 6 | `5294290067043413049` | brown notebook with pen | 🎁 | yes |
+| 7 | `5296511892280338603` | pink bunny cupcake | 🎁 | yes |
+| 8 | `5294447494774678466` | gold luxury watch green dial | 🎁 | yes |
+| 9 | `5296599750131346123` | gold signet ring Telegram | 🎁 | yes |
+| 10 | `5296612373040231095` | gold magic lamp | 🎁 | yes |
+| 11 | `5294202441120638009` | white crystal cluster | 🎁 | yes |
+| 12 | `5294251085920233518` | purple shiny plum | 🎁 | yes |
+| 13 | `5294094929499285855` | green frog hugging pink heart | 🎁 | yes |
+| 14 | `5294503363709264657` | mulled wine glass with lemon | 🎁 | yes |
+| 15 | `5294433321382604037` | white bunny jelly dessert | 🎁 | yes |
+| 16 | `5294256059492360435` | yellow smiling star charm | 🎁 | yes |
+| 17 | `5294406460657133642` | black Telegram cap | 🎁 | yes |
+| 18 | `5294072196237386909` | pink candle | 🎁 | yes |
+| 19 | `5294260161186127696` | perfume bottle number 5 | 🎁 | yes |
+| 20 | `5294409866566199716` | gold award statue | 🎁 | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 7
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/7.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5294409398414764955` | red rose in glass dome | 🎁 | yes |
+| 2 | `5294180699996186933` | chocolate strawberries box | 🎁 | yes |
+| 3 | `5352754531971132486` | silver ring with blue gem | 🎁 | yes |
+| 4 | `5294244098008444529` | brown cigar smoking | 🎁 | yes |
+| 5 | `5296356358629646853` | orange blue record player | 🎁 | yes |
+| 6 | `5294475296097985110` | green poison bottle with skull | 🧪 | yes |
+| 7 | `5293995333502659023` | white purple skull | 💀 | yes |
+| 8 | `5294420144422938617` | green toad with red kiss | 🐸 | yes |
+| 9 | `5294156557985016362` | orange black lollipop | 🍭 | yes |
+| 10 | `5293999143138649509` | purple cauldron with green slime | 🍲 | yes |
+| 11 | `5294271804842469571` | eyeball | 👁 | yes |
+| 12 | `5294460341021862670` | ice blue crystals | 💎 | yes |
+| 13 | `5294223327546599315` | red vampire lips with fangs | 🫦 | yes |
+| 14 | `5294323842666227457` | orange halloween pumpkin | 😏 | yes |
+| 15 | `5294002579112487045` | pink heart in spider web | 🔤 | yes |
+| 16 | `5294392837020870268` | purple flower with skull | 🌺 | yes |
+| 17 | `5296408130165434029` | purple crystal ball with skull | 🔮 | yes |
+| 18 | `5294021605817608143` | witch broom | 🧹 | yes |
+| 19 | `5294364790884426968` | voodoo doll with pin | 📍 | yes |
+| 20 | `5294226540182136848` | black cat with green eyes | 🐈‍⬛ | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 8
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/8.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5294407942420850746` | purple witch hat | 🎩 | yes |
+| 2 | `5294022250062703366` | candle on holder | 🕯 | yes |
+| 3 | `5294047418571056509` | red white mushroom | 🍄 | yes |
+| 4 | `5346086380495738936` | Christmas tree | 🎁 | yes |
+| 5 | `5294230409947668687` | pink yellow heart gift with bow | 💝 | yes |
+| 6 | `5294227158657427099` | brown teddy bear | 🧸 | yes |
+| 7 | `5294374037949017337` | rainbow lollipop | 🍭 | yes |
+| 8 | `5294240288372451028` | gold gift box with red bow | 🎁 | yes |
+| 9 | `5294490169569732285` | pink cherry blossom flower | 🌸 | yes |
+| 10 | `5294313740903148551` | red rose | 🌹 | yes |
+| 11 | `5294428399350082756` | white birthday cake with candles | 🎂 | yes |
+| 12 | `5294024019589228430` | colorful tulips bouquet | 💐 | yes |
+| 13 | `5296738580654221916` | rocket blue orange | 🚀 | yes |
+| 14 | `5294442254914578054` | golden trophy cup | 🏆 | yes |
+| 15 | `5294511176254778616` | silver diamond ring | 💍 | yes |
+| 16 | `5296474019258721875` | blue diamond | 💎 | yes |
+| 17 | `5294481347706905801` | pink birthday cake | 🎂 | yes |
+| 18 | `5294536301813458471` | B-DAY calendar | 🗓 | yes |
+| 19 | `5294525628819727848` | HAPPY B-DAY candle | 🕯 | yes |
+| 20 | `5237933507640073006` | blue crystal trophy cup | 🎁 | yes |
+
+## gifts_emoji_by_stickerparsebot, picture 9
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/9.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5418106084332184694` | zombie teddy bear with pumpkin | 🎁 | yes |
+| 2 | `5289679849147903691` | angel teddy bear with halo and wings | 🎁 | yes |

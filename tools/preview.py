@@ -52,7 +52,7 @@ def sheet(files, out):
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("words", nargs="*", help="words to find in the keyword")
+    a.add_argument("words", nargs="*", help="words to find in the description")
     a.add_argument("--color")
     a.add_argument("--pack")
     a.add_argument("--ids", help="IDs separated by commas")
@@ -61,12 +61,11 @@ def main():
     o = a.parse_args()
     ids = set(o.ids.split(",")) if o.ids else None
     colors = NEAR.get(o.color, {o.color})
-    rows, seen = [json.loads(x) for x in open(ROOT / "emojis.jsonl", encoding="utf-8")], {}
-    for r in rows:
-        n = seen[r["pack"]] = seen.get(r["pack"], -1) + 1
-        r["chunk"] = f"{r['pack']}/{n // 20}"  # the server sends 20 pictures at a time
+    rows = [json.loads(x) for x in open(ROOT / "emojis.jsonl", encoding="utf-8")]
+    for r in rows:  # the server sends 20 pictures at a time
+        r["chunk"] = f"{r['pack']}/{int(r['sheet'].split('/')[-1][:-4]) - 1}"
     rows = [r for r in rows if (not ids or r["id"] in ids) and (not o.pack or r["pack"] == o.pack)
-            and (not o.color or colors & set(r["colors"])) and all(w.lower() in r["keyword"] for w in o.words)][: o.limit]
+            and (not o.color or colors & set(r["colors"])) and all(w.lower() in r["look"].lower() for w in o.words)][: o.limit]
     if not rows:
         sys.exit("No emoji match. Try another word, or see keywords.md.")
     out = Path(o.out)
@@ -77,14 +76,14 @@ def main():
             pics.update(part)
     files = []
     for r in rows:
-        head, _, data = pics.get(r["id"], "").partition(",")
+        head, _, data = (pics.get(r["id"]) or "").partition(",")
         f = out / f"{r['id']}.{head[11:-7]}" if data else None
         if f:
             f.write_bytes(base64.b64decode(data))
         files.append(f)
     ok = [(r, f) for r, f in zip(rows, files) if f]
     for n, (r, f) in enumerate(ok, 1):
-        print(n, r["id"], r["emoji"], r["keyword"], "/".join(r["colors"]), r["pack"], sep="\t")
+        print(n, r["id"], r["emoji"], r["look"], "/".join(r["colors"]), r["pack"], sep="\t")
     if len(ok) < len(rows):
         print(f"{len(rows) - len(ok)} have no picture right now.")
     if ok:

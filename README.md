@@ -1,17 +1,51 @@
 # Telegram Premium Emoji IDs
 
-4203 custom emoji IDs from 37 Telegram packs, ready to use in bots.
+4186 custom emoji IDs from 37 Telegram packs, ready to use in bots.
 
-4203 آيدي ملصق مميز من 37 حزمة تليجرام، جاهزات للاستخدام بالبوتات.
+4186 آيدي ملصق مميز من 37 حزمة تليجرام، جاهزات للاستخدام بالبوتات.
+
+## Categories
+
+Every page shows numbered pictures, and under each picture the ID and a description of every emoji.
+
+كل صفحة بيها صور مرقمة، وجوه كل صورة آيدي كل ملصق ووصفه.
+
+| Category | القسم | Emoji |
+|--|--|--|
+| [Gifts](categories/gifts.md) | [هدايا](categories/gifts.md) | 162 |
+| [Business](categories/business.md) | [أعمال](categories/business.md) | 150 |
+| [Games](categories/games.md) | [ألعاب](categories/games.md) | 326 |
+| [Payment](categories/payment.md) | [دفع وبطاقات](categories/payment.md) | 16 |
+| [Crypto](categories/crypto.md) | [عملات رقمية](categories/crypto.md) | 190 |
+| [Stars](categories/stars.md) | [نجوم](categories/stars.md) | 36 |
+| [Verified badges](categories/verified.md) | [توثيق](categories/verified.md) | 197 |
+| [Birthday](categories/birthday.md) | [عيد ميلاد](categories/birthday.md) | 60 |
+| [Faces](categories/faces.md) | [وجوه](categories/faces.md) | 65 |
+| [Frogs](categories/frogs.md) | [ضفادع](categories/frogs.md) | 533 |
+| [Dark characters](categories/dark.md) | [شخصيات سودة](categories/dark.md) | 31 |
+| [News and alerts](categories/news.md) | [أخبار وتنبيهات](categories/news.md) | 191 |
+| [Letters and numbers](categories/letters.md) | [حروف وأرقام](categories/letters.md) | 140 |
+| [Decorated names](categories/names.md) | [أسماء مزخرفة](categories/names.md) | 199 |
+| [Icons](categories/icons.md) | [أيقونات](categories/icons.md) | 384 |
+| [Decorations](categories/decor.md) | [زينة وديكور](categories/decor.md) | 400 |
+| [Black and white](categories/mono.md) | [أبيض وأسود](categories/mono.md) | 47 |
+| [Logos](categories/logos.md) | [شعارات](categories/logos.md) | 86 |
+| [Loading](categories/loading.md) | [تحميل وانتظار](categories/loading.md) | 108 |
+| [Mixed](categories/mix.md) | [منوعات](categories/mix.md) | 865 |
+
+Here is one of the numbered pictures:
+
+![Numbered gift emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/6.jpg)
 
 ## Files
 
 | File | What it is |
 |--|--|
+| [`categories/`](categories) | One page for each category, with pictures |
 | [`emojis.json`](emojis.json) | All packs and IDs, for code |
 | [`emojis.csv`](emojis.csv) | The same list as a table |
 | [`packs/`](packs) | One readable page for each pack |
-| [`keywords.md`](keywords.md) | Every keyword with a few IDs, the fastest way to find one |
+| [`keywords.md`](keywords.md) | Every word with a few IDs, the fastest way to find one |
 | [`emojis.jsonl`](emojis.jsonl) | One emoji per line, for text search |
 | [`llms.txt`](llms.txt) | Guide for AI assistants |
 
@@ -46,12 +80,12 @@ Find an emoji in Python:
 ```python
 import json
 packs = json.load(open("emojis.json", encoding="utf-8"))["packs"]
-print([(e["id"], p["name"]) for p in packs for e in p["emojis"] if "fire" in e["keyword"]])
+print([(e["id"], p["name"]) for p in packs for e in p["emojis"] if "fire" in e["look"]])
 ```
 
 A bot can send custom emoji in private chats and groups if its owner has Telegram Premium. See the [Bot API docs](https://core.telegram.org/bots/api#html-style).
 
-`emoji` and `keyword` come from the standard emoji linked to each sticker, so the picture itself can look different. `colors` are measured from the picture.
+`look` describes the picture itself. `emoji` is the standard emoji linked to it, used as the fallback. `colors` are measured from the picture.
 
 ## Use it with an AI assistant
 
@@ -64,7 +98,7 @@ Read https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/llm
 ## بالعربي
 
 - إذا تستخدم AI، دزله السطر الي فوق ويا طلبك وهو يختار الآيديات.
-- كل ملصق وياه الآيدي، والإيموجي المرتبط بيه، واسم حزمته ورابطها.
+- كل ملصق وياه الآيدي، ووصف شكله، وصورة مرقمة، واسم حزمته ورابطها.
 - للمبرمجين: استخدموا `emojis.json`. وللي يريد جدول: `emojis.csv`.
 - البوت يكدر يدز الملصقات المميزة إذا صاحبه عنده تليجرام بريميوم.
 
@@ -83,12 +117,12 @@ Read https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/llm
 | 9 | Logos · شعارات | [حبيبي والله](packs/aMkmACAJAHCBFFCACG_by_e4zybot.md) | marketplace logos as icons, ribbons and shields | 18 | [open](https://t.me/addemoji/aMkmACAJAHCBFFCACG_by_e4zybot) |
 | 10 | Crypto · عملات رقمية | [@cwdinfo by @CraftyTG](packs/cwdinfo_aemoji.md) | crypto and service logos, badges, orange digits | 118 | [open](https://t.me/addemoji/cwdinfo_aemoji) |
 | 11 | Crypto · عملات رقمية | [Com Emoji — @SemiOG](packs/ComEmoji.md) | flat round crypto and app logos | 72 | [open](https://t.me/addemoji/ComEmoji) |
-| 12 | Logos · شعارات | [By: Ahmed Abd - @SRK_96](packs/Ahmedabd23.md) | mixed logos: clubs, brands, cartoons | 69 | [open](https://t.me/addemoji/Ahmedabd23) |
+| 12 | Logos · شعارات | [By: Ahmed Abd - @SRK_96](packs/Ahmedabd23.md) | mixed logos: clubs, brands, cartoons | 68 | [open](https://t.me/addemoji/Ahmedabd23) |
 | 13 | Frogs · ضفادع | [TON Знаток (@TonZnatok) — Анимированные эмодзи](packs/TonZnatokEmoji2.md) | blue cartoon frogs, stars and channel icons | 189 | [open](https://t.me/addemoji/TonZnatokEmoji2) |
-| 14 | Frogs · ضفادع | [@kockrland pepe emojipack](packs/kockrlandemojipack.md) | green meme frogs, hand drawn | 200 | [open](https://t.me/addemoji/kockrlandemojipack) |
-| 15 | Decorated names · أسماء مزخرفة | [@LLL5L](packs/iqthon.md) | Arabic and English names in decorated lettering | 200 | [open](https://t.me/addemoji/iqthon) |
+| 14 | Frogs · ضفادع | [@kockrland pepe emojipack](packs/kockrlandemojipack.md) | green meme frogs, hand drawn | 199 | [open](https://t.me/addemoji/kockrlandemojipack) |
+| 15 | Decorated names · أسماء مزخرفة | [@LLL5L](packs/iqthon.md) | Arabic and English names in decorated lettering | 199 | [open](https://t.me/addemoji/iqthon) |
 | 16 | Stars · نجوم | [TG Stars](packs/DMJTGStarsEmoji.md) | golden stars, coins and star rewards | 36 | [open](https://t.me/addemoji/DMJTGStarsEmoji) |
-| 17 | Mixed · منوعات | [@Patriot_ORG 𓀛 / @IRANshhr](packs/Patriot_Pack.md) | mixed set: hearts, animals, faces, memes, brands | 199 | [open](https://t.me/addemoji/Patriot_Pack) |
+| 17 | Mixed · منوعات | [@Patriot_ORG 𓀛 / @IRANshhr](packs/Patriot_Pack.md) | mixed set: hearts, animals, faces, memes, brands | 194 | [open](https://t.me/addemoji/Patriot_Pack) |
 | 18 | Loading · تحميل وانتظار | [Loading... @TgEmojis](packs/LoadingEmoji.md) | loading spinners, dots and progress rings | 108 | [open](https://t.me/addemoji/LoadingEmoji) |
 | 19 | Decorations · زينة وديكور | [☆ @emoji1 ★](packs/DecorationEmojiPack.md) | decorations: arrows, neon signs, social icons | 200 | [open](https://t.me/addemoji/DecorationEmojiPack) |
 | 20 | Dark characters · شخصيات سودة | [@uuennn](packs/Dollar_by_mf3bot.md) | black shadow character with green eyes | 15 | [open](https://t.me/addemoji/Dollar_by_mf3bot) |
@@ -101,8 +135,8 @@ Read https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/llm
 | 27 | Decorations · زينة وديكور | [@caszen this for wings girl :: @fStikBot](packs/zeno78679977_by_fStikBot.md) | soft pink and gothic decorations, angels, photos | 200 | [open](https://t.me/addemoji/zeno78679977_by_fStikBot) |
 | 28 | Verified badges · توثيق | [Status](packs/SPermStatus.md) | verified badges and stars in many colors | 197 | [open](https://t.me/addemoji/SPermStatus) |
 | 29 | Gifts · هدايا | [Gifts / @Gift_Alerts](packs/gifts_emoji_by_stickerparsebot.md) | shiny 3D gift objects: teddy bears, helmets, rings | 162 | [open](https://t.me/addemoji/gifts_emoji_by_stickerparsebot) |
-| 30 | Mixed · منوعات | [@arxxxr](packs/iartash.md) | dark objects, bears, memes and photos | 126 | [open](https://t.me/addemoji/iartash) |
-| 31 | Faces · وجوه | [Edited Emojis / @ArtNima](packs/Edited_Emojis.md) | edited classic yellow smileys and planets | 68 | [open](https://t.me/addemoji/Edited_Emojis) |
+| 30 | Mixed · منوعات | [@arxxxr](packs/iartash.md) | dark objects, bears, memes and photos | 120 | [open](https://t.me/addemoji/iartash) |
+| 31 | Faces · وجوه | [Edited Emojis / @ArtNima](packs/Edited_Emojis.md) | edited classic yellow smileys and planets | 65 | [open](https://t.me/addemoji/Edited_Emojis) |
 | 32 | Icons · أيقونات | [P2Private @p2prvt](packs/zakarowich.md) | light blue icons, digits and smileys | 44 | [open](https://t.me/addemoji/zakarowich) |
 | 33 | Mixed · منوعات | [Tyler emojis @Badbin](packs/Tyler_Emojis.md) | black and yellow marketplace items and characters | 74 | [open](https://t.me/addemoji/Tyler_Emojis) |
 | 34 | Letters and numbers · حروف وأرقام | [Ransom Note](packs/RansomNote.md) | cut-out paper letters, digits and signs | 80 | [open](https://t.me/addemoji/RansomNote) |

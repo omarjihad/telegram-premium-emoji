@@ -1,208 +1,280 @@
 # `@kockrland pepe emojipack`
 
-200 emoji. Style: green meme frogs, hand drawn.
+199 emoji. Style: green meme frogs, hand drawn.
 
 See them in Telegram: https://t.me/addemoji/kockrlandemojipack
 
-| # | Emoji | ID | Keyword | Colors | Animated |
-|--|--|--|--|--|--|
-| 1 | ✋ | `5825753765541580659` | raised hand | green, blue | yes |
-| 2 | 🎩 | `5832260147073780752` | top hat | green, gray, black | yes |
-| 3 | 🤗 | `5859591738397561346` | hugging face | green, black | yes |
-| 4 | 👋 | `5823706865732684874` | waving hand sign | green, blue | yes |
-| 5 | 👋 | `5990281863728468779` | waving hand sign | green, blue, brown | yes |
-| 6 | ☕️ | `5846132869965024622` | hot beverage | green | yes |
-| 7 | 🍻 | `5843949948541864880` | clinking beer mugs | green, red, blue | yes |
-| 8 | 💸 | `5823689256366771156` | money with wings | green | yes |
-| 9 | 💰 | `5832384984593206481` | money bag | green | yes |
-| 10 | 🍒 | `5825534997087391628` | cherries | green, black | yes |
-| 11 | 👀 | `5778476195771323325` | eyes | white, green | yes |
-| 12 | 🍒 | `5859555733686717474` | cherries | green | yes |
-| 13 | 🎧 | `5845740017896394081` | headphone | green, black, blue | yes |
-| 14 | 🙈 | `5857298354710515308` | see-no-evil monkey | green, blue | yes |
-| 15 | 🎧 | `5832195314542447730` | headphone | black, gray, green | yes |
-| 16 | 👏 | `5832587969042582864` | clapping hands sign | green, blue | yes |
-| 17 | 😐 | `5832614688034131571` | neutral face | green, brown, blue | yes |
-| 18 | 🙁 | `5848468842547777394` | slightly frowning face | green, blue | yes |
-| 19 | 🍆 | `5847995391122869577` | aubergine | green, blue | yes |
-| 20 | 😊 | `5848141329816620378` | smiling face with smiling eyes | blue, green | yes |
-| 21 | ☺️ | `5832417682179232547` | white smiling face | blue, green | yes |
-| 22 | 😡 | `5832672073092173081` | pouting face | blue, green | yes |
-| 23 | 😡 | `5848065364730055999` | pouting face | green, blue | yes |
-| 24 | 😣 | `5931640115435670939` | persevering face | blue, green | yes |
-| 25 | 😔 | `5832717827378776916` | pensive face | green, blue | yes |
-| 26 | 😔 | `5832710135092350002` | pensive face | green | yes |
-| 27 | 😭 | `5846130524912881914` | loudly crying face | green, blue | yes |
-| 28 | 😭 | `5859484149466794803` | loudly crying face | green, blue | yes |
-| 29 | 💧 | `5823187398028168504` | droplet | blue, gray, green | yes |
-| 30 | 😔 | `5859227881653145513` | pensive face | red, beige | yes |
-| 31 | 🤔 | `5846197380373810711` | thinking face | green | yes |
-| 32 | 🤔 | `5832166379347776054` | thinking face | green, blue | yes |
-| 33 | 🤔 | `5846089035528802815` | thinking face | green | yes |
-| 34 | 🤡 | `5832636231590087941` | clown face | green, blue | yes |
-| 35 | 🤡 | `5848253857959775691` | clown face | green, blue | yes |
-| 36 | 🤡 | `5834796183528147995` | clown face | green | yes |
-| 37 | 🤟 | `5832194502793629415` | i love you hand sign | green, blue | yes |
-| 38 | 🍷 | `5832273822249651614` | wine glass | green, blue | yes |
-| 39 | 😎 | `5832391457108921227` | smiling face with sunglasses | green, black | yes |
-| 40 | 🐀 | `5832366400269716756` | rat | green | yes |
-| 41 | 👍 | `5832262767003831740` | thumbs up sign | green, blue | yes |
-| 42 | 🙅‍♂️ | `5832418871885172599` | face with no good gesture + male sign | green | yes |
-| 43 | 👌 | `5832287978461859247` | ok hand sign | green | yes |
-| 44 | 🏥 | `5832302877703409213` | hospital | green, white | yes |
-| 45 | 🔥 | `5832249220676980347` | fire | green, blue | yes |
-| 46 | 😒 | `5832498930075569576` | unamused face | green, blue | yes |
-| 47 | 🤗 | `5832199970286996935` | hugging face | green, brown | yes |
-| 48 | 🙅‍♂️ | `5832259807771364340` | face with no good gesture + male sign | green, black, blue | yes |
-| 49 | 👍 | `5992163643519669293` | thumbs up sign | green, blue, black | yes |
-| 50 | 😢 | `5832330099206131916` | crying face | green, blue | yes |
-| 51 | 😒 | `5832181050956057704` | unamused face | green, blue | yes |
-| 52 | 😰 | `5861931460486761846` | face with open mouth and cold sweat | blue, green | yes |
-| 53 | 👧 | `5846212335449935664` | girl | green, gray | yes |
-| 54 | 📖 | `5848478235641253452` | open book | gray, green, blue | yes |
-| 55 | ✏️ | `5931374321384557692` | pencil | green, white, blue | yes |
-| 56 | 👥 | `5848357242117557630` | busts in silhouette | brown, green | yes |
-| 57 | 🙊 | `5832168213298809949` | speak-no-evil monkey | green, blue | yes |
-| 58 | 🖥 | `5848141969766747959` | desktop computer | blue | yes |
-| 59 | 😎 | `5832202637461687208` | smiling face with sunglasses | black, blue, green | yes |
-| 60 | ⌨️ | `5845693314422017237` | keyboard | green, black, blue | yes |
-| 61 | 📞 | `5847950190887046211` | telephone receiver | blue, green | yes |
-| 62 | 💳 | `5859411701958446805` | credit card | green, blue, orange | yes |
-| 63 | 💳 | `5832391435634085121` | credit card | green, blue | yes |
-| 64 | 😞 | `5832603138867072153` | disappointed face | green, blue | yes |
-| 65 | 🤝 | `5832584382744890735` | handshake | blue, green, orange | yes |
-| 66 | 🍌 | `5803126675235409895` | banana | brown, blue, green | yes |
-| 67 | 🥂 | `5845830268044185765` | clinking glasses | green, black | yes |
-| 68 | ✋ | `5845880789744488517` | raised hand | black, green | yes |
-| 69 | 👍 | `5832588566043036828` | thumbs up sign | black, green | yes |
-| 70 | ☝️ | `5832563590808211234` | white up pointing index | yellow, orange | yes |
-| 71 | 😏 | `5832521895265701137` | smirking face | green | yes |
-| 72 | 🔭 | `5832684940814192333` | telescope | white, green, blue | yes |
-| 73 | 😰 | `5832562469821746227` | face with open mouth and cold sweat | green | yes |
-| 74 | 😄 | `5832450835031788642` | smiling face with open mouth and smiling eyes | green, gray, white | yes |
-| 75 | 😢 | `5832564050369711570` | crying face | green, blue | yes |
-| 76 | 🫣 | `5832184130447609502` | face with peeking eye | blue | yes |
-| 77 | 😈 | `5832590898210278688` | smiling face with horns | green, blue | yes |
-| 78 | 🏋️ | `5832651319810198805` | weight lifter | green | yes |
-| 79 | 🤢 | `5834600998739381814` | nauseated face | green | yes |
-| 80 | 🥇 | `5832553695203560711` | first place medal | green, blue | yes |
-| 81 | 🏆 | `5832496894261071430` | trophy | green, blue | yes |
-| 82 | 😊 | `5832626486309293358` | smiling face with smiling eyes | green, blue | yes |
-| 83 | 🚽 | `5832533925469098183` | toilet | gray | yes |
-| 84 | 🚽 | `5848315971776811004` | toilet | white, green, gray | yes |
-| 85 | 💧 | `5832618763958095771` | droplet | gold, blue, cyan | yes |
-| 86 | 😱 | `5832225005651365030` | face screaming in fear | green, blue | yes |
-| 87 | 🙁 | `5843730419878464962` | slightly frowning face | green | yes |
-| 88 | 😐 | `5931560559756447270` | neutral face | green, black | yes |
-| 89 | 😣 | `5832592787995889111` | persevering face | green, blue | yes |
-| 90 | 😷 | `5832569337474452477` | face with medical mask | green, gray | yes |
-| 91 | 🤨 | `5832395820795693898` | face with one eyebrow raised | green, blue | yes |
-| 92 | 📰 | `5843425996891492307` | newspaper | green, black | yes |
-| 93 | 🃏 | `5847925855602347660` | playing card black joker | green, red | yes |
-| 94 | ❤️ | `5832702502935465153` | heavy black heart | green, red | yes |
-| 95 | 🤔 | `5886332191897555942` | thinking face | green | yes |
-| 96 | 🍔 | `5832687303046204624` | hamburger | green, blue | yes |
-| 97 | 👊 | `5832508842860088429` | fisted hand sign | green | yes |
-| 98 | 🔫 | `5834734628056863017` | pistol | green, black | yes |
-| 99 | 🔫 | `5847957479446547693` | pistol | beige, black | yes |
-| 100 | 🏃‍♂️ | `5832427444639895002` | runner + male sign | green | yes |
-| 101 | 💃 | `5845858198216512116` | dancer | green, white, blue | yes |
-| 102 | 😊 | `5848259261028634661` | smiling face with smiling eyes | blue | yes |
-| 103 | 💃 | `5846118456054779532` | dancer | green | yes |
-| 104 | 💩 | `5843887194774703137` | pile of poo | beige, black, brown | yes |
-| 105 | 🤨 | `5843611058442342544` | face with one eyebrow raised | green, blue | yes |
-| 106 | 🤷‍♀️ | `5843851044034974267` | shrug + female sign | green, black, blue | yes |
-| 107 | 🚘 | `5845715987554372896` | oncoming automobile | green, black, blue | yes |
-| 108 | 🏃‍♂️ | `5848217612730765620` | runner + male sign | red | yes |
-| 109 | 😌 | `5848402944864554253` | relieved face | green, blue | yes |
-| 110 | 🤌 | `5848369328155528601` | pinched fingers | green, brown, blue | yes |
-| 111 | 🧘 | `5847977738807283401` | person in lotus position | blue, green | yes |
-| 112 | 🙄 | `5848289755296435502` | face with rolling eyes | green, blue | yes |
-| 113 | 🎮 | `5850475451268469732` | video game | green, blue | yes |
-| 114 | 💩 | `5929336702999989629` | pile of poo | green, blue, brown | yes |
-| 115 | 💃 | `5850264052978159801` | dancer | green | yes |
-| 116 | 🤣 | `5848387259643990159` | rolling on the floor laughing | green, blue | yes |
-| 117 | 🤬 | `5850544050486119759` | serious face with symbols covering mouth | red, orange | yes |
-| 118 | 😓 | `5850304528749956999` | face with cold sweat | green, blue | yes |
-| 119 | 📸 | `5850365843703074164` | camera with flash | white | yes |
-| 120 | 😂 | `5949750128507097348` | face with tears of joy | green, blue | yes |
-| 121 | 😆 | `5848480726722286913` | smiling face with open mouth and tightly-closed eyes | green, blue | yes |
-| 122 | 💤 | `5850236363324001582` | sleeping symbol | green, blue | yes |
-| 123 | 💸 | `5850343127621046732` | money with wings | green | yes |
-| 124 | 🔞 | `5859658366225223187` | no one under eighteen symbol | green | yes |
-| 125 | 🤔 | `5850710428929232183` | thinking face | green, blue | yes |
-| 126 | 😓 | `5850353912283926295` | face with cold sweat | green, blue, brown | yes |
-| 127 | 💨 | `5850465435404733948` | dash symbol | green, pink, gray | yes |
-| 128 | 😵 | `5850233013249510652` | dizzy face | green, brown | yes |
-| 129 | 🕯 | `5850217023086267940` | candle | green, blue, gold | yes |
-| 130 | 😨 | `5850551837261827945` | fearful face | green, blue | yes |
-| 131 | ☀️ | `5850485295333510617` | black sun with rays | green, blue | yes |
-| 132 | 🐱 | `5850699094510538297` | cat face | green, blue | yes |
-| 133 | 🧼 | `5857421087695965811` | bar of soap | blue, green | yes |
-| 134 | 🔍 | `5861877498517654958` | left-pointing magnifying glass | green | yes |
-| 135 | 🔑 | `5859403554405485775` | key | gray, white | yes |
-| 136 | 🕶 | `5859355820138959282` | dark sunglasses | blue, green | yes |
-| 137 | 🖕 | `5859481997688180495` | reversed hand with middle finger extended | green, blue | yes |
-| 138 | ➡️ | `5859424732889222551` | black rightwards arrow | green | yes |
-| 139 | 🍆 | `5859533859418279473` | aubergine | blue | yes |
-| 140 | 🧠 | `5859416770019856426` | brain | green, blue | yes |
-| 141 | 🥤 | `5859495445230783591` | cup with straw | green, blue | yes |
-| 142 | 💼 | `5861996610845675576` | briefcase | green, black, brown | yes |
-| 143 | 🚬 | `5859246929833102502` | smoking symbol | green, blue, white | yes |
-| 144 | 🪄 | `5861468694940487293` | magic wand | blue, green | yes |
-| 145 | 😞 | `5861783460208708935` | disappointed face | green, blue | yes |
-| 146 | 👮 | `5866415724171366022` | police officer | gray | yes |
-| 147 | ⚔️ | `5960800074337359179` | crossed swords | gray, green, black | yes |
-| 148 | 👁 | `5992440763399539920` | eye | green, blue | yes |
-| 149 | ⚔️ | `5961026285969871296` | crossed swords | gray, green, black | yes |
-| 150 | 🤢 | `5958671557264937651` | nauseated face | green, black, blue | yes |
-| 151 | 😠 | `5771497256167413008` | angry face | green, blue | yes |
-| 152 | 🪖 | `5773639813487924348` | military helmet | gray, black | yes |
-| 153 | 🍺 | `5774129504184178341` | beer mug | green | yes |
-| 154 | 🐍 | `5774159302667278129` | snake | green, brown | yes |
-| 155 | 🍜 | `5773687277171513662` | steaming bowl | green, blue | yes |
-| 156 | 👷 | `5776235541397772346` | construction worker | blue, green | yes |
-| 157 | 🎉 | `5773894045487077132` | party popper | green, blue | yes |
-| 158 | 💪 | `5774127867801638499` | flexed biceps | green, blue | yes |
-| 159 | 🥷 | `5773896119956280256` | ninja | green, blue | yes |
-| 160 | 😖 | `5773917805246158598` | confounded face | green | yes |
-| 161 | 🤔 | `5776259928222078479` | thinking face | green, yellow, beige | yes |
-| 162 | 😨 | `5773909322685748270` | fearful face | green, yellow | yes |
-| 163 | 👋 | `5773692362412790978` | waving hand sign | green | yes |
-| 164 | 👋 | `5775967939165427360` | waving hand sign | green | yes |
-| 165 | 😲 | `5774021120684464405` | astonished face | green | yes |
-| 166 | ✍️ | `5773770758450845376` | writing hand | green, brown | yes |
-| 167 | 🔮 | `5776289387402760963` | crystal ball | green, yellow | yes |
-| 168 | 👨‍🎨 | `5776026780217382408` | man + artist palette | green | yes |
-| 169 | 🗺 | `5773894251645507386` | world map | green, yellow, beige | yes |
-| 170 | 🌿 | `5776263192397223030` | herb | green, orange | yes |
-| 171 | 🥤 | `5774086082064815840` | cup with straw | green | yes |
-| 172 | 😞 | `5773757040325301107` | disappointed face | green, blue, brown | yes |
-| 173 | 🙏 | `5773947324556383889` | person with folded hands | black, green, gray | yes |
-| 174 | 🤨 | `5775981249269078163` | face with one eyebrow raised | red | yes |
-| 175 | 👸 | `5774084170804367871` | princess | green, yellow, pink | yes |
-| 176 | 😋 | `5961004209837970302` | face savouring delicious food | blue, green | yes |
-| 177 | 🇫🇷 | `5958768713720140845` | regional indicator symbol letter f + regional indicator symbol letter r | red, green | yes |
-| 178 | 🏴‍☠️ | `5960940356559181365` | waving black flag + skull and crossbones | black, green, brown | yes |
-| 179 | 🥀 | `5961052480975410278` | wilted flower | green, blue | yes |
-| 180 | 🥱 | `5958698108752762347` | yawning face | blue | yes |
-| 181 | 👒 | `5961042379212330511` | womans hat | brown, blue, green | yes |
-| 182 | 🙄 | `5960850948224993708` | face with rolling eyes | green, blue | yes |
-| 183 | 💋 | `5960973681210430405` | kiss mark | green, red | yes |
-| 184 | 😁 | `5960645610133527078` | grinning face with smiling eyes | green, blue | yes |
-| 185 | 🙈 | `5960827450458904160` | see-no-evil monkey | green | yes |
-| 186 | 🤬 | `5960916059929187328` | serious face with symbols covering mouth | brown, red, blue | yes |
-| 187 | 🤭 | `5960837938769040272` | smiling face with smiling eyes and hand covering mouth | green, blue | yes |
-| 188 | 👥 | `5960860100800287659` | busts in silhouette | green, red, blue | yes |
-| 189 | 👵 | `5960906662540743354` | older woman | gray, green, blue | yes |
-| 190 | 😑 | `5971844776012551840` | expressionless face | red, green, beige | yes |
-| 191 | 👍 | `5775916214874281431` | thumbs up sign | green, blue | yes |
-| 192 | 🤔 | `5778265132488463952` | thinking face | green, blue | yes |
-| 193 | 🧞‍♀️ | `5778163681065964877` | genie + female sign | green, black | yes |
-| 194 | 🕺 | `5775976335826491389` | man dancing | blue | yes |
-| 195 | 📞 | `5776104497650603182` | telephone receiver | blue, brown, red | yes |
-| 196 | 🤗 | `5778405887156691085` | hugging face | blue, green | yes |
-| 197 | 👨‍⚕️ | `5778437579720367020` | man + staff of aesculapius | white | yes |
-| 198 | 😎 | `5778449541204285011` | smiling face with sunglasses | blue | yes |
-| 199 | 😐 | `5776379852298916650` | neutral face | blue | yes |
-| 200 | 😐 | `5778631634932733803` | neutral face | blue, green | yes |
+The number in the table is the number printed on the picture above it. Copy the ID exactly.
+
+Message: `<tg-emoji emoji-id="ID">FALLBACK</tg-emoji>`
+
+Button: `"icon_custom_emoji_id": "ID"`
+
+## kockrlandemojipack, picture 1
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/1.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5825753765541580659` | green frog waving hello | ✋ | yes |
+| 2 | `5832260147073780752` | green frog with fedora hat | 🎩 | yes |
+| 3 | `5859591738397561346` | empty with small frog corner | 🤗 | yes |
+| 4 | `5823706865732684874` | green frog raising hand | 👋 | yes |
+| 5 | `5990281863728468779` | green frog crying cheering | 👋 | yes |
+| 6 | `5846132869965024622` | green frog drinking coffee | ☕️ | yes |
+| 7 | `5843949948541864880` | green frog mouth open with spatula | 🍻 | yes |
+| 8 | `5823689256366771156` | green frog with money | 💸 | yes |
+| 9 | `5832384984593206481` | green frog raining money | 💰 | yes |
+| 10 | `5825534997087391628` | green frog in suit | 🍒 | yes |
+| 11 | `5778476195771323325` | green frog in suit big eyes | 👀 | yes |
+| 12 | `5859555733686717474` | green frog with gas mask and woman | 🍒 | yes |
+| 13 | `5845740017896394081` | green frog with headphones | 🎧 | yes |
+| 14 | `5857298354710515308` | green frog kissing blush | 🙈 | yes |
+| 15 | `5832195314542447730` | green DJ frog with sunglasses | 🎧 | yes |
+| 16 | `5832587969042582864` | green frog smoking | 👏 | yes |
+| 17 | `5832614688034131571` | green frog wide eyes happy | 😐 | yes |
+| 18 | `5848468842547777394` | green frog wide eyes sad | 🙁 | yes |
+| 19 | `5847995391122869577` | green frog with sausage | 🍆 | yes |
+| 20 | `5848141329816620378` | green frog sitting smiling | 😊 | yes |
+
+## kockrlandemojipack, picture 2
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/2.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5832417682179232547` | green frog sitting blushing | ☺️ | yes |
+| 2 | `5832672073092173081` | green frog sitting shy | 😡 | yes |
+| 3 | `5848065364730055999` | green frog standing hands on hips | 😡 | yes |
+| 4 | `5931640115435670939` | green frog sitting | 😣 | yes |
+| 5 | `5832717827378776916` | green frog bored hand on cheek | 😔 | yes |
+| 6 | `5832710135092350002` | green frog with cigarette | 😔 | yes |
+| 7 | `5846130524912881914` | green frog sad | 😭 | yes |
+| 8 | `5859484149466794803` | green frog sitting drinking juice | 😭 | yes |
+| 9 | `5823187398028168504` | green frog in rain with umbrella | 💧 | yes |
+| 10 | `5859227881653145513` | coffee cup from above | 😔 | yes |
+| 11 | `5846197380373810711` | green frog smug sleepy | 🤔 | yes |
+| 12 | `5832166379347776054` | green frog thinking | 🤔 | yes |
+| 13 | `5846089035528802815` | green frog big eyes happy | 🤔 | yes |
+| 14 | `5832636231590087941` | clown frog rainbow hair | 🤡 | yes |
+| 15 | `5848253857959775691` | clown frog wiping tear | 🤡 | yes |
+| 16 | `5834796183528147995` | clown frog tired smoking | 🤡 | yes |
+| 17 | `5832194502793629415` | frog puppet lying down | 🤟 | yes |
+| 18 | `5832273822249651614` | green frog drinking wine | 🍷 | yes |
+| 19 | `5832391457108921227` | green frog in sunglasses black coat | 😎 | yes |
+| 20 | `5832366400269716756` | green frog mouse ears | 🐀 | yes |
+
+## kockrlandemojipack, picture 3
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/3.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5832262767003831740` | green frog thumbs up | 👍 | yes |
+| 2 | `5832418871885172599` | green frog worried | 🙅‍♂️ | yes |
+| 3 | `5832287978461859247` | green frog staring | 👌 | yes |
+| 4 | `5832302877703409213` | nurse frog with red cross hat | 🏥 | yes |
+| 5 | `5832249220676980347` | green frog holding torch | 🔥 | yes |
+| 6 | `5832498930075569576` | green frog refusing disgusted | 😒 | yes |
+| 7 | `5832199970286996935` | green frog hugging teddy bear | 🤗 | yes |
+| 8 | `5832259807771364340` | green frog angry | 🙅‍♂️ | yes |
+| 9 | `5992163643519669293` | green frog surprised | 👍 | yes |
+| 10 | `5832330099206131916` | green frog turned away drooling | 😢 | yes |
+| 11 | `5832181050956057704` | green frog turned away | 😒 | yes |
+| 12 | `5861931460486761846` | green frog on blue sofa | 😰 | yes |
+| 13 | `5846212335449935664` | green frog watching anime laptop | 👧 | yes |
+| 14 | `5848478235641253452` | green frog reading book | 📖 | yes |
+| 15 | `5931374321384557692` | green frog with glasses reading paper | ✏️ | yes |
+| 16 | `5848357242117557630` | two frogs in meeting smoking | 👥 | yes |
+| 17 | `5832168213298809949` | green frog mouth open | 🙊 | yes |
+| 18 | `5848141969766747959` | frog engineer with helmet and computer | 🖥 | yes |
+| 19 | `5832202637461687208` | green hacker frog with sunglasses matrix | 😎 | yes |
+| 20 | `5845693314422017237` | green frog typing on keyboard | ⌨️ | yes |
+
+## kockrlandemojipack, picture 4
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/4.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5847950190887046211` | green frog on phone | 📞 | yes |
+| 2 | `5859411701958446805` | green frog holding bank card | 💳 | yes |
+| 3 | `5832391435634085121` | green frog paying with card at laptop | 💳 | yes |
+| 5 | `5832584382744890735` | two frogs shaking hands | 🤝 | yes |
+| 6 | `5803126675235409895` | green frog in banana boat | 🍌 | yes |
+| 7 | `5845830268044185765` | green frog in tuxedo with drink | 🥂 | yes |
+| 8 | `5845880789744488517` | green frog in tuxedo waving | ✋ | yes |
+| 9 | `5832588566043036828` | green frog in tuxedo big eyes | 👍 | yes |
+| 10 | `5832563590808211234` | yellow hand pointing up | ☝️ | yes |
+| 11 | `5832521895265701137` | green frog resting smiling | 😏 | yes |
+| 12 | `5832684940814192333` | green frog with binocular eyes | 🔭 | yes |
+| 13 | `5832562469821746227` | green frog sweating nervous | 😰 | yes |
+| 14 | `5832450835031788642` | green frog big teeth grin | 😄 | yes |
+| 15 | `5832564050369711570` | green frog crying covering eyes | 😢 | yes |
+| 16 | `5832184130447609502` | green frog in blue hood | 🫣 | yes |
+| 17 | `5832590898210278688` | green frog rubbing hands | 😈 | yes |
+| 18 | `5832651319810198805` | muscular green frog | 🏋️ | yes |
+| 19 | `5834600998739381814` | green frog suspicious close | 🤢 | yes |
+| 20 | `5832553695203560711` | green frog arms up cheering | 🥇 | yes |
+
+## kockrlandemojipack, picture 5
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/5.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5832496894261071430` | small green frog flexing | 🏆 | yes |
+| 2 | `5832626486309293358` | green frog happy crying | 😊 | yes |
+| 3 | `5832533925469098183` | toilet door sign | 🚽 | yes |
+| 4 | `5848315971776811004` | green frog on toilet | 🚽 | yes |
+| 5 | `5832618763958095771` | green frog in yellow raincoat | 💧 | yes |
+| 6 | `5832225005651365030` | green frog shocked | 😱 | yes |
+| 7 | `5843730419878464962` | green frog sad front | 🙁 | yes |
+| 8 | `5931560559756447270` | green frog big wet eyes close | 😐 | yes |
+| 9 | `5832592787995889111` | green frog messy crying | 😣 | yes |
+| 10 | `5832569337474452477` | green frog breathing COPIUM gas | 😷 | yes |
+| 11 | `5832395820795693898` | green frog chin up | 🤨 | yes |
+| 12 | `5843425996891492307` | green frog in black shirt | 📰 | yes |
+| 13 | `5847925855602347660` | green frog playing cards | 🃏 | yes |
+| 14 | `5832702502935465153` | green frog holding pink heart | ❤️ | yes |
+| 15 | `5886332191897555942` | green frog evil smile | 🤔 | yes |
+| 16 | `5832687303046204624` | green frog laughing pointing belly | 🍔 | yes |
+| 17 | `5832508842860088429` | green frog fist | 👊 | yes |
+| 18 | `5834734628056863017` | green frog with small camera gun | 🔫 | yes |
+| 19 | `5847957479446547693` | soldier frog with rifle | 🔫 | yes |
+| 20 | `5832427444639895002` | green frog walking | 🏃‍♂️ | yes |
+
+## kockrlandemojipack, picture 6
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/6.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5845858198216512116` | green frog in chicken costume | 💃 | yes |
+| 2 | `5848259261028634661` | green frog head in blue shirt back | 😊 | yes |
+| 3 | `5846118456054779532` | green frog in green suit dancing | 💃 | yes |
+| 4 | `5843887194774703137` | green frog holding SCAM sign | 💩 | yes |
+| 5 | `5843611058442342544` | green frog shrugging | 🤨 | yes |
+| 6 | `5843851044034974267` | small green frog shrugging | 🤷‍♀️ | yes |
+| 7 | `5845715987554372896` | green frog with camera filming | 🚘 | yes |
+| 8 | `5848217612730765620` | red LIVE label | 🏃‍♂️ | yes |
+| 9 | `5848402944864554253` | green frog lying down | 😌 | yes |
+| 10 | `5848369328155528601` | green frog smug | 🤌 | yes |
+| 11 | `5847977738807283401` | green frog meditating | 🧘 | yes |
+| 12 | `5848289755296435502` | green frog sad looking up | 🙄 | yes |
+| 13 | `5850475451268469732` | green gamer frog red eyes headset | 🎮 | yes |
+| 14 | `5929336702999989629` | green frog dirty chocolate mouth | 💩 | yes |
+| 15 | `5850264052978159801` | green frog standing thin | 💃 | yes |
+| 16 | `5848387259643990159` | green frog laughing crying | 🤣 | yes |
+| 17 | `5850544050486119759` | red demon frog in fire screaming | 🤬 | yes |
+| 18 | `5850304528749956999` | sad green frog lying down | 😓 | yes |
+| 19 | `5850365843703074164` | white square | 📸 | yes |
+| 20 | `5949750128507097348` | green frog laughing hand on mouth | 😂 | yes |
+
+## kockrlandemojipack, picture 7
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/7.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5848480726722286913` | green frog grin pointing | 😆 | yes |
+| 2 | `5850236363324001582` | sleeping green frog with pillow | 💤 | yes |
+| 3 | `5850343127621046732` | happy green frog with money | 💸 | yes |
+| 4 | `5859658366225223187` | green frog clapping | 🔞 | yes |
+| 5 | `5850710428929232183` | green frog sly | 🤔 | yes |
+| 6 | `5850353912283926295` | nervous green frog eating at table | 😓 | yes |
+| 7 | `5850465435404733948` | green frog in pink lying with sushi | 💨 | yes |
+| 8 | `5850233013249510652` | green frog leaning on wall | 😵 | yes |
+| 9 | `5850217023086267940` | green frog holding candle | 🕯 | yes |
+| 10 | `5850551837261827945` | green frog upside down | 😨 | yes |
+| 11 | `5850485295333510617` | green frog sweating | ☀️ | yes |
+| 12 | `5850699094510538297` | green frog cat ears | 🐱 | yes |
+| 13 | `5857421087695965811` | green frog washing hair in shower | 🧼 | yes |
+| 14 | `5861877498517654958` | green frog side look | 🔍 | yes |
+| 15 | `5859403554405485775` | START coin slot | 🔑 | yes |
+| 16 | `5859355820138959282` | green frog with sunset sunglasses | 🕶 | yes |
+| 17 | `5859481997688180495` | excited green frog fists | 🖕 | yes |
+| 18 | `5859424732889222551` | green frog holding NEXT GAME sign | ➡️ | yes |
+| 19 | `5859533859418279473` | fat blue shirt frog | 🍆 | yes |
+| 20 | `5859416770019856426` | green frog saluting | 🧠 | yes |
+
+## kockrlandemojipack, picture 8
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/8.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5859495445230783591` | green frog with energy drink | 🥤 | yes |
+| 2 | `5861996610845675576` | business frog with briefcase | 💼 | yes |
+| 3 | `5859246929833102502` | green frog smoking wide eyes | 🚬 | yes |
+| 4 | `5861468694940487293` | wizard frog with hat | 🪄 | yes |
+| 5 | `5861783460208708935` | bearded frog smoking | 😞 | yes |
+| 6 | `5866415724171366022` | small frog behind bars | 👮 | yes |
+| 7 | `5960800074337359179` | frog hand holding sword right | ⚔️ | yes |
+| 8 | `5992440763399539920` | green frog bald front | 👁 | yes |
+| 9 | `5961026285969871296` | frog hand holding sword left | ⚔️ | yes |
+| 10 | `5958671557264937651` | angry green frog | 🤢 | yes |
+| 11 | `5771497256167413008` | green frog looking up annoyed | 😠 | yes |
+| 12 | `5773639813487924348` | old photo soldier frog | 🪖 | yes |
+| 13 | `5774129504184178341` | green frog with beer | 🍺 | yes |
+| 14 | `5774159302667278129` | rough frog with bandana smoking | 🐍 | yes |
+| 15 | `5773687277171513662` | green frog eating noodles | 🍜 | yes |
+| 16 | `5776235541397772346` | green frog with cap and spray can | 👷 | yes |
+| 17 | `5773894045487077132` | green frog covered in pills | 🎉 | yes |
+| 18 | `5774127867801638499` | green frog with big muscles | 💪 | yes |
+| 19 | `5773896119956280256` | blue ninja frog fast | 🥷 | yes |
+| 20 | `5773917805246158598` | green frog puffed cheeks | 😖 | yes |
+
+## kockrlandemojipack, picture 9
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/9.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5776259928222078479` | green frog with straw hat covering mouth | 🤔 | yes |
+| 2 | `5773909322685748270` | green frog with straw hat | 😨 | yes |
+| 3 | `5773692362412790978` | green frog looking right | 👋 | yes |
+| 4 | `5775967939165427360` | green frog looking left | 👋 | yes |
+| 5 | `5774021120684464405` | green frog with binoculars | 😲 | yes |
+| 6 | `5773770758450845376` | detective frog with hat smoking pipe | ✍️ | yes |
+| 7 | `5776289387402760963` | yellow hair ninja frog crying | 🔮 | yes |
+| 8 | `5776026780217382408` | painter frog with red beret | 👨‍🎨 | yes |
+| 9 | `5773894251645507386` | green frog with treasure map | 🗺 | yes |
+| 10 | `5776263192397223030` | farmer frog with plant | 🌿 | yes |
+| 11 | `5774086082064815840` | green frog with iced coffee | 🥤 | yes |
+| 12 | `5773757040325301107` | green frog hugging teddy bear sitting | 😞 | yes |
+| 13 | `5773947324556383889` | green frog holding THANK YOU SO MUCH sign | 🙏 | yes |
+| 14 | `5775981249269078163` | red brick wall | 🤨 | yes |
+| 15 | `5774084170804367871` | princess frog with gold crown | 👸 | yes |
+| 16 | `5961004209837970302` | green frog shy hands | 😋 | yes |
+| 17 | `5958768713720140845` | French frog with beret and bread | 🇫🇷 | yes |
+| 18 | `5960940356559181365` | pirate frog with hat | 🏴‍☠️ | yes |
+| 19 | `5961052480975410278` | sad green frog with flower | 🥀 | yes |
+| 20 | `5958698108752762347` | sleepy frog in purple pajamas | 🥱 | yes |
+
+## kockrlandemojipack, picture 10
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/kockrlandemojipack/10.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5961042379212330511` | blushing frog with bucket hat | 👒 | yes |
+| 2 | `5960850948224993708` | green frog bored leaning | 🙄 | yes |
+| 3 | `5960973681210430405` | two frogs kissing with heart | 💋 | yes |
+| 4 | `5960645610133527078` | green frog laughing big teeth | 😁 | yes |
+| 5 | `5960827450458904160` | green frog blushing fingers | 🙈 | yes |
+| 6 | `5960916059929187328` | brown green frog screaming blurry | 🤬 | yes |
+| 7 | `5960837938769040272` | green frog giggling | 🤭 | yes |
+| 8 | `5960860100800287659` | two frogs friends laughing | 👥 | yes |
+| 9 | `5960906662540743354` | grandma frog with grey hair and glasses | 👵 | yes |
+| 10 | `5971844776012551840` | rich frog in armchair | 😑 | yes |
+| 11 | `5775916214874281431` | happy green frog big thumbs up | 👍 | yes |
+| 12 | `5778265132488463952` | green frog bored | 🤔 | yes |
+| 13 | `5778163681065964877` | green frog crying hands together | 🧞‍♀️ | yes |
+| 14 | `5775976335826491389` | fat blue frog waving | 🕺 | yes |
+| 15 | `5776104497650603182` | fat blue frog with red phone | 📞 | yes |
+| 16 | `5778405887156691085` | two fat blue frogs | 🤗 | yes |
+| 17 | `5778437579720367020` | nurse fat frog white red cross | 👨‍⚕️ | yes |
+| 18 | `5778449541204285011` | fat blue frog with sunglasses | 😎 | yes |
+| 19 | `5776379852298916650` | fat blue frog standing | 😐 | yes |
+| 20 | `5778631634932733803` | fat blue frog looking | 😐 | yes |

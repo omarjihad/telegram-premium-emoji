@@ -1,77 +1,107 @@
 # `By: Ahmed Abd - @SRK_96`
 
-69 emoji. Style: mixed logos: clubs, brands, cartoons.
+68 emoji. Style: mixed logos: clubs, brands, cartoons.
 
 See them in Telegram: https://t.me/addemoji/Ahmedabd23
 
-| # | Emoji | ID | Keyword | Colors | Animated |
-|--|--|--|--|--|--|
-| 1 | 🫡 | `5332467717804924854` | saluting face | blue, gray | no |
-| 2 | 🍎 | `5332561309437270889` | red apple | black | no |
-| 3 | 👑 | `5332820102691693499` | crown | orange, beige, white | no |
-| 4 | 💙 | `5332268981078204632` | blue heart | gold, orange, yellow | no |
-| 5 | 💯 | `5332702837199609476` | hundred points symbol | pink, red, blue | no |
-| 6 | 👌 | `5332823920917617924` | ok hand sign | orange, brown | no |
-| 7 | 🍎 | `5332552672258040256` | red apple | white | no |
-| 8 | ⭐ | `5335005433591504748` | white medium star | blue | no |
-| 9 | ❤ | `5334786841230974661` | heavy black heart | black, red | no |
-| 10 | 🇮🇶 | `5334775631366331709` | regional indicator symbol letter i + regional indicator symbol letter q | black, red, white | no |
-| 11 | 🧡 | `5334656072361713693` | orange heart | orange, red, yellow | no |
-| 12 | 🍎 | `5337242415768019353` | red apple | black, blue | no |
-| 13 | 🎧 | `5339523683352322675` | headphone | black | no |
-| 14 | ❤️ | `5339413362822357610` | heavy black heart | black, red | no |
-| 15 | 🧑‍⚕ | `5341387935381986865` | adult + staff of aesculapius | black | no |
-| 16 | 💊 | `5341641918273036691` | pill | blue | no |
-| 17 | 💉 | `5341402525385891912` | syringe | black, gray, cyan | no |
-| 18 | 😎 | `5341502701203103643` | smiling face with sunglasses | black | no |
-| 19 | 😎 | `5341766506684358444` | smiling face with sunglasses | black | no |
-| 20 | 🍏 | `5341616509246514373` | green apple | black, gray | no |
-| 21 | 🍏 | `5341404380811764578` | green apple | black, cyan, purple | no |
-| 22 | 💙 | `5341617174966443671` | blue heart | blue | no |
-| 23 | 🔫 | `5341458544644334026` | pistol | black, white | no |
-| 24 | 🔫 | `5343609760618912750` | pistol | white, black, gray | no |
-| 25 | 🔫 | `5343777612235808864` | pistol | yellow | no |
-| 26 | 🫥 | `5341808837882028707` | dotted line face | white, gray, black | no |
-| 27 | 🌟 | `5344008836095155884` | glowing star | black | no |
-| 28 | 🫡 | `5348454745721807323` | saluting face | beige, blue, white | no |
-| 29 | 🍎 | `5354808879253299629` | red apple | pink | no |
-| 30 | 🤴 | `5364238222253631309` | prince | beige, yellow, brown | no |
-| 31 | ❤️ | `5366584249354823216` | heavy black heart | red, black | no |
-| 32 | 💜 | `5368626433289626241` | purple heart | purple | no |
-| 33 | 🐆 | `5381968740604715009` | leopard | black | no |
-| 34 | 🐆 | `5384146774355091029` | leopard | red | no |
-| 35 | 😍 | `5384525079369490178` | smiling face with heart-shaped eyes | gold, yellow, green | no |
-| 36 | 2⃣ | `5384341581186736908` | digit two + combining enclosing keycap | blue, white | no |
-| 37 | 3⃣ | `5382030051262865989` | digit three + combining enclosing keycap | green, white | no |
-| 38 | 🐱 | `5391149147300568492` | cat face | gray | no |
-| 39 | 🥤 | `5404722953352912964` | cup with straw | red, blue, white | no |
-| 40 | ❤️ | `5409186347791425289` | heavy black heart | white, beige, brown | no |
-| 41 | 🌮 | `5339155540230545379` | taco | white, red, yellow | no |
-| 42 | 🚙 | `5346115272740710223` | recreational vehicle | gray | no |
-| 43 | 🏆 | `5348520836678559554` | trophy | black | no |
-| 44 | ⚽️ | `5363852718874042817` | soccer ball | purple | no |
-| 45 | ⚽️ | `5361967236821035660` | soccer ball | blue | no |
-| 46 | 🦅 | `5373068292762116598` | eagle | black | no |
-| 47 | 🐺 | `5373267411740926844` | wolf face | black | no |
-| 48 | 🦁 | `5372873593304654397` | lion face | black | no |
-| 49 | ⚔ | `5373278393972302596` | crossed swords | black | no |
-| 50 | 🧡 | `5375205030401942345` | orange heart | orange | no |
-| 51 | 🏆 | `5388682676431496106` | trophy | orange, brown | no |
-| 52 | ❤️ | `5416035167066139858` | heavy black heart | red, pink | no |
-| 53 | ⚽️ | `5420558807010912272` | soccer ball | red, pink | no |
-| 54 | 💙 | `5422746839445152215` | blue heart | blue | no |
-| 55 | 💛 | `5463172042297713771` | yellow heart | yellow | no |
-| 56 | 💜 | `5463172540513920482` | purple heart | purple | no |
-| 57 | 💙 | `5465263691370865900` | blue heart | blue | no |
-| 58 | ❤️ | `5467507154653030486` | heavy black heart | red | no |
-| 59 | ❤️ | `5467928143052415534` | heavy black heart | red | no |
-| 60 | 🐐 | `5201849851003807728` | goat | black | no |
-| 61 | 🐐 | `5202078772760686433` | goat | red, green | no |
-| 62 | 🐐 | `5201811076039059119` | goat | yellow, blue, gold | no |
-| 63 | 💙 | `5201835458568398557` | blue heart | blue, white | no |
-| 64 | 🖤 | `5208893794937744045` | black heart | black | no |
-| 65 | 2⃣ | `5215321329460325304` | digit two + combining enclosing keycap | blue | no |
-| 66 | ❤️ | `5244441955051514167` | heavy black heart | black, brown | no |
-| 67 | 💙 | `5390882270917701016` | blue heart | blue, white | no |
-| 68 | ❤️ | `5395623652819481940` | heavy black heart | red, gray | no |
-| 69 | ❤️ | `5296400656922326643` | heavy black heart | black, white, green | no |
+The number in the table is the number printed on the picture above it. Copy the ID exactly.
+
+Message: `<tg-emoji emoji-id="ID">FALLBACK</tg-emoji>`
+
+Button: `"icon_custom_emoji_id": "ID"`
+
+## Ahmedabd23, picture 1
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/Ahmedabd23/1.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5332467717804924854` | dark blue wings shield emblem | 🫡 | no |
+| 2 | `5332561309437270889` | black Apple logo | 🍎 | no |
+| 3 | `5332820102691693499` | Real Madrid football club badge | 👑 | no |
+| 4 | `5332268981078204632` | FC Barcelona football club badge | 💙 | no |
+| 5 | `5332702837199609476` | Bayern Munich football club badge | 💯 | no |
+| 6 | `5332823920917617924` | gold Mercedes logo | 👌 | no |
+| 7 | `5332552672258040256` | white Apple logo | 🍎 | no |
+| 8 | `5335005433591504748` | UEFA Champions League logo | ⭐ | no |
+| 9 | `5334786841230974661` | black red spinning star eye symbol | ❤ | no |
+| 10 | `5334775631366331709` | Iraq flag brush paint | 🇮🇶 | no |
+| 11 | `5334656072361713693` | Manchester United football club badge | 🧡 | no |
+| 12 | `5337242415768019353` | black Apple logo with blue glow | 🍎 | no |
+| 13 | `5339523683352322675` | white earbuds outline | 🎧 | no |
+| 14 | `5339413362822357610` | red white fan emblem | ❤️ | no |
+| 15 | `5341387935381986865` | black doctor silhouette | 🧑‍⚕ | no |
+| 16 | `5341641918273036691` | blue pill capsule | 💊 | no |
+| 17 | `5341402525385891912` | syringe with drops | 💉 | no |
+| 18 | `5341502701203103643` | black aviator sunglasses | 😎 | no |
+| 19 | `5341766506684358444` | black round sunglasses | 😎 | no |
+| 20 | `5341616509246514373` | black glossy Apple logo | 🍏 | no |
+
+## Ahmedabd23, picture 2
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/Ahmedabd23/2.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5341404380811764578` | colorful glow Apple logo | 🍏 | no |
+| 2 | `5341617174966443671` | blue Samsung logo | 💙 | no |
+| 3 | `5341458544644334026` | black PUBG character with helmet | 🔫 | no |
+| 4 | `5343609760618912750` | black white PUBG logo | 🔫 | no |
+| 5 | `5343777612235808864` | orange PUBG Mobile logo | 🔫 | no |
+| 6 | `5341808837882028707` | anonymous suit with globe emblem | 🫥 | no |
+| 7 | `5344008836095155884` | Champions League star ball | 🌟 | no |
+| 8 | `5348454745721807323` | Inter Milan football club badge | 🫡 | no |
+| 9 | `5354808879253299629` | pink Apple logo | 🍎 | no |
+| 10 | `5364238222253631309` | golden ball football award | 🤴 | no |
+| 11 | `5366584249354823216` | red black eye symbol | ❤️ | no |
+| 12 | `5368626433289626241` | purple Apple logo | 💜 | no |
+| 13 | `5381968740604715009` | black Puma logo | 🐆 | no |
+| 14 | `5384146774355091029` | red Puma logo | 🐆 | no |
+| 15 | `5384525079369490178` | Spacetoon TV logo | 😍 | no |
+| 16 | `5384341581186736908` | MBC 2 TV logo | 2⃣ | no |
+| 17 | `5382030051262865989` | green MBC 3 TV logo | 3⃣ | no |
+| 18 | `5391149147300568492` | grey cartoon cat face | 🐱 | no |
+| 19 | `5404722953352912964` | Pepsi logo | 🥤 | no |
+| 20 | `5409186347791425289` | white flying bison cartoon | ❤️ | no |
+
+## Ahmedabd23, picture 3
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/Ahmedabd23/3.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5339155540230545379` | Lays chips logo | 🌮 | no |
+| 2 | `5346115272740710223` | silver Mercedes logo | 🚙 | no |
+| 3 | `5348520836678559554` | black trophy cup | 🏆 | no |
+| 4 | `5363852718874042817` | purple Premier League lion | ⚽️ | no |
+| 5 | `5361967236821035660` | LaLiga ball logo | ⚽️ | no |
+| 6 | `5373068292762116598` | black eagle head tattoo | 🦅 | no |
+| 7 | `5373267411740926844` | black wolf head | 🐺 | no |
+| 8 | `5372873593304654397` | black lion head | 🦁 | no |
+| 9 | `5373278393972302596` | black crossed swords with Arabic calligraphy | ⚔ | no |
+| 10 | `5375205030401942345` | orange Nickelodeon logo | 🧡 | no |
+| 11 | `5388682676431496106` | golden World Cup trophy | 🏆 | no |
+| 12 | `5416035167066139858` | red Arabic calligraphy | ❤️ | no |
+| 13 | `5420558807010912272` | Arsenal football club badge | ⚽️ | no |
+| 14 | `5422746839445152215` | Napoli football club badge | 💙 | no |
+| 15 | `5463172042297713771` | yellow Apple logo | 💛 | no |
+| 16 | `5463172540513920482` | purple beIN Sports HD logo | 💜 | no |
+| 17 | `5465263691370865900` | blue number 2 with ring | 💙 | no |
+| 18 | `5467507154653030486` | red letter C logo | ❤️ | no |
+| 19 | `5467928143052415534` | red letter C logo small | ❤️ | no |
+| 20 | `5201849851003807728` | black winged player CR7 | 🐐 | no |
+
+## Ahmedabd23, picture 4
+
+![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/Ahmedabd23/4.jpg)
+
+| Number | ID | What it looks like | Fallback | Moves |
+|--|--|--|--|--|
+| 1 | `5202078772760686433` | Portugal shirt RONALDO 7 | 🐐 | no |
+| 2 | `5201811076039059119` | yellow blue shirt RONALDO 7 | 🐐 | no |
+| 3 | `5201835458568398557` | Argentina shirt MESSI 10 | 💙 | no |
+| 5 | `5215321329460325304` | blue number 2 with plug | 2⃣ | no |
+| 6 | `5244441955051514167` | painting of bearded man in black headscarf | ❤️ | no |
+| 7 | `5390882270917701016` | Manchester City football club badge | 💙 | no |
+| 8 | `5395623652819481940` | AC Milan football club badge | ❤️ | no |
+| 9 | `5296400656922326643` | Palestine fist with flag | ❤️ | no |
