@@ -42,43 +42,43 @@ For the user, share this page: https://omarjihad.github.io/telegram-premium-emoj
 
 ## Pack styles
 
-- NewsEmoji (100): glossy colorful news icons, thick outlines
-- PlushPepes (85): cartoon plush frogs in many colors
-- Tag_store_top_1_by_fStikBot (47): black and white glossy objects and icons
-- GiftNews_icons (139): white symbols on rounded colored app tiles
-- bfla9pWACCDBDCBCACG_by_e4zybot (91): glossy colorful news icons, thick outlines
-- ucuccVip (130): mixed set: badges, letters, flags, status dots
-- PortalsPepesGold (60): cartoon frogs and characters in small scenes
-- Emoji_iRaQsTore_by_fStikBot (198): mixed set: arrows, crowns, payment logos, photos
-- aMkmACAJAHCBFFCACG_by_e4zybot (18): marketplace logos as icons, ribbons and shields
-- cwdinfo_aemoji (118): crypto and service logos, badges, orange digits
-- ComEmoji (72): flat round crypto and app logos
-- Ahmedabd23 (69): mixed logos: clubs, brands, cartoons
-- TonZnatokEmoji2 (189): blue cartoon frogs, stars and channel icons
-- kockrlandemojipack (200): green meme frogs, hand drawn
-- iqthon (200): Arabic and English names in decorated lettering
-- DMJTGStarsEmoji (36): golden stars, coins and star rewards
-- Patriot_Pack (199): mixed set: hearts, animals, faces, memes, brands
-- LoadingEmoji (108): loading spinners, dots and progress rings
-- DecorationEmojiPack (200): decorations: arrows, neon signs, social icons
-- Dollar_by_mf3bot (15): black shadow character with green eyes
-- business_emojis (150): flat business and shop illustrations
-- BirthdayCollection (60): birthday candles, cakes, balloons and gifts
-- opbrww (130): Arabic labels in gold and neon, game items
-- Ora_store (16): payment method logos on tiles
-- AlaaFadel (196): mixed set: coins, app icons, fruits, fire letters
-- ajdjaiuxsux_by_fStikBot (16): black horned cat in different glow colors
-- zeno78679977_by_fStikBot (200): soft pink and gothic decorations, angels, photos
-- SPermStatus (197): verified badges and stars in many colors
-- gifts_emoji_by_stickerparsebot (162): shiny 3D gift objects: teddy bears, helmets, rings
-- iartash (126): dark objects, bears, memes and photos
-- Edited_Emojis (68): edited classic yellow smileys and planets
-- zakarowich (44): light blue icons, digits and smileys
-- Tyler_Emojis (74): black and yellow marketplace items and characters
-- RansomNote (80): cut-out paper letters, digits and signs
-- CenterOfEmoji22890889 (149): mixed set: stars, badges, status icons
-- FestiveFontEmoji (60): gold balloon letters, digits and signs
-- IconsInTg (201): thin light blue outline interface icons
+- NewsEmoji (100, news): glossy colorful news icons, thick outlines
+- PlushPepes (85, frogs): cartoon plush frogs in many colors
+- Tag_store_top_1_by_fStikBot (47, mono): black and white glossy objects and icons
+- GiftNews_icons (139, icons): white symbols on rounded colored app tiles
+- bfla9pWACCDBDCBCACG_by_e4zybot (91, news): glossy colorful news icons, thick outlines
+- ucuccVip (130, mix): mixed set: badges, letters, flags, status dots
+- PortalsPepesGold (60, frogs): cartoon frogs and characters in small scenes
+- Emoji_iRaQsTore_by_fStikBot (198, mix): mixed set: arrows, crowns, payment logos, photos
+- aMkmACAJAHCBFFCACG_by_e4zybot (18, logos): marketplace logos as icons, ribbons and shields
+- cwdinfo_aemoji (118, crypto): crypto and service logos, badges, orange digits
+- ComEmoji (72, crypto): flat round crypto and app logos
+- Ahmedabd23 (69, logos): mixed logos: clubs, brands, cartoons
+- TonZnatokEmoji2 (189, frogs): blue cartoon frogs, stars and channel icons
+- kockrlandemojipack (200, frogs): green meme frogs, hand drawn
+- iqthon (200, names): Arabic and English names in decorated lettering
+- DMJTGStarsEmoji (36, stars): golden stars, coins and star rewards
+- Patriot_Pack (199, mix): mixed set: hearts, animals, faces, memes, brands
+- LoadingEmoji (108, loading): loading spinners, dots and progress rings
+- DecorationEmojiPack (200, decor): decorations: arrows, neon signs, social icons
+- Dollar_by_mf3bot (15, dark): black shadow character with green eyes
+- business_emojis (150, business): flat business and shop illustrations
+- BirthdayCollection (60, birthday): birthday candles, cakes, balloons and gifts
+- opbrww (130, games): Arabic labels in gold and neon, game items
+- Ora_store (16, payment): payment method logos on tiles
+- AlaaFadel (196, games): mixed set: coins, app icons, fruits, fire letters
+- ajdjaiuxsux_by_fStikBot (16, dark): black horned cat in different glow colors
+- zeno78679977_by_fStikBot (200, decor): soft pink and gothic decorations, angels, photos
+- SPermStatus (197, verified): verified badges and stars in many colors
+- gifts_emoji_by_stickerparsebot (162, gifts): shiny 3D gift objects: teddy bears, helmets, rings
+- iartash (126, mix): dark objects, bears, memes and photos
+- Edited_Emojis (68, faces): edited classic yellow smileys and planets
+- zakarowich (44, icons): light blue icons, digits and smileys
+- Tyler_Emojis (74, mix): black and yellow marketplace items and characters
+- RansomNote (80, letters): cut-out paper letters, digits and signs
+- CenterOfEmoji22890889 (149, mix): mixed set: stars, badges, status icons
+- FestiveFontEmoji (60, letters): gold balloon letters, digits and signs
+- IconsInTg (201, icons): thin light blue outline interface icons
 
 ## How to use an ID
 

@@ -6,74 +6,90 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'self' https://emojis-bot.omerjihad230.workers.dev https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
 <title>Telegram Premium Emoji IDs</title>
 <style>
-:root{--bg:#0f1a24;--card:#182735;--line:#2a3d4f;--tx:#eef5fa;--mut:#9db2c3;--ac:#4db5f5;--ink:#06131d}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif}
-main{max-width:1080px;margin:auto;padding:20px 14px 90px}
-h1{font-size:1.45rem;margin:0}
-header{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px}
-p{margin:4px 0;color:var(--mut)}
-button,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:8px 12px}
+:root{--bg:#0e1820;--card:#182731;--line:#294050;--tx:#f1f6f9;--mut:#a3b8c5;--ac:#58bdf7;--ink:#05131d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif}
+main{max-width:900px;margin:auto;padding:18px 14px 80px}
+header{display:flex;align-items:center;gap:12px;min-height:48px;margin-bottom:12px}
+h1{font-size:1.35rem;line-height:1.3;margin:0;flex:1;min-width:0}
+button,input{font:inherit;color:inherit;border:0;background:var(--card);border-radius:14px;min-height:48px;padding:8px 14px}
 button{cursor:pointer}
-button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-.pri{background:var(--ac);color:var(--ink);border-color:var(--ac);font-weight:600}
-#msg:empty{display:none}
-.bar{display:flex;gap:8px;flex-wrap:wrap}
-.bar input{flex:2 1 200px}.bar select{flex:1 1 150px;min-width:0}
-#msg.bad{color:#ff9c8f}
-#colors{display:flex;gap:8px;overflow-x:auto;padding:12px 2px}
-#colors button{flex:none;width:44px;border-radius:50%;padding:0}
-#colors button[aria-pressed=true]{outline:3px solid var(--tx);outline-offset:-5px}
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
-.e{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px;min-width:0}
-.e img,.e span{width:64px;height:64px;object-fit:contain}
-.e span{display:grid;place-items:center;font-size:38px;line-height:1}
-.e small{color:var(--mut);max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr;font-size:.75rem}
-#more{display:block;margin:18px auto}
-dialog{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:16px;width:min(420px,92vw);text-align:center}
-dialog::backdrop{background:#000a}
-dialog img,dialog span{width:128px;height:128px;object-fit:contain;font-size:90px;line-height:128px;display:block;margin:0 auto 8px}
-dialog code{display:block;direction:ltr;overflow-wrap:anywhere;background:var(--bg);border-radius:8px;padding:8px;margin:8px 0}
-dialog .col{display:grid;gap:8px}
-a{color:var(--ac)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+#lang{background:none;color:var(--mut);padding:8px}
+#back{width:48px;padding:0;display:grid;place-items:center}
+#back svg{width:24px;height:24px}[dir=ltr] #back svg{transform:scaleX(-1)}
+#q{width:100%;border:1px solid var(--line);margin-bottom:16px}
+#q::placeholder{color:var(--mut);opacity:1}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat{display:flex;flex-direction:column;align-items:center;padding:16px 8px 12px;border-radius:18px}
+.cat img{width:72px;height:72px;object-fit:contain;margin-bottom:8px}
+.cat b{font-weight:600}.cat small{color:var(--mut);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.e{aspect-ratio:1;padding:10px;min-height:0}
+.e img{width:100%;height:100%;object-fit:contain;display:block}
+#load{display:grid;justify-items:center;gap:12px;padding:72px 0;color:var(--mut)}
+#load.end{padding:24px 0}
+#load i{width:44px;height:44px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--ac);animation:r .8s linear infinite}
+@keyframes r{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){#load i{animation-duration:3s}}
+.msg{text-align:center;padding:56px 0;color:var(--mut)}.msg button{color:var(--tx);margin-top:12px}
+dialog{background:var(--card);color:var(--tx);border:0;border-radius:22px;width:min(380px,92vw);padding:20px;text-align:center}
+dialog::backdrop{background:#000b}
+dialog img{width:140px;height:140px;object-fit:contain;display:block;margin:0 auto 12px}
+dialog code{display:block;direction:ltr;margin-bottom:14px;font-size:1.05rem;color:var(--mut)}
+dialog div{display:grid;gap:8px}
+dialog button{background:var(--line)}dialog .pri{background:var(--ac);color:var(--ink);font-weight:700}
+dialog a{color:var(--ac);padding:8px}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
-<header><div><h1 data-t="title"></h1><p id="count"></p></div><button id="lang" type="button"></button></header>
-<p id="msg" role="status"></p>
-<div class="bar"><input id="q" type="search"><select id="pk"></select></div>
-<div id="colors" role="group"></div>
-<div id="grid"></div>
-<button id="more" type="button" data-t="more" hidden></button>
+<header><button id="back" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button><h1></h1><button id="lang" type="button"></button></header>
+<input id="q" type="search" enterkeyhint="search" autocomplete="off">
+<div id="view"></div>
+<div id="load" role="status"><i></i><span></span></div>
 </main>
 <dialog id="dlg"></dialog>
 <script>
-const RAW='https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.json',API='https://emojis-bot.omerjihad230.workers.dev/pv/',PAGE=120;
-const TX={ar:{title:'آيديات الملصقات المميزة',q:'ابحث بالإنگليزي: crown, fire, heart',all:'كل الحزم',more:'اعرض أكثر',n:n=>n+' ملصق',net:'بعض الصور ما انفتحت. جرب بعد دقيقة.',none:'ماكو ملصق بهذا البحث. جرب كلمة ثانية أو شيل اللون.',load:'ما انفتحت قائمة الملصقات. حدث الصفحة.',id:'انسخ الآيدي',tag:'انسخ كود الرسالة',done:'انسخ',tg:'شوفه متحرك بتليجرام',close:'سد',lang:'English'},
-en:{title:'Premium emoji IDs',q:'Search: crown, fire, heart',all:'All packs',more:'Show more',n:n=>n+' emoji',net:'Some pictures did not load. Try again in a minute.',none:'No emoji match. Try another word or clear the color.',load:'The emoji list did not load. Refresh the page.',id:'Copy ID',tag:'Copy message code',done:'Copied',tg:'See it move in Telegram',close:'Close',lang:'العربية'}};
-const COL={red:'#e5383b',orange:'#ff8c1a',gold:'#d4a017',yellow:'#ffd60a',green:'#38b000',cyan:'#22c7d6',blue:'#2f7df6',purple:'#8e44ec',pink:'#ff6fae',brown:'#8b5a2b',black:'#000',gray:'#8b939c',white:'#fff'};
-const $=i=>document.getElementById(i);let L=navigator.language.startsWith('ar')?'ar':'en',D=[],P=[],F=[],shown=0,color='';
-const pic=new Map(),got=new Map(),jobs=[];let active=0;
-function run(){while(active<4&&jobs.length){active++;const k=jobs.shift();fetch(API+k).then(r=>r.ok?r.json():Promise.reject()).then(o=>{for(const id in o)if(!pic.has(id)){pic.set(id,o[id]);paint(id)}}).catch(()=>{const n=got.get(k);if(n<3){got.set(k,n+1);setTimeout(()=>{jobs.push(k);run()},n*2500)}else say(TX[L].net,1)}).finally(()=>{active--;run()})}}
-function need(e){if(pic.has(e.id)||got.has(e.k))return;got.set(e.k,1);jobs.push(e.k);run()}
-function img(id){const i=new Image();i.alt='';i.src=pic.get(id);return i}
-function paint(id){for(const c of document.querySelectorAll(`[data-i="${id}"]`)){const s=c.querySelector('span');if(s){const i=img(id);i.onload=()=>s.replaceWith(i)}}}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)need(e.target.e)}),{rootMargin:'300px'});
-function face(e){if(pic.get(e.id))return img(e.id);const s=document.createElement('span');s.textContent=e.emoji;return s}
-function more(){const f=document.createDocumentFragment();for(const e of F.slice(shown,shown+PAGE)){const b=document.createElement('button');b.type='button';b.className='e';b.dataset.i=e.id;b.e=e;b.setAttribute('aria-label',e.keyword+' '+e.id);const s=document.createElement('small');s.textContent=e.keyword;b.append(face(e),s);b.onclick=()=>open_(e);f.append(b);io.observe(b)}$('grid').append(f);shown+=PAGE;$('more').hidden=shown>=F.length}
-const near={gold:['gold','yellow','orange'],yellow:['yellow','gold']};
-function filter(){const w=$('q').value.toLowerCase().trim().split(/\s+/).filter(Boolean),p=$('pk').value,c=near[color]||[color];F=D.filter(e=>(!p||e.pack===p)&&(!color||e.colors.some(x=>c.includes(x)))&&w.every(x=>e.s.includes(x)));$('grid').replaceChildren();shown=0;$('count').textContent=TX[L].n(F.length);if(!F.length){const n=document.createElement('p');n.textContent=TX[L].none;n.style.gridColumn='1/-1';$('grid').append(n);$('more').hidden=true}else more()}
-async function copy(t,b){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;$('dlg').append(a);a.select();document.execCommand('copy');a.remove()}const o=b.textContent;b.textContent=TX[L].done;setTimeout(()=>b.textContent=o,1200)}
-function open_(e){const d=$('dlg'),t=TX[L],box=document.createElement('div'),c=document.createElement('code'),col=document.createElement('div');need(e);box.dataset.i=e.id;box.append(face(e));c.textContent=e.id;col.className='col';const mk=(x,f,k)=>{const b=document.createElement('button');b.type='button';b.textContent=x;if(k)b.className=k;b.onclick=()=>f(b);col.append(b)};mk(t.id,b=>copy(e.id,b),'pri');mk(t.tag,b=>copy(`<tg-emoji emoji-id="${e.id}">${e.emoji}</tg-emoji>`,b));const a=document.createElement('a');a.href=e.link;a.target='_blank';a.rel='noopener';a.textContent=t.tg;const k=document.createElement('p');k.textContent=e.emoji+' '+e.keyword+(e.colors.length?' · '+e.colors.join(', '):'');k.dir='ltr';col.append(a);mk(t.close,()=>d.close());d.replaceChildren(box,k,c,col);d.showModal()}
-function say(t,bad){$('msg').textContent=t;$('msg').className=bad?'bad':''}
-function lang(){const t=TX[L];document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t[x.dataset.t]);$('lang').textContent=t.lang;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);const v=$('pk').value;$('pk').replaceChildren(new Option(t.all,''),...P.map((p,i)=>new Option(`${i+1}. ${p.title} (${p.count})`,p.name)));$('pk').value=v;$('pk').setAttribute('aria-label',t.all);say('')}
-$('lang').onclick=()=>{L=L==='ar'?'en':'ar';lang();$('count').textContent=TX[L].n(F.length)};
-let qt;$('q').oninput=()=>{clearTimeout(qt);qt=setTimeout(filter,180)};$('pk').onchange=filter;$('more').onclick=more;$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
-for(const [n,h] of Object.entries(COL)){const b=document.createElement('button');b.type='button';b.style.background=h;b.title=n;b.setAttribute('aria-label',n);b.setAttribute('aria-pressed','false');b.onclick=()=>{color=color===n?'':n;for(const x of $('colors').children)x.setAttribute('aria-pressed',String(x.title===color));filter()};$('colors').append(b)}
-lang();
-(async()=>{let j;for(const u of ['emojis.json',RAW])try{const r=await fetch(u);if(r.ok){j=await r.json();break}}catch{}if(!j)return say(TX[L].load,1);P=j.packs;D=P.flatMap(p=>p.emojis.map((e,i)=>({...e,k:p.name+'/'+Math.floor(i/20),pack:p.name,link:p.link,s:(e.keyword+' '+e.emoji+' '+e.id+' '+e.colors.join(' ')).toLowerCase()})));lang();filter()})();
+const API='https://emojis-bot.omerjihad230.workers.dev/pv/',RAW='https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.json';
+const CATS=[["gifts","هدايا","Gifts",["gifts_emoji_by_stickerparsebot"],"5294240288372451028"],["business","أعمال","Business",["business_emojis"],"5321500493044783865"],["games","ألعاب","Games",["AlaaFadel","opbrww"],"5357532988030602652"],["payment","دفع وبطاقات","Payment",["Ora_store"],"5814205693699297258"],["crypto","عملات رقمية","Crypto",["ComEmoji","cwdinfo_aemoji"],"6034931909945985955"],["stars","نجوم","Stars",["DMJTGStarsEmoji"],"5985389642575254458"],["verified","توثيق","Verified badges",["SPermStatus"],"5316813670112568812"],["birthday","عيد ميلاد","Birthday",["BirthdayCollection"],"5452055425690123301"],["faces","وجوه","Faces",["Edited_Emojis"],"5837103989715375061"],["frogs","ضفادع","Frogs",["PlushPepes","PortalsPepesGold","kockrlandemojipack","TonZnatokEmoji2"],"5461014598620578590"],["dark","شخصيات سودة","Dark characters",["ajdjaiuxsux_by_fStikBot","Dollar_by_mf3bot"],"5372930329822659547"],["news","أخبار وتنبيهات","News and alerts",["NewsEmoji","bfla9pWACCDBDCBCACG_by_e4zybot"],"5395695537687123235"],["letters","حروف وأرقام","Letters and numbers",["FestiveFontEmoji","RansomNote"],"5350358953832230891"],["names","أسماء مزخرفة","Decorated names",["iqthon"],"4947749913506087680"],["icons","أيقونات","Icons",["GiftNews_icons","zakarowich","IconsInTg"],"5305367354635495430"],["decor","زينة وديكور","Decorations",["zeno78679977_by_fStikBot","DecorationEmojiPack"],"6219891116020340576"],["mono","أبيض وأسود","Black and white",["Tag_store_top_1_by_fStikBot"],"5989846968224979796"],["logos","شعارات","Logos",["Ahmedabd23","aMkmACAJAHCBFFCACG_by_e4zybot"],"5388682676431496106"],["loading","تحميل وانتظار","Loading",["LoadingEmoji"],"5309893756244206277"],["mix","منوعات","Mixed",["Patriot_Pack","Emoji_iRaQsTore_by_fStikBot","ucuccVip","CenterOfEmoji22890889","Tyler_Emojis","iartash"],"5915873784413296476"]];
+const AR=Object.fromEntries("تاج crown|نار fire|لهب fire|قلب heart|قلوب heart|حب heart|نجمة star|نجوم star|هدية present|هدايا present|فلوس money dollar banknote|دولار dollar|عملة coin|كيس bag|شنطة briefcase|حقيبة briefcase|بطاقة card|ذهب gold|ألماسة gem|الماسة gem|جوهرة gem|محبس ring|خاتم ring|كأس trophy|ميدالية medal|درع shield|سيف sword dagger|قفل lock|مفتاح key|جرس bell|علم flag|صاروخ rocket|سيارة automobile car|طيارة airplane|بيت house building|تلفون phone|موبايل phone|كاميرا camera|لابتوب computer|كمبيوتر computer|ساعة watch clock hourglass|وقت clock hourglass|تقويم calendar|رسالة envelope|دبوس pushpin|رابط link|قلم pencil|كتاب book|ورقة page|صح check|خطأ cross|غلط cross|ممنوع prohibited entry|تحذير warning|انتباه warning exclamation|سؤال question|برق voltage|شمس sun|قمر moon|غيمة cloud|ثلج snow|مطر rain|ماء droplet|بحر wave|وردة rose flower|ورد rose flower|زهرة flower blossom|شجرة tree|قطة cat|كلب dog|أسد lion|اسد lion|ضفدع frog|دب bear|ديناصور t-rex|تنين dragon|طير bird|فراشة butterfly|شبح ghost|جمجمة skull|شيطان horns devil imp|شبح ghost|وجه face|ضحك joy laughing|حزن crying disappointed|بكاء crying|غضب angry pouting|نظارة sunglasses|يد hand|إعجاب thumbs|لايك thumbs|مصافحة handshake|قوة biceps|عيون eyes|عين eye|شفايف lips mouth|موسيقى musical|مايك microphone|لعبة game|ألعاب game|زهر die|كرة ball|كيك cake|كيكة cake|بالون balloon|حفلة party|شمعة candle|قهوة beverage|رقم digit keycap|أرقام digit keycap|حرف letter|حروف letter|إحصائيات chart|مخطط chart|سهم arrow|بحث magnifying|عدسة magnifying|إعدادات gear|ترس gear|سماعة headphone|إعلان megaphone loudspeaker|جديد new|مجاني free|أزرق blue|ازرق blue|أحمر red|احمر red|أخضر green|اخضر green|أصفر yellow|اصفر yellow|أسود black|اسود black|أبيض white|ابيض white|وردي pink|بنفسجي purple|برتقالي orange|رمادي gray|سمائي cyan|بني brown|ذهبي gold yellow orange".split('|').map(x=>{const [a,...e]=x.split(' ');return [norm(a),e]}));
+const TX={ar:{t:'ملصقات تليجرام المميزة',q:'ابحث: تاج، نار، قلب أزرق',load:'يتم تحميل الملصقات',res:'نتائج البحث',n:n=>n+' ملصق',none:'ماكو ملصق بهذا الاسم. جرب كلمة ثانية.',fail:'ما اكتمل التحميل. تأكد من الإنترنت.',again:'حاول مرة ثانية',id:'انسخ الآيدي',tag:'انسخ كود الرسالة',done:'انسخ',tg:'شوفه متحرك بتليجرام',close:'سد',back:'رجوع',lang:'English'},
+en:{t:'Telegram premium emoji',q:'Search: crown, fire, blue heart',load:'Loading emoji',res:'Search results',n:n=>n+' emoji',none:'No emoji with that name. Try another word.',fail:'Loading did not finish. Check your connection.',again:'Try again',id:'Copy ID',tag:'Copy message code',done:'Copied',tg:'See it move in Telegram',close:'Close',back:'Back',lang:'العربية'}};
+function norm(s){return s.toLowerCase().replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
+const $=i=>document.getElementById(i),pic=new Map(),got=new Map(),near={gold:['gold','yellow','orange']},PAGE=48;
+let L=/^ar/.test(navigator.language)?'ar':'en',D=[],F=[],at=0,run=0,busy=false,cat=null;
+/* الصور تجي 20 سوية، وكل دفعة تنطلب مرة وحدة */
+function part(k){if(!got.has(k))got.set(k,(async()=>{for(let i=0;;i++)try{const r=await fetch(API+k);if(!r.ok)throw 0;const o=await r.json();for(const id in o)pic.set(id,o[id]);return}catch(e){if(i>2){got.delete(k);throw e}await new Promise(s=>setTimeout(s,900*(i+1)))}})());return got.get(k)}
+async function parts(ks,tick){let n=0,bad=0;const q=[...ks];await Promise.all(Array.from({length:5},async()=>{while(q.length){try{await part(q.shift())}catch{bad++}tick?.(++n/ks.length)}}));if(bad)throw new Error('part')}
+function wait(on,p,end){$('load').hidden=!on;$('load').className=end?'end':'';$('load').lastChild.textContent=TX[L].load+(p?' '+Math.round(p*100)+'%':'')}
+function msg(t,f){const d=document.createElement('div');d.className='msg';d.textContent=t;if(f){const b=document.createElement('button');b.type='button';b.textContent=TX[L].again;b.onclick=()=>{d.remove();f()};d.append(document.createElement('br'),b)}$('view').append(d)}
+function im(id){const i=new Image();i.alt='';i.src=pic.get(id);return i}
+async function more(){if(busy||at>=F.length)return;const me=run,ks=new Set();let to=at;while(to<F.length&&to-at<PAGE){ks.add(F[to].k);if(ks.size>10)break;to++}const need=[...new Set(F.slice(at,to).map(e=>e.k))];busy=true;wait(1,0,at>0);
+try{await parts(need,p=>{if(me===run)wait(1,p,at>0)})}catch{if(me!==run)return;busy=false;wait(0);return msg(TX[L].fail,more)}
+const L2=F.slice(at,to).filter(e=>pic.has(e.id)),els=L2.map(e=>{const b=document.createElement('button');b.type='button';b.className='e';b.setAttribute('aria-label',e.keyword);b.append(im(e.id));b.onclick=()=>show(e);return b});
+await Promise.all(els.map(b=>b.firstChild.decode().catch(()=>b.remove())));if(me!==run)return;$('view').firstChild.append(...els);at=to;busy=false;wait(at<F.length,0,1);if(at<F.length)near_()}
+function near_(){const r=$('load').getBoundingClientRect();if(r.top<innerHeight+900)more()}
+addEventListener('scroll',()=>{if(!busy&&at&&at<F.length)near_()},{passive:true});
+function list(items,title){run++;busy=false;at=0;F=items;$('view').replaceChildren(Object.assign(document.createElement('div'),{className:'grid'}));$('back').hidden=false;document.querySelector('h1').textContent=title;if(F.length)more();else{wait(0);msg(TX[L].none)}}
+async function home(){run++;const me=run;busy=false;F=[];at=0;cat=null;$('back').hidden=true;document.querySelector('h1').textContent=TX[L].t;$('view').replaceChildren();wait(1);
+try{await parts(['c/0'])}catch{if(me===run){wait(0);msg(TX[L].fail,home)}return}
+const g=document.createElement('div');g.className='cats';for(const c of CATS){const b=document.createElement('button'),n=document.createElement('b'),s=document.createElement('small');b.type='button';b.className='cat';n.textContent=c[L==='ar'?1:2];s.textContent=TX[L].n(D.filter(e=>c[3].includes(e.pack)).length);if(pic.has(c[4]))b.append(im(c[4]));b.append(n,s);b.onclick=()=>go('#'+c[0]);g.append(b)}
+await Promise.all([...g.querySelectorAll('img')].map(i=>i.decode().catch(()=>i.remove())));if(me!==run)return;wait(0);$('view').replaceChildren(g)}
+function find(v){const w=norm(v).trim().split(/\s+/).filter(Boolean).map(x=>AR[x]||AR[x.replace(/^ال/,'')]||near[x]||[x]);return D.filter(e=>w.every(o=>o.some(x=>e.s.includes(x))))}
+function go(h){if(location.hash!==h)location.hash=h;else draw()}
+function draw(){const h=decodeURIComponent(location.hash.slice(1)),c=CATS.find(x=>x[0]===h);scrollTo(0,0);if(h.startsWith('q=')){const v=h.slice(2);if($('q').value!==v)$('q').value=v;return list(find(v),TX[L].res)}$('q').value='';if(c)list(c[3].flatMap(p=>D.filter(e=>e.pack===p)),c[L==='ar'?1:2]);else home()}
+async function copy(t,b){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;$('dlg').append(a);a.select();document.execCommand('copy');a.remove()}const o=b.dataset.t;b.textContent=TX[L].done;setTimeout(()=>b.textContent=o,1300)}
+function show(e){const d=$('dlg'),t=TX[L],box=document.createElement('div'),c=document.createElement('code'),mk=(x,f,k)=>{const b=document.createElement('button');b.type='button';b.textContent=b.dataset.t=x;if(k)b.className=k;b.onclick=()=>f(b);box.append(b)};c.textContent=e.id;mk(t.id,b=>copy(e.id,b),'pri');mk(t.tag,b=>copy(`<tg-emoji emoji-id="${e.id}">${e.emoji}</tg-emoji>`,b));const a=document.createElement('a');a.href=e.link;a.target='_blank';a.rel='noopener';a.textContent=t.tg;box.append(a);mk(t.close,()=>d.close());d.replaceChildren(im(e.id),c,box);d.showModal()}
+function lang(){const t=TX[L];document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';document.title=t.t;$('lang').textContent=t.lang;$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('back').setAttribute('aria-label',t.back)}
+$('lang').onclick=()=>{L=L==='ar'?'en':'ar';lang();draw()};
+$('back').onclick=()=>{history.replaceState(null,'',location.pathname+location.search);draw()};
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+let qt;$('q').oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{const v=$('q').value.trim();history.replaceState(null,'',v?'#q='+encodeURIComponent(v):location.pathname+location.search);if(v)list(find(v),TX[L].res);else home()},350)};
+onhashchange=draw;
+async function start(){wait(1);let j;for(const u of ['emojis.json',RAW])try{const r=await fetch(u);if(r.ok){j=await r.json();break}}catch{}if(!j){wait(0);return msg(TX[L].fail,start)}D=j.packs.flatMap(p=>p.emojis.map((e,i)=>({...e,k:p.name+'/'+Math.floor(i/20),pack:p.name,link:p.link,s:(e.keyword+' '+e.emoji+' '+e.id+' '+e.colors.join(' ')).toLowerCase()})));draw()}
+lang();document.querySelector('h1').textContent=TX[L].t;start();
 </script>
 </body>
 </html>

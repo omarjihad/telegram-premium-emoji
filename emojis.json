@@ -4,6 +4,7 @@
   {
    "name": "NewsEmoji",
    "title": "News Emoji",
+   "category": "news",
    "style": "glossy colorful news icons, thick outlines",
    "link": "https://t.me/addemoji/NewsEmoji",
    "count": 100,
@@ -1008,6 +1009,7 @@
   {
    "name": "PlushPepes",
    "title": "@PlushPepe",
+   "category": "frogs",
    "style": "cartoon plush frogs in many colors",
    "link": "https://t.me/addemoji/PlushPepes",
    "count": 85,
@@ -1866,6 +1868,7 @@
   {
    "name": "Tag_store_top_1_by_fStikBot",
    "title": "@z_a_z - @Trust_elTurki",
+   "category": "mono",
    "style": "black and white glossy objects and icons",
    "link": "https://t.me/addemoji/Tag_store_top_1_by_fStikBot",
    "count": 47,
@@ -2355,6 +2358,7 @@
   {
    "name": "GiftNews_icons",
    "title": "@Gift_News Emoji",
+   "category": "icons",
    "style": "white symbols on rounded colored app tiles",
    "link": "https://t.me/addemoji/GiftNews_icons",
    "count": 139,
@@ -3714,6 +3718,7 @@
   {
    "name": "bfla9pWACCDBDCBCACG_by_e4zybot",
    "title": "حبيبي والله",
+   "category": "news",
    "style": "glossy colorful news icons, thick outlines",
    "link": "https://t.me/addemoji/bfla9pWACCDBDCBCACG_by_e4zybot",
    "count": 91,
@@ -4629,6 +4634,7 @@
   {
    "name": "ucuccVip",
    "title": "🥤: @ouoou % @ucucc .",
+   "category": "mix",
    "style": "mixed set: badges, letters, flags, status dots",
    "link": "https://t.me/addemoji/ucuccVip",
    "count": 130,
@@ -5902,6 +5908,7 @@
   {
    "name": "PortalsPepesGold",
    "title": "@Pepes_Gold - подпишись и узнай всё о подарках!",
+   "category": "frogs",
    "style": "cartoon frogs and characters in small scenes",
    "link": "https://t.me/addemoji/PortalsPepesGold",
    "count": 60,
@@ -6519,6 +6526,7 @@
   {
    "name": "Emoji_iRaQsTore_by_fStikBot",
    "title": "@z_a_z - @Trust_elTurki",
+   "category": "mix",
    "style": "mixed set: arrows, crowns, payment logos, photos",
    "link": "https://t.me/addemoji/Emoji_iRaQsTore_by_fStikBot",
    "count": 198,
@@ -8474,6 +8482,7 @@
   {
    "name": "aMkmACAJAHCBFFCACG_by_e4zybot",
    "title": "حبيبي والله",
+   "category": "logos",
    "style": "marketplace logos as icons, ribbons and shields",
    "link": "https://t.me/addemoji/aMkmACAJAHCBFFCACG_by_e4zybot",
    "count": 18,
@@ -8663,6 +8672,7 @@
   {
    "name": "cwdinfo_aemoji",
    "title": "@cwdinfo by @CraftyTG",
+   "category": "crypto",
    "style": "crypto and service logos, badges, orange digits",
    "link": "https://t.me/addemoji/cwdinfo_aemoji",
    "count": 118,
@@ -9779,6 +9789,7 @@
   {
    "name": "ComEmoji",
    "title": "Com Emoji — @SemiOG",
+   "category": "crypto",
    "style": "flat round crypto and app logos",
    "link": "https://t.me/addemoji/ComEmoji",
    "count": 72,
@@ -10465,6 +10476,7 @@
   {
    "name": "Ahmedabd23",
    "title": "By: Ahmed Abd - @SRK_96",
+   "category": "logos",
    "style": "mixed logos: clubs, brands, cartoons",
    "link": "https://t.me/addemoji/Ahmedabd23",
    "count": 69,
@@ -11147,6 +11159,7 @@
   {
    "name": "TonZnatokEmoji2",
    "title": "TON Знаток [@TonZnatok] — Анимированные эмодзи",
+   "category": "frogs",
    "style": "blue cartoon frogs, stars and channel icons",
    "link": "https://t.me/addemoji/TonZnatokEmoji2",
    "count": 189,
@@ -12992,6 +13005,7 @@
   {
    "name": "kockrlandemojipack",
    "title": "@kockrland pepe emojipack",
+   "category": "frogs",
    "style": "green meme frogs, hand drawn",
    "link": "https://t.me/addemoji/kockrlandemojipack",
    "count": 200,
@@ -15000,6 +15014,7 @@
   {
    "name": "iqthon",
    "title": "@LLL5L",
+   "category": "names",
    "style": "Arabic and English names in decorated lettering",
    "link": "https://t.me/addemoji/iqthon",
    "count": 200,
@@ -16980,6 +16995,7 @@
   {
    "name": "DMJTGStarsEmoji",
    "title": "TG Stars",
+   "category": "stars",
    "style": "golden stars, coins and star rewards",
    "link": "https://t.me/addemoji/DMJTGStarsEmoji",
    "count": 36,
@@ -17342,6 +17358,7 @@
   {
    "name": "Patriot_Pack",
    "title": "@Patriot_ORG 𓀛 | @IRANshhr",
+   "category": "mix",
    "style": "mixed set: hearts, animals, faces, memes, brands",
    "link": "https://t.me/addemoji/Patriot_Pack",
    "count": 199,
@@ -19318,6 +19335,7 @@
   {
    "name": "LoadingEmoji",
    "title": "Loading... @TgEmojis",
+   "category": "loading",
    "style": "loading spinners, dots and progress rings",
    "link": "https://t.me/addemoji/LoadingEmoji",
    "count": 108,
@@ -20321,6 +20339,7 @@
   {
    "name": "DecorationEmojiPack",
    "title": "☆ @emoji1 ★",
+   "category": "decor",
    "style": "decorations: arrows, neon signs, social icons",
    "link": "https://t.me/addemoji/DecorationEmojiPack",
    "count": 200,
@@ -22289,6 +22308,7 @@
   {
    "name": "Dollar_by_mf3bot",
    "title": "@uuennn",
+   "category": "dark",
    "style": "black shadow character with green eyes",
    "link": "https://t.me/addemoji/Dollar_by_mf3bot",
    "count": 15,
@@ -22441,6 +22461,7 @@
   {
    "name": "business_emojis",
    "title": "Бизнес @MERCHSTORE_Official",
+   "category": "business",
    "style": "flat business and shop illustrations",
    "link": "https://t.me/addemoji/business_emojis",
    "count": 150,
@@ -23979,6 +24000,7 @@
   {
    "name": "BirthdayCollection",
    "title": "Birthday Collection",
+   "category": "birthday",
    "style": "birthday candles, cakes, balloons and gifts",
    "link": "https://t.me/addemoji/BirthdayCollection",
    "count": 60,
@@ -24609,6 +24631,7 @@
   {
    "name": "opbrww",
    "title": "@OPBRWW - @BBBRB ✨",
+   "category": "games",
    "style": "Arabic labels in gold and neon, game items",
    "link": "https://t.me/addemoji/opbrww",
    "count": 130,
@@ -25894,6 +25917,7 @@
   {
    "name": "Ora_store",
    "title": "طرق دفع",
+   "category": "payment",
    "style": "payment method logos on tiles",
    "link": "https://t.me/addemoji/Ora_store",
    "count": 16,
@@ -26057,6 +26081,7 @@
   {
    "name": "AlaaFadel",
    "title": "@AlaaAFS / AF Store",
+   "category": "games",
    "style": "mixed set: coins, app icons, fruits, fire letters",
    "link": "https://t.me/addemoji/AlaaFadel",
    "count": 196,
@@ -28061,6 +28086,7 @@
   {
    "name": "ajdjaiuxsux_by_fStikBot",
    "title": "һᥱ • @ooc7z • @ooc7J 🥷🏿",
+   "category": "dark",
    "style": "black horned cat in different glow colors",
    "link": "https://t.me/addemoji/ajdjaiuxsux_by_fStikBot",
    "count": 16,
@@ -28222,6 +28248,7 @@
   {
    "name": "zeno78679977_by_fStikBot",
    "title": "@caszen this for wings girl :: @fStikBot",
+   "category": "decor",
    "style": "soft pink and gothic decorations, angels, photos",
    "link": "https://t.me/addemoji/zeno78679977_by_fStikBot",
    "count": 200,
@@ -30192,6 +30219,7 @@
   {
    "name": "SPermStatus",
    "title": "Status",
+   "category": "verified",
    "style": "verified badges and stars in many colors",
    "link": "https://t.me/addemoji/SPermStatus",
    "count": 197,
@@ -32013,6 +32041,7 @@
   {
    "name": "gifts_emoji_by_stickerparsebot",
    "title": "Gifts | @Gift_Alerts",
+   "category": "gifts",
    "style": "shiny 3D gift objects: teddy bears, helmets, rings",
    "link": "https://t.me/addemoji/gifts_emoji_by_stickerparsebot",
    "count": 162,
@@ -33677,6 +33706,7 @@
   {
    "name": "iartash",
    "title": "@arxxxr",
+   "category": "mix",
    "style": "dark objects, bears, memes and photos",
    "link": "https://t.me/addemoji/iartash",
    "count": 126,
@@ -34948,6 +34978,7 @@
   {
    "name": "Edited_Emojis",
    "title": "Edited Emojis | @ArtNima",
+   "category": "faces",
    "style": "edited classic yellow smileys and planets",
    "link": "https://t.me/addemoji/Edited_Emojis",
    "count": 68,
@@ -35645,6 +35676,7 @@
   {
    "name": "zakarowich",
    "title": "P2Private @p2prvt",
+   "category": "icons",
    "style": "light blue icons, digits and smileys",
    "link": "https://t.me/addemoji/zakarowich",
    "count": 44,
@@ -36093,6 +36125,7 @@
   {
    "name": "Tyler_Emojis",
    "title": "Tyler emojis @Badbin",
+   "category": "mix",
    "style": "black and yellow marketplace items and characters",
    "link": "https://t.me/addemoji/Tyler_Emojis",
    "count": 74,
@@ -36850,6 +36883,7 @@
   {
    "name": "RansomNote",
    "title": "Ransom Note",
+   "category": "letters",
    "style": "cut-out paper letters, digits and signs",
    "link": "https://t.me/addemoji/RansomNote",
    "count": 80,
@@ -37665,6 +37699,7 @@
   {
    "name": "CenterOfEmoji22890889",
    "title": "@CenterOfPacks - @UserTagger2Bot",
+   "category": "mix",
    "style": "mixed set: stars, badges, status icons",
    "link": "https://t.me/addemoji/CenterOfEmoji22890889",
    "count": 149,
@@ -39089,6 +39124,7 @@
   {
    "name": "FestiveFontEmoji",
    "title": "Festive Font Emoji",
+   "category": "letters",
    "style": "gold balloon letters, digits and signs",
    "link": "https://t.me/addemoji/FestiveFontEmoji",
    "count": 60,
@@ -39723,6 +39759,7 @@
   {
    "name": "IconsInTg",
    "title": "Old Icons - @SOUICdsgn",
+   "category": "icons",
    "style": "thin light blue outline interface icons",
    "link": "https://t.me/addemoji/IconsInTg",
    "count": 201,
