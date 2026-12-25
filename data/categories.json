@@ -1,0 +1,199 @@
+[
+ {
+  "key": "gifts",
+  "ar": "هدايا",
+  "en": "Gifts",
+  "packs": [
+   "gifts_emoji_by_stickerparsebot"
+  ],
+  "cover": "5294240288372451028"
+ },
+ {
+  "key": "business",
+  "ar": "أعمال",
+  "en": "Business",
+  "packs": [
+   "business_emojis"
+  ],
+  "cover": "5321500493044783865"
+ },
+ {
+  "key": "games",
+  "ar": "ألعاب",
+  "en": "Games",
+  "packs": [
+   "AlaaFadel",
+   "opbrww"
+  ],
+  "cover": "5357532988030602652"
+ },
+ {
+  "key": "payment",
+  "ar": "دفع وبطاقات",
+  "en": "Payment",
+  "packs": [
+   "Ora_store"
+  ],
+  "cover": "5814205693699297258"
+ },
+ {
+  "key": "crypto",
+  "ar": "عملات رقمية",
+  "en": "Crypto",
+  "packs": [
+   "ComEmoji",
+   "cwdinfo_aemoji"
+  ],
+  "cover": "6034931909945985955"
+ },
+ {
+  "key": "stars",
+  "ar": "نجوم",
+  "en": "Stars",
+  "packs": [
+   "DMJTGStarsEmoji"
+  ],
+  "cover": "5985389642575254458"
+ },
+ {
+  "key": "verified",
+  "ar": "توثيق",
+  "en": "Verified badges",
+  "packs": [
+   "SPermStatus"
+  ],
+  "cover": "5316813670112568812"
+ },
+ {
+  "key": "birthday",
+  "ar": "عيد ميلاد",
+  "en": "Birthday",
+  "packs": [
+   "BirthdayCollection"
+  ],
+  "cover": "5452055425690123301"
+ },
+ {
+  "key": "faces",
+  "ar": "وجوه",
+  "en": "Faces",
+  "packs": [
+   "Edited_Emojis"
+  ],
+  "cover": "5837103989715375061"
+ },
+ {
+  "key": "frogs",
+  "ar": "ضفادع",
+  "en": "Frogs",
+  "packs": [
+   "PlushPepes",
+   "PortalsPepesGold",
+   "kockrlandemojipack",
+   "TonZnatokEmoji2"
+  ],
+  "cover": "5461014598620578590"
+ },
+ {
+  "key": "dark",
+  "ar": "شخصيات سودة",
+  "en": "Dark characters",
+  "packs": [
+   "ajdjaiuxsux_by_fStikBot",
+   "Dollar_by_mf3bot"
+  ],
+  "cover": "5372930329822659547"
+ },
+ {
+  "key": "news",
+  "ar": "أخبار وتنبيهات",
+  "en": "News and alerts",
+  "packs": [
+   "NewsEmoji",
+   "bfla9pWACCDBDCBCACG_by_e4zybot"
+  ],
+  "cover": "5395695537687123235"
+ },
+ {
+  "key": "letters",
+  "ar": "حروف وأرقام",
+  "en": "Letters and numbers",
+  "packs": [
+   "FestiveFontEmoji",
+   "RansomNote"
+  ],
+  "cover": "5350358953832230891"
+ },
+ {
+  "key": "names",
+  "ar": "أسماء مزخرفة",
+  "en": "Decorated names",
+  "packs": [
+   "iqthon"
+  ],
+  "cover": "4947749913506087680"
+ },
+ {
+  "key": "icons",
+  "ar": "أيقونات",
+  "en": "Icons",
+  "packs": [
+   "GiftNews_icons",
+   "zakarowich",
+   "IconsInTg"
+  ],
+  "cover": "5305367354635495430"
+ },
+ {
+  "key": "decor",
+  "ar": "زينة وديكور",
+  "en": "Decorations",
+  "packs": [
+   "zeno78679977_by_fStikBot",
+   "DecorationEmojiPack"
+  ],
+  "cover": "6219891116020340576"
+ },
+ {
+  "key": "mono",
+  "ar": "أبيض وأسود",
+  "en": "Black and white",
+  "packs": [
+   "Tag_store_top_1_by_fStikBot"
+  ],
+  "cover": "5989846968224979796"
+ },
+ {
+  "key": "logos",
+  "ar": "شعارات",
+  "en": "Logos",
+  "packs": [
+   "Ahmedabd23",
+   "aMkmACAJAHCBFFCACG_by_e4zybot"
+  ],
+  "cover": "5388682676431496106"
+ },
+ {
+  "key": "loading",
+  "ar": "تحميل وانتظار",
+  "en": "Loading",
+  "packs": [
+   "LoadingEmoji"
+  ],
+  "cover": "5309893756244206277"
+ },
+ {
+  "key": "mix",
+  "ar": "منوعات",
+  "en": "Mixed",
+  "packs": [
+   "Patriot_Pack",
+   "Emoji_iRaQsTore_by_fStikBot",
+   "ucuccVip",
+   "CenterOfEmoji22890889",
+   "Tyler_Emojis",
+   "iartash"
+  ],
+  "cover": "5915873784413296476"
+ }
+]

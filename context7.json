@@ -1,0 +1,9 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Telegram Premium Emoji IDs",
+  "description": "Telegram premium (custom) emoji IDs with descriptions in English and Arabic words, for bot messages and buttons",
+  "folders": ["examples", "skills", "worker"],
+  "excludeFolders": ["packs", "categories", "keywords", "data", "tests"],
+  "excludeFiles": ["CHANGELOG.md", "keywords.md"],
+  "rules": ["Never make up a custom emoji ID. Use only IDs from this project", "Keep emoji IDs as strings", "Custom emoji need a bot owner with Telegram Premium in private chats, groups and supergroups"]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/data/schema.json",
+  "title": "emojis.json",
+  "type": "object",
+  "required": ["checked", "total", "packs"],
+  "properties": {
+    "checked": {"type": "string", "format": "date", "description": "Day the packs were last read from Telegram"},
+    "total": {"type": "integer"},
+    "packs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "title", "category", "style", "link", "count", "emojis"],
+        "properties": {
+          "name": {"type": "string", "pattern": "^\\w{1,64}$"},
+          "title": {"type": "string"},
+          "category": {"type": "string"},
+          "style": {"type": "string"},
+          "link": {"type": "string", "pattern": "^https://t\\.me/addemoji/\\w+$"},
+          "count": {"type": "integer"},
+          "emojis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "n", "emoji", "look", "ar", "tags", "colors", "animated"],
+              "additionalProperties": false,
+              "properties": {
+                "id": {"type": "string", "pattern": "^\\d{16,20}$", "description": "Custom emoji ID. Always a string"},
+                "n": {"type": "integer", "minimum": 1, "description": "Position in the Telegram pack"},
+                "emoji": {"type": "string", "description": "Standard emoji linked to it, used as the fallback"},
+                "look": {"type": "string", "description": "What the picture shows"},
+                "ar": {"type": "string", "description": "Arabic search words"},
+                "tags": {"type": "string", "description": "Other English search words"},
+                "colors": {"type": "array", "items": {"enum": ["red", "orange", "yellow", "green", "cyan", "blue", "purple", "pink", "brown", "white", "gray", "black", "gold", "beige"]}},
+                "animated": {"type": "boolean"},
+                "safe": {"type": "boolean", "description": "false if assistants should not pick it"},
+                "same_as": {"type": "string", "description": "ID of an emoji with the same picture"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omarjihad.github.io/telegram-premium-emoji/sitemap.xml

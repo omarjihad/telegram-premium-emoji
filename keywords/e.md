@@ -1,0 +1,53 @@
+# Words: e
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **eagle** (7): `5373068292762116598` black eagle head tattoo; `4938393284302079002` Iraqi eagle emblem yellow green; `5931618520340106799` black phoenix eagle; `5422481118408507694` crystal eagle
+- **ear** (1): `6219703894100940053` pink bunny ear character shy
+- **earbuds** (1): `5339523683352322675` white earbuds outline
+- **earning** (1): `5456375582969334963` blue frog at laptop earning money
+- **ears** (2): `5832366400269716756` green frog mouse ears; `5850699094510538297` green frog cat ears
+- **earth** (1): `5321153068845245772` green blue earth globe
+- **easter** (3): `5197427559402335156` colorful Easter egg with butterfly; `5197698786587080211` Easter basket with bunny; `5197194209534178837` Easter cake with flowers
+- **eating** (7): `5289667239123889571` black pac-man eating dots; `5963231884820355829` bearded man eating; `5850353912283926295` nervous green frog eating at table; `6037584511812768115` brown marmot eating
+- **edit** (1): `5974056714234760142` blue line pencil edit
+- **egg** (5): `5305658201230845328` dark egg pattern icon; `5197427559402335156` colorful Easter egg with butterfly; `5929173541487385678` red brick egg; `5929262610519169445` jack in the box with brick egg
+- **eggs** (1): `5391165773119004350` bunny costume teddy bear with eggs
+- **egypt** (1): `5291995257427209114` Egypt flag
+- **egyptian** (1): `5942871437734843662` Egyptian coin
+- **eight** (1): `6296041508948679185` black eight point star
+- **electric** (3): `5357399771029983223` blue electric lightning cube fruit; `6291547942364912589` black electric guitar silhouette; `5258110649816352388` person playing electric guitar black white
+- **electrum** (1): `6034859771675282090` blue Electrum atom bitcoin logo
+- **elements** (1): `5931315952779006206` green chemical elements Br Ba
+- **emblem** (16): `5292148553399937770` red crystal emblem; `5316641691032104151` grey gears and wings emblem; `5332467717804924854` dark blue wings shield emblem; `4938393284302079002` Iraqi eagle emblem yellow green
+- **emerald** (1): `5458519110952453641` emerald green frog hugging heart
+- **emergency** (2): `5213442843909041582` blue emergency light; `5213267214106372598` orange emergency light
+- **emoji** (5): `5931372504613393084` many laughing emoji faces; `5974122470184063756` blue line add emoji face; `5931578040273342586` many laughing emoji faces small; `5974309640563854343` blue line recent emoji face
+- **emperor** (1): `5456365610055275609` golden emperor statue on throne
+- **empty** (4): `5764964915852876957` black empty square; `5859591738397561346` empty with small frog corner; `6089100402555362227` empty transparent; `5895284342556462599` red battery empty
+- **end** (2): `5386614306081088912` red live banner in Russian end; `5953901261643321481` golden star trails end
+- **energy** (1): `5859495445230783591` green frog with energy drink
+- **engineer** (2): `5848141969766747959` frog engineer with helmet and computer; `5319274179567035076` engineer worker with helmet and gear
+- **envelope** (5): `5253742260054409879` blue envelope mail; `5321328737302618433` blue envelope open letter; `5257980374868311346` love letter envelope with hearts; `5184152622944224220` yellow mail envelope 1 notification
+- **epic** (2): `5222079954421818267` purple word EPIC; `5215707253746707239` orange neon EPIC sign
+- **equals** (2): `5472238215748397135` paper equals sign; `5397992778254789613` gold balloon equals sign
+- **eraser** (1): `6010457897803189771` blue line eraser circle
+- **ethereum** (4): `5990292609736645327` black ethereum sign; `5371015538912835062` blue ethereum icon; `6034838120745143682` grey ethereum logo; `6037637185291684626` green Ethereum Classic logo
+- **euro** (7): `5233326571099534068` teal euro sign; `5363884570351546556` blue euro icon; `5375341734916006162` gold euro eye circle; `6037467662932512015` blue euro coin EUROC
+- **euroc** (1): `6037467662932512015` blue euro coin EUROC
+- **evil** (1): `5886332191897555942` green frog evil smile
+- **excel** (1): `5321221045292638119` Excel logo
+- **exchange** (7): `5402186569006210455` currency exchange arrows; `5918280894539372491` dollar and TON coin exchange; `5197208747998483054` star and TON exchange arrows; `6014655953457123498` dollar and TON exchange arrows
+- **excited** (1): `5859481997688180495` excited green frog fists
+- **exclamation** (27): `5274099962655816924` red exclamation mark; `5989957486323440834` black double exclamation marks; `5305483159838695059` yellow exclamation icon; `5857352153470867637` pink exclamation mark
+- **exit** (1): `5974506040828366250` blue line logout exit
+- **exodus** (1): `6032802228937428564` purple blue Exodus logo
+- **exp** (1): `5181869250825946260` game potions EXP and BOUNTY medals
+- **exploding** (1): `5440653906721919894` blue exploding head face
+- **explosion** (2): `5276032951342088188` red explosion; `5272008966417714352` black hooded dog walking from explosion
+- **external** (1): `5974209511991283312` blue line open external link
+- **extreme** (1): `5184081713034167217` purple Arabic word اكستريم extreme
+- **eye** (10): `5291929991104179314` gold eye triangle; `5375551535478480060` gold bitcoin eye circle; `5334786841230974661` black red spinning star eye symbol; `6106943053912610016` green eye close
+- **eyeball** (2): `5294271804842469571` eyeball; `5258090643858688257` green eyeball
+- **eyebrow** (1): `6014912861220901895` smirking raised eyebrow face
+- **eyes** (46): `5210956306952758910` cartoon eyes looking left; `5460955688849149233` silver frog with gold eyes hugging heart; `5989806067251419993` black red frog with yellow eyes; `5291761379278073289` black cartoon eyes

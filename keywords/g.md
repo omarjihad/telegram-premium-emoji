@@ -1,0 +1,68 @@
+# Words: g
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **galaxy** (6): `5458696875353867523` galaxy frog hugging white heart; `6163702077521401037` black galaxy spiral; `5429349728892522445` galaxy dark blue hooded dog toy; `6296585389247305191` black galaxy planet with stars
+- **gallery** (1): `5974292061262711942` blue line photo gallery
+- **game** (19): `5969872797613168990` gold UC game coins; `5859424732889222551` green frog holding NEXT GAME sign; `5213430392798851273` pixel game controller; `5181869250825946260` game potions EXP and BOUNTY medals
+- **gamepad** (1): `5766987244153871994` blue frog playing gamepad
+- **gamer** (1): `5850475451268469732` green gamer frog red eyes headset
+- **gas** (2): `5859555733686717474` green frog with gas mask and woman; `5832569337474452477` green frog breathing COPIUM gas
+- **gauge** (2): `5976544483846654540` blue line speed gauge; `5974585609392492550` blue line timer gauge
+- **gavel** (3): `5235891194856248128` grey frog judge with gavel; `5411180428092533606` grey auction gavel icon; `6025966663931796352` green frog auctioneer with gavel
+- **gear** (10): `5341715473882955310` grey gear settings; `5409102321051266958` grey gear settings icon; `5321502644823403620` red round gear emblem; `5307544885874664176` black white gear settings
+- **gears** (2): `5292186684119591112` blue gears settings; `5316641691032104151` grey gears and wings emblem
+- **gecko** (1): `5289773861687013804` green lizard gecko circle
+- **gem** (12): `5217822164362739968` orange crown with pink gem; `5855051433979681272` gold crown with blue gem; `5411282523760142418` blue diamond gem; `5215621964286142449` green metal plumbob gem
+- **gems** (2): `6048372885544770794` black figure green eyes with pot of gems; `5181744220032992233` white and dark hexagon gems
+- **genshin** (1): `5357280564212684906` Genshin Impact icon
+- **gesturing** (1): `6008001923834187797` man in orange shirt gesturing
+- **ghost** (6): `5260316094048018288` white ghost frog; `5289807242172836944` pink ghost flame monster; `5780370860464410336` yellow Snapchat ghost logo; `6050906830350063526` ghost white cigar
+- **gif** (1): `5974121731449687786` blue line GIF
+- **gift** (32): `5357524282131916310` two frogs holding a gift at night; `5411480216809792207` green blue gift box icon; `5852520873608615476` green gift box; `5240487046086169983` blue gift icon
+- **gifts** (2): `5474284157779617557` three frogs with cake and gifts; `5278369989076749265` red black bear superhero with Telegram gifts
+- **giggling** (1): `5960837938769040272` green frog giggling
+- **gingerbread** (2): `5296408950504186559` gingerbread heart cookie; `5296605986423859518` gingerbread man cookie
+- **girl** (10): `5321067096484880391` girl with pink star review; `5393499426419416937` orange hair girl holding money; `6219473327371588523` pink hair cartoon girl with star wand; `5393083252678370843` orange hair girl with money eyes
+- **github** (2): `5303227464489641697` orange GitHub cat logo; `5895361166636486150` black GitHub logo circle
+- **giveaway** (1): `5184043736933336128` green Arabic word سحب giveaway
+- **giving** (1): `5409350497146540872` orange frog giving a speech
+- **glass** (18): `5231012545799666522` purple magnifying glass; `5913539113205633787` red glass verified badge; `5215377245639549895` colorful glass ball; `5361964771509808811` yellow hand holding wine glass
+- **glasses** (18): `5391112412445288650` funny face with glasses and mustache; `6012605591904590630` brown frog with popcorn and 3D glasses; `5445189787323507179` blue dog with glasses ZNATOK TON logo; `5931374321384557692` green frog with glasses reading paper
+- **glitch** (4): `5913273744356283222` black glitch verified badge; `5213333038775151099` rainbow glitch heart outline; `5373011380150501346` glitch black horned cat; `5213205860498549992` glitch yellow warning triangle
+- **glitter** (2): `6220002682090821517` pink glitter word No; `6219493041271477659` pink sparkles glitter
+- **globe** (10): `5447410659077661506` blue globe grid; `5990181988558969463` black globe; `5409192983515920428` purple globe icon; `5341808837882028707` anonymous suit with globe emblem
+- **glossy** (2): `5341616509246514373` black glossy Apple logo; `5954317306535351574` golden star glossy with trails
+- **glove** (1): `5852932915591124806` white frog hugging red heart glove
+- **gloves** (2): `5999265900224584419` white gloves making heart hands; `5882096632589195480` red boxing gloves
+- **glow** (3): `5337242415768019353` black Apple logo with blue glow; `6010102755547418519` blue line glow brush circle; `5341404380811764578` colorful glow Apple logo
+- **glowing** (9): `5278398000853453648` rainbow frog glowing; `5181919038086841574` yellow glowing i5; `6219752886792886212` white glowing couple holding hands; `5258416679121095440` blue white glowing reactor circle
+- **gmail** (1): `5321279525567339708` Gmail logo
+- **go** (1): `5440869904922204230` PAY GO logo
+- **goggles** (1): `5922435845901521987` yellow goggles face tongue out
+- **going** (6): `5244837092042750681` red chart line going up; `5436331451635245129` rainbow frog with chart going up; `5992200296770574364` green chart going up; `5246762912428603768` blue chart line going down
+- **gold** (303): `5440539497383087970` gold medal number 1; `5199615755045344644` gold frog in orange sports car; `5990085639557619299` black watch with gold hands; `5411211025439548989` gold star icon
+- **golden** (36): `5458603043203327669` golden bell; `5472092560522511055` golden star; `6012595795084189055` blue frog with golden award statue; `5364238222253631309` golden ball football award
+- **google** (3): `5918256683808725399` Google Play logo; `5357314743562424398` 3D Google Chrome logo; `5357254532415902063` 3D Google G logo
+- **gothic** (1): `5445368299049199639` paper letter B gothic black
+- **gr** (2): `5181674177706329200` purple neon letters GR; `5183684935365428264` dark blue letters GR Arabic word سراقين
+- **gradient** (37): `5460972087034286422` purple green gradient frog hugging heart; `5318881353268208351` red gradient verified badge; `5895420643343601485` blue purple gradient star; `5974147028807060966` blue line gradient dots
+- **graduation** (1): `6007996353261603963` blue line graduation cap study
+- **grandma** (1): `5960906662540743354` grandma frog with grey hair and glasses
+- **gravestone** (2): `6012543954828925016` man beside TON gravestone; `5199471023237400634` RIP gravestone with raven and candles
+- **green** (379): `5449683594425410231` green triple up arrows; `5303444278733746980` green frog standing; `5411480216809792207` green blue gift box icon; `5289776777969806231` green label TOP in Russian
+- **grey** (70): `5305265301917549162` grey paper clip; `5235891194856248128` grey frog judge with gavel; `5990206744750463605` dark grey burning heart; `5373007939881707113` grey percent icon
+- **grid** (3): `5447410659077661506` blue globe grid; `5303279236025429027` white squares grid logo; `5974098293813152457` blue line app grid
+- **grim** (1): `5962882454871086607` purple grim reaper with scythe
+- **grin** (2): `5832450835031788642` green frog big teeth grin; `5848480726722286913` green frog grin pointing
+- **grinning** (1): `5393612981059759816` grinning straw hat boy
+- **grocery** (1): `5321432525187325516` full grocery shopping cart
+- **ground** (1): `6282785951383032941` dark photo of person lying on ground
+- **group** (3): `5319106456799158575` group of three people; `6001526766714227911` blue line two users group; `5321052832898490357` four people group
+- **growing** (1): `5291969869875522399` green dots growing
+- **growth** (4): `5321300076985852076` briefcase with growth chart; `5974310710010711597` blue line growth chart; `5321368036253376591` growth chart with dollar and finger; `5321047687527668889` growth bar chart with arrow
+- **guard** (1): `6251249956443658232` long sword part 4 guard
+- **guilty** (1): `6012495709461290160` black hooded figure with GUILTY sign
+- **guitar** (4): `6219909687458928036` woman playing guitar injured scene; `5260337444330440694` long hair man playing bass guitar; `6291547942364912589` black electric guitar silhouette; `5258110649816352388` person playing electric guitar black white
+- **gun** (10): `5278697561937446024` blue ninja frog shooting gun; `5834734628056863017` green frog with small camera gun; `5257963143459538835` red Wasted spray gun; `5920346765218814257` neutral face with gun
+- **gym** (1): `6010516021595610316` pink frog lifting weights in gym

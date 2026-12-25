@@ -1,0 +1,77 @@
+# Words: l
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **label** (36): `5303028001913481473` teal label GIFT; `5292054476436285520` orange label VIP; `5368424251999134211` orange label ADMIN in Russian; `5848217612730765620` red LIVE label
+- **lace** (1): `6219792774154164318` white lace bow
+- **laliga** (1): `5361967236821035660` LaLiga ball logo
+- **lamp** (2): `5321177326820531120` desk with lamp and computer; `5296612373040231095` gold magic lamp
+- **lana** (1): `5289918670804364971` LANA DEL REY word cards
+- **language** (1): `5974475701179387553` blue line globe language
+- **lantern** (1): `5341524979198487377` copper lantern Ramadan
+- **laptop** (12): `5305487794108405635` green frog with sunglasses and laptop; `5291965957160314746` laptop computer; `5456375582969334963` blue frog at laptop earning money; `5846212335449935664` green frog watching anime laptop
+- **laughing** (23): `5990267733286067220` black laughing face tongue out; `5291745088467119634` orange laughing flame skull; `5832687303046204624` green frog laughing pointing belly; `5931372504613393084` many laughing emoji faces
+- **launch** (1): `5321351139852032814` rocket launch
+- **lava** (1): `5359573750331233083` black lava magma cube fruit
+- **layered** (1): `5213147732411166227` pink purple layered heart
+- **layers** (1): `6035015240901463150` blue layers wallet logo
+- **layout** (1): `5859396983105523481` blue line layout off
+- **lays** (1): `5339155540230545379` Lays chips logo
+- **ldr** (1): `5291842880577482257` pink heart letters LDR
+- **leaf** (7): `5375150123540062014` blue circle leaf logo icon; `5875264271629164068` blue leaf circle logo; `5258040062028822951` yellow hand with four leaf clover; `6163395352431957051` red strawberry with leaf
+- **league** (3): `5335005433591504748` UEFA Champions League logo; `5344008836095155884` Champions League star ball; `5363852718874042817` purple Premier League lion
+- **leaning** (2): `5850233013249510652` green frog leaning on wall; `5960850948224993708` green frog bored leaning
+- **leather** (1): `5438249300561792814` brown leather frog with money
+- **lebanon** (1): `5393181886602322046` Lebanon flag
+- **left** (26): `5210956306952758910` cartoon eyes looking left; `5852717570225870732` yellow left arrow; `5368445885749404444` small green left triangle; `5465490719047196454` blue circle left arrow
+- **legendary** (1): `5184142345087484971` green Arabic word اسطوري legendary
+- **lemon** (1): `5294503363709264657` mulled wine glass with lemon
+- **leo** (1): `4951978832795009626` gold name leo
+- **leopard** (2): `5934012436326649518` black leopard head; `5357464882734191002` yellow leopard cube fruit
+- **leprechaun** (1): `5316873932798729654` leprechaun teddy bear green hat
+- **letter** (95): `5370647464510532507` black letter m logo icon; `5220034325923246640` black white letter Z logo; `5467507154653030486` red letter C logo; `5242606681166220600` blue letter V logo icon
+- **letters** (22): `5291842880577482257` pink heart letters LDR; `5949498490668191589` white triangle letters logo; `4954115982751695431` teal Arabic letters عش; `5818994019593622761` purple red spinning letters on black
+- **liberty** (2): `5422645211929015791` cute statue of liberty; `5996939844721318289` statue of liberty
+- **lifting** (2): `6010516021595610316` pink frog lifting weights in gym; `5258474691244361770` black white photo torso lifting shirt
+- **light** (78): `5467538555158943525` light blue thought cloud; `5461058750884383194` red and light blue frog hugging heart; `5989930621303004669` black heart with light grey flames; `5323491626998344414` light blue double arrow logo icon
+- **lighting** (1): `5258355566031442140` man lighting cigarette
+- **lightning** (16): `5456140674028019486` yellow lightning bolt; `5990276318925691338` black lightning bolt; `5305357952952084200` yellow lightning icon; `5854862614332447558` blue lightning circle
+- **lights** (1): `5224596414415256150` yellow string lights
+- **like** (7): `5213176268173881445` red like bubble heart 1; `5215393725429066014` pink like bubble heart 1; `5215617854002440343` orange like bubble heart 1; `5213365899569934466` blue like bubble heart 1
+- **lily** (1): `6219762030778259156` red lily flower
+- **lime** (1): `5213446022184840227` lime green police siren light
+- **line** (214): `5244837092042750681` red chart line going up; `5963073726944646391` cyan line part 1; `5334643333488713810` colorful line sphere loading; `5212980778442435830` black infinity line
+- **line-art** (1): `5461148236527994013` white line-art frog hugging heart
+- **lines** (3): `5292100557140405715` colored loading lines; `5857377626921899904` two grey lines divider; `5974393057418677108` blue line menu three lines
+- **link** (8): `5271604874419647061` blue chain link; `5990058336450518800` black chain link; `5408908046795568495` blue chain link icon; `5215391376081954505` chrome chain link
+- **lion** (11): `5363852718874042817` purple Premier League lion; `5915865864493605261` Iran lion and sun flag heart; `5184118383464940384` gold black lion head; `5260445698981135599` gold lion with crown
+- **lips** (4): `5292087616403942094` pink XOXO lips; `5934052040220086234` red lips with cigarette; `5294223327546599315` red vampire lips with fangs; `5258032262368234182` red lips kiss mark
+- **lipstick** (1): `5474525960143385880` red lipstick kisses
+- **liquid** (1): `5291836317867455574` syringe with green liquid
+- **lira** (1): `5364032806852799813` orange Turkish lira icon
+- **list** (3): `5319109506225938985` hand holding phone with list; `5974580618640493852` blue line list; `5976688884942114037` blue line pinned list
+- **litecoin** (2): `5371017853900205896` blue Litecoin icon; `6033105092851274492` blue Litecoin coin
+- **live** (16): `5289626368215100291` pink green live signal; `5386829913439346380` red live banner in Russian part 1; `5848217612730765620` red LIVE label; `5213279420403428082` pixel LIVE label purple
+- **lizard** (1): `5289773861687013804` green lizard gecko circle
+- **loading** (74): `5386367538735104399` blue loading spinner; `5289932264375856985` blue loading dots; `5307723788442410997` pink loading dot; `5215484787325676090` grey white loading spinner
+- **location** (5): `5391032818111363540` blue location pin; `5371004539501586730` green location pin icon; `5321279349473680063` map with red location pin; `6021868195684552067` blue line location pin
+- **lock** (4): `5375600536760394134` black fingerprint lock icon; `5875219900322029690` yellow fingerprint lock logo; `5294206907886627216` gold heart lock with key; `6003424016977628379` blue line padlock lock
+- **locket** (2): `6088975423302014138` silver heart locket; `5296647080670949648` heart locket with cats
+- **logo** (218): `5328096652278410447` TON logo outline; `5289873693906841494` gold CWDINFO logo; `6010434481641497524` blue frog hugging arch logo; `5852840913096676638` yellow Binance logo
+- **logout** (1): `5974506040828366250` blue line logout exit
+- **lol** (2): `6163510053828565193` blond anime man LOL; `6080263357019985566` pink word LOL
+- **lollipop** (2): `5294156557985016362` orange black lollipop; `5294374037949017337` rainbow lollipop
+- **lollipops** (1): `5404573776253825754` candies and lollipops
+- **long** (11): `5951912004590507793` golden star long trails; `5931477774261817927` red long dragon; `6253703306187642506` long sword part 1 tip; `5425026762704717062` black Telegram long sleeve shirt
+- **long-neck** (1): `5963194166417561390` long-neck cat meme
+- **look** (1): `5861877498517654958` green frog side look
+- **looking** (15): `5210956306952758910` cartoon eyes looking left; `6010223628812032181` black hooded figure looking at phone; `5958752556053174359` bearded man looking down; `5210667869834090640` blue and green frogs looking
+- **lora** (1): `4956369109710275431` pink name LoRa
+- **lotus** (1): `6285010980665562294` white lotus flower
+- **lov** (2): `4942933064733951053` gold word LOV; `4945117682669192200` white word Lov
+- **love** (7): `5257980374868311346` love letter envelope with hearts; `5393225824117757586` yellow hair boy in love; `5224515325432727134` I LOVE U pink heart with flowers; `5393512560429405087` black hair woman in love
+- **low** (1): `5895681313498729745` orange battery low
+- **lucky** (1): `5377572004058673185` red lucky seven icon
+- **ludo** (1): `5357089648621409127` LUDO game icon
+- **luxury** (3): `5989944236349332347` black luxury handbag; `5294445901341811600` orange luxury handbag; `5294447494774678466` gold luxury watch green dial
+- **lying** (7): `5278724779145198531` orange ninja frog lying; `5832194502793629415` frog puppet lying down; `6282785951383032941` dark photo of person lying on ground; `5848402944864554253` green frog lying down

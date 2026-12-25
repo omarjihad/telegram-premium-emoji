@@ -1,3 +1,7 @@
-previews/
 __pycache__/
+previews/
 .env
+node_modules/
+*.egg-info/
+build/
+dist/

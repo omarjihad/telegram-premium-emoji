@@ -1,12 +1,12 @@
 # `@uuennn`
 
-15 emoji. Style: black shadow character with green eyes.
+15 emoji. Style: black shadow character with green eyes. Category: Dark characters (شخصيات سودة).
 
-See them in Telegram: https://t.me/addemoji/Dollar_by_mf3bot
+Pack in Telegram: https://t.me/addemoji/Dollar_by_mf3bot
 
-The number in the table is the number printed on the picture above it. Copy the ID exactly.
+Match the number in the table with the number printed on the picture. Copy the ID exactly.
 
-Message: `<tg-emoji emoji-id="ID">FALLBACK</tg-emoji>`
+Message (HTML): `<tg-emoji emoji-id="ID">FALLBACK</tg-emoji>`
 
 Button: `"icon_custom_emoji_id": "ID"`
 
@@ -14,20 +14,20 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 ![Numbered picture of these emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/Dollar_by_mf3bot/1.jpg)
 
-| Number | ID | What it looks like | Fallback | Moves |
-|--|--|--|--|--|
-| 1 | `6048852345628926519` | black figure green eyes holding money | 🤑 | yes |
-| 2 | `6048795656355585807` | black figure head green eyes | ⭐️ | yes |
-| 3 | `6048348782188306965` | black figure green eyes hugging purple star | ⚜️ | yes |
-| 4 | `6048745233439529891` | black figure head green eyes | ⭐️ | yes |
-| 5 | `6048434599929846922` | blue star with sparkles | ✨ | yes |
-| 6 | `6048888852850941543` | yellow star with sparkles | ⭐️ | yes |
-| 7 | `6048372885544770794` | black figure green eyes with pot of gems | 💰 | yes |
-| 8 | `6048663590406201500` | black figure with green heart eyes | 😍 | yes |
-| 9 | `6048689592138210258` | black heart with green eyes | ❤️ | yes |
-| 10 | `6048850876750110618` | black figure peeking waving | 🫡 | yes |
-| 11 | `6048861163196783957` | black figure reading newspaper | 📰 | yes |
-| 12 | `6048373237732089569` | black figure head tilted green eyes | 😉 | yes |
-| 13 | `6048789128005295208` | black figure head tilted green eyes | 😂 | yes |
-| 14 | `6048341772801678558` | black hand and blue hand handshake | 🤝 | yes |
-| 15 | `6048385126201564065` | black figure head smirking green eyes | 😡 | yes |
+| Number | ID | What it looks like | Arabic words | Fallback | Moves |
+|--|--|--|--|--|--|
+| 1 | `6048852345628926519` | black figure green eyes holding money | أسود أخضر عيون شايل فلوس مال | 🤑 | yes |
+| 2 | `6048795656355585807` | black figure head green eyes | أسود راس أخضر عيون | ⭐️ | yes |
+| 3 | `6048348782188306965` | black figure green eyes hugging purple star | أسود أخضر عيون يحضن بنفسجي نجمة نجوم | ⚜️ | yes |
+| 4 | `6048745233439529891` | black figure head green eyes | أسود راس أخضر عيون | ⭐️ | yes |
+| 5 | `6048434599929846922` | blue star with sparkles | أزرق نجمة نجوم لمعة بريق | ✨ | yes |
+| 6 | `6048888852850941543` | yellow star with sparkles | أصفر نجمة نجوم لمعة بريق | ⭐️ | yes |
+| 7 | `6048372885544770794` | black figure green eyes with pot of gems | أسود أخضر عيون جواهر | 💰 | yes |
+| 8 | `6048663590406201500` | black figure with green heart eyes | أسود أخضر قلب قلوب عيون | 😍 | yes |
+| 9 | `6048689592138210258` | black heart with green eyes | أسود قلب قلوب أخضر عيون | ❤️ | yes |
+| 10 | `6048850876750110618` | black figure peeking waving | أسود يسلم تحية | 🫡 | yes |
+| 11 | `6048861163196783957` | black figure reading newspaper | أسود يقرا | 📰 | yes |
+| 12 | `6048373237732089569` | black figure head tilted green eyes | أسود راس أخضر عيون | 😉 | yes |
+| 13 | `6048789128005295208` | black figure head tilted green eyes | أسود راس أخضر عيون | 😂 | yes |
+| 14 | `6048341772801678558` | black hand and blue hand handshake | أسود يد أزرق مصافحة اتفاق | 🤝 | yes |
+| 15 | `6048385126201564065` | black figure head smirking green eyes | أسود راس ابتسامة خبيثة أخضر عيون | 😡 | yes |

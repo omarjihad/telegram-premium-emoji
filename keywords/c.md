@@ -1,0 +1,186 @@
+# Words: c
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **cake** (8): `5474284157779617557` three frogs with cake and gifts; `6012699746177653355` pink strawberry cake; `5452055425690123301` pink birthday cake; `5197194209534178837` Easter cake with flowers
+- **calculator** (3): `5989846968224979796` black calculator watch; `5321207988592059428` money coins and calculator; `6003585735381225018` blue line calculator
+- **calendar** (7): `5413879192267805083` red calendar; `5318959865270378673` calendar with clock; `5472026645659401564` B-DAY calendar; `5257977213772400201` black calendar 2 FEB
+- **calico** (1): `5339291510305233741` calico cat
+- **call** (1): `6019358113717555283` blue line phone call ringing
+- **calligraphy** (2): `5373278393972302596` black crossed swords with Arabic calligraphy; `5416035167066139858` red Arabic calligraphy
+- **cameo** (1): `6181223684368241913` black rose cameo pendant
+- **camera** (13): `5377736484126238044` blue Instagram camera icon; `5834734628056863017` green frog with small camera gun; `5318752169241879478` yellow circle camera; `6087010918145727065` silver camera
+- **can** (1): `5776235541397772346` green frog with cap and spray can
+- **candies** (1): `5404573776253825754` candies and lollipops
+- **candle** (17): `5850217023086267940` green frog holding candle; `5305749482170758709` birthday candle number 0; `5294072196237386909` pink candle; `5305763715692377402` birthday candle number 1
+- **candles** (4): `5451882707875276247` green and red trading candles; `5458681954637458966` three colorful birthday candles; `5199471023237400634` RIP gravestone with raven and candles; `5294428399350082756` white birthday cake with candles
+- **candy** (4): `5294502156823456113` 2025 candy numbers; `6014614949404351746` shiny purple candy; `5294179922607107797` candy cane with green bow; `5296503542863914083` red Christmas stocking with candy
+- **cane** (1): `5294179922607107797` candy cane with green bow
+- **cannon** (1): `5963032783021415756` cartoon man holding cannon
+- **cap** (9): `6012666056454183486` blue frog with red cap angry; `5776235541397772346` green frog with cap and spray can; `5915551777830212134` cartoon portrait of man in flat cap; `5395811712257530607` man with black cap smirking
+- **cape** (3): `5181897421516440555` anime pirate with red cape attack; `5424917782204547462` black cape cartoon man figure; `5181730016576145559` white cape anime captain with spear
+- **caped** (1): `6012468526613272811` black caped hero frog on roof
+- **capsule** (1): `5341641918273036691` blue pill capsule
+- **captain** (2): `5181730016576145559` white cape anime captain with spear; `5181452561688822934` blue coat anime captain
+- **car** (18): `5199615755045344644` gold frog in orange sports car; `6028339070722120057` brown frog driving red car; `5278457460380697623` blue frog driving gold car; `5933847758690587560` orange classic muscle car
+- **card** (18): `5989793276838812063` black bank card; `5375497371645946405` green clubs card icon; `5798861029681142317` blue frog with top hat and card; `5859411701958446805` green frog holding bank card
+- **cardano** (1): `6032707859916000779` blue Cardano ADA logo
+- **cardboard** (1): `5318851915562360318` cardboard box package
+- **cards** (8): `5990037750672267707` black playing cards; `5289918670804364971` LANA DEL REY word cards; `5847925855602347660` green frog playing cards; `5319304699604639112` hand with bank cards
+- **caret** (1): `5190813949716611032` paper caret up
+- **cart** (3): `5321437417155075640` blue shopping cart; `5321432525187325516` full grocery shopping cart; `5321393101682515019` cart with medical plus
+- **cartoon** (47): `5210956306952758910` cartoon eyes looking left; `5291761379278073289` black cartoon eyes; `5965209201864089349` shirtless cartoon man looking; `5391149147300568492` grey cartoon cat face
+- **cash** (6): `5857192694220069451` Zain Cash logo black; `6035240503346203902` green Bitcoin Cash coin; `5215706742645599766` green cash money bundle; `5812224365156109443` blue Zain Cash logo
+- **castle** (1): `5255736834276753310` sand castle
+- **cat** (61): `6028495398941759268` white frog with red bow and yellow cat; `5947225924687633376` grey cat; `5303227464489641697` orange GitHub cat logo; `5391149147300568492` grey cartoon cat face
+- **cat-ear** (2): `5990095685486123587` black cat-ear motorcycle helmet; `5357527194119729439` pink cat-ear motorcycle helmet
+- **cats** (2): `6163481135813760211` two white cats cuddling; `5296647080670949648` heart locket with cats
+- **cauldron** (1): `5293999143138649509` purple cauldron with green slime
+- **cave** (1): `6010529649526840682` blue frog freezing in ice cave
+- **cctv** (1): `5321467851293334718` security camera CCTV
+- **cd** (1): `5215352343419167936` CD disc
+- **celebrating** (1): `5943003589583574304` football player celebrating
+- **center** (2): `5213470220030585409` dark gear settings blue center; `6010548023396928773` blue line align center text
+- **ch** (3): `5181747733316240449` blue neon letters CH; `5452021783211288543` paper letters CH; `5184161230058685649` blue letters CH Arabic word سراقين
+- **chain** (7): `5271604874419647061` blue chain link; `5990058336450518800` black chain link; `5408908046795568495` blue chain link icon; `5215391376081954505` chrome chain link
+- **chained** (1): `6050750446295848547` gold rose in chained glass dome
+- **chair** (1): `5402258359384578925` yellow frog on beach chair
+- **champagne** (2): `5451814216031809603` champagne bottle and glass; `5296397942503007722` champagne bottle popping
+- **champions** (2): `5335005433591504748` UEFA Champions League logo; `5344008836095155884` Champions League star ball
+- **channel** (2): `5372984162942745351` red Arabic words sticker channel; `5976771524407856876` blue line megaphone channel
+- **character** (12): `5341458544644334026` black PUBG character with helmet; `5357069994851061794` Among Us red character icon; `6219703894100940053` pink bunny ear character shy; `5258420785109830474` dark blue space crew character
+- **charging** (2): `5895394134805450291` white battery charging lightning; `5769329581878153194` blue line battery charging
+- **charm** (1): `5294256059492360435` yellow smiling star charm
+- **chart** (17): `5231200819986047254` colored bar chart; `5436331451635245129` rainbow frog with chart going up; `5305732671668790148` green chart up arrow icon; `5992200296770574364` green chart going up
+- **chat** (14): `5443038326535759644` blue chat bubbles; `5989971281758394805` black chat bubbles; `5409313122341120180` gold chat bubble star icon; `5292129896062002227` chat sorting bubble with icons
+- **check** (32): `5206607081334906820` green check mark; `5305345952813460799` green check icon; `5291747433519262993` green check circle; `5944775370967357165` red check circle timer
+- **checker** (1): `5341459291968642992` green white checker block loading
+- **checklist** (3): `5319232995125632167` clipboard checklist with pencil; `5321223519193800525` checklist with pencil circle; `5321033956517224555` male nurse doctor with checklist
+- **cheek** (2): `5832717827378776916` green frog bored hand on cheek; `6163362444392535425` yellow faces kissing on cheek Arabic text
+- **cheeks** (3): `5773917805246158598` green frog puffed cheeks; `6163674052859795210` yellow sad face hands on cheeks; `5922439891760714278` laughing crying puffed cheeks face
+- **cheering** (3): `6028419897711663859` red black striped frog cheering; `5990281863728468779` green frog crying cheering; `5832553695203560711` green frog arms up cheering
+- **cheetah** (1): `5965515334248043211` cheetah standing on rock
+- **chef** (1): `5902435866831229544` chef kiss face
+- **chemical** (2): `5931315952779006206` green chemical elements Br Ba; `5931606782194487211` chemical molecule structure
+- **chemicals** (1): `6026028219403083384` red frog mixing chemicals
+- **cherries** (1): `6219558376313984285` red cherries
+- **cherry** (3): `5413546967957516771` cupcake with cherry; `5359405095555461560` cherry cake with chocolate heart; `5294490169569732285` pink cherry blossom flower
+- **chess** (1): `5307918659698564533` orange chess horse outline
+- **chest** (1): `5990011753235225264` black treasure chest
+- **chevron** (10): `5857323342830247186` blue right chevron; `5215194898508031379` cyan right chevron; `5974388500458375909` blue line up chevron; `5857031422493072177` blue left chevron
+- **chevrons** (1): `5321432684101115916` green orange chevrons right
+- **chicken** (2): `5845858198216512116` green frog in chicken costume; `5357401888448861375` Hay Day chicken icon
+- **child** (1): `5319254319638257831` family parents with child
+- **chill** (2): `5215668246853724696` purple neon CHILL sign; `6077861469574141924` black words JUST CHILL
+- **chin** (1): `5832395820795693898` green frog chin up
+- **chinese** (1): `5931657428448842120` red Chinese dragon
+- **chips** (1): `5339155540230545379` Lays chips logo
+- **chocolate** (7): `5929336702999989629` green frog dirty chocolate mouth; `5406864011729843560` chocolate cake slice with candle; `5321504719292630445` chocolate ice cream bar; `5359405095555461560` cherry cake with chocolate heart
+- **christmas** (4): `5296503542863914083` red Christmas stocking with candy; `5296704152196376592` gold Christmas bells with red bow; `5294179776578216709` green Christmas wreath; `5346086380495738936` Christmas tree
+- **chrome** (2): `5215391376081954505` chrome chain link; `5357314743562424398` 3D Google Chrome logo
+- **chronograph** (1): `5987577142433553349` steel chronograph watch
+- **cigar** (13): `6050703347684480430` black white cigar smoking; `5294244098008444529` brown cigar smoking; `5258197201997304930` purple cigar smoking; `6050880214437730559` dark cigar with sparks
+- **cigarette** (9): `5832710135092350002` green frog with cigarette; `5933960338373349582` cigarette with smoke; `5438244872450505366` smoking joint cigarette; `5258372389418338947` red white cigarette pack
+- **circle** (114): `5452069934089641166` teal circle question mark; `5375150123540062014` blue circle leaf logo icon; `5292087027993422611` black gold spiral circle; `5965458447406211428` cartoon man in circle with four arms
+- **circles** (6): `5962831069882357375` dizzy star circles; `5328311576736833844` red orange black circles loading; `5321496464365460862` orange circles vertical; `5895304150945633173` blue and green circles overlapping
+- **circuit** (1): `5307865634032329170` orange circuit network
+- **city** (4): `5390882270917701016` Manchester City football club badge; `5812022965549667756` Manchester City badge half animated; `5318863589283471780` city buildings with location pin; `5825437157732391123` Manchester City badge on verified shape
+- **ck** (1): `5451853046831129926` paper letters CK
+- **clans** (1): `5357573442327568068` Clash of Clans barbarian icon
+- **clapper** (1): `5318890269620314419` movie clapper board
+- **clapping** (3): `5989944257824168376` black clapping hands; `5859658366225223187` green frog clapping; `5258288547361732952` yellow clapping hands with confetti
+- **clara** (3): `4945410062567867183` yellow name Clara script; `4942859234246132386` gold name CLARA; `4945295000394007788` white cyan name Clara
+- **clash** (2): `5357573442327568068` Clash of Clans barbarian icon; `5357273481811614122` Clash Royale icon
+- **class** (3): `5181673219928621903` blue hexagon game class icons; `5181525928320173229` red hexagon game class icons; `5184089993731114668` green hexagon game class icons
+- **classic** (8): `6025991935519365511` beige frog smoking HAHA CLASSIC; `6037637185291684626` green Ethereum Classic logo; `5933847758690587560` orange classic muscle car; `5436133861664784168` blue classic car trophy
+- **claw** (1): `6012498681578658243` toy claw machine
+- **clean** (1): `5974057212450967530` blue line broom clean
+- **cleaning** (2): `5321307498689339087` cleaning bucket and spray; `5321067702075269289` cleaning products bottles
+- **clip** (4): `5305265301917549162` grey paper clip; `5409376932670236393` blue paper clip icon; `5465261870304762910` blue paper clip; `5972261808747057065` blue line paper clip attachment
+- **clipboard** (2): `5319232995125632167` clipboard checklist with pencil; `5972158252790582632` blue line clipboard paste
+- **clock** (9): `5303265904446971491` grey clock icon; `5292128178075086393` 24 hours clock; `5465575278363319550` blue document with clock; `5213349767672769194` red alarm clock
+- **close** (10): `5963018897392147186` man face close black and white; `5834600998739381814` green frog suspicious close; `6219808828741915829` brown cat face close; `5451793600188785543` paper close bracket
+- **closed** (2): `5215371279929976844` red CLOSED sign; `6323489768764086732` cute white cat pink bow eyes closed
+- **clothes** (2): `5321105368938455382` clothes and hat shopping; `5321038822715172369` clothes rack
+- **cloud** (4): `5467538555158943525` light blue thought cloud; `5963143979724708285` white thought cloud; `5357586378769060781` blue cloud smiling cube fruit; `5399913388845322366` sad rain cloud
+- **clover** (2): `5258040062028822951` yellow hand with four leaf clover; `5384363622958921579` green four leaf clover pin
+- **clown** (10): `5269531045165816230` clown face with green hat; `5197639889700556537` clown nose frog with rainbow heart; `5206687796655335304` blue clown frog; `5832636231590087941` clown frog rainbow hair
+- **clowns** (1): `5931489078615740875` no clowns sign
+- **club** (15): `5332820102691693499` Real Madrid football club badge; `5825774016312383609` black Tractor 1970 football club badge; `5183945931938071539` white hair anime warrior with club; `5395829837019519205` FC Barcelona football club badge
+- **clubs** (1): `5375497371645946405` green clubs card icon
+- **cluster** (2): `5294202441120638009` white crystal cluster; `5258457030338844822` silver crystal cluster
+- **coat** (6): `5832391457108921227` green frog in sunglasses black coat; `4936195210234299252` Iraq eagle coat of arms; `5915941150975332532` man in dark coat thinking; `5181518781494592401` black coat anime swordsman
+- **cocktail** (4): `5199797045614907698` grey frog in bow tie with cocktail; `5240217429514161358` blue frog in bow tie with cocktail; `6325569808540635815` pink cocktail glass with bow; `5255965163328145290` coconut cocktail with umbrella
+- **coconut** (1): `5255965163328145290` coconut cocktail with umbrella
+- **code** (3): `5372987019096007765` blue QR code icon; `5318944927374122225` QR code scan; `5976325547888741714` blue line QR code
+- **coffee** (6): `5456648738594393733` blue frog drinking coffee with red scarf; `5846132869965024622` green frog drinking coffee; `5310192647313301616` coffee cup with orange tea; `5323332249351911841` coffee ice cream cup Telegram
+- **coffin** (2): `5202001055327486701` coffin open red inside; `5258264645868760430` red coffin
+- **coin** (43): `5289606877653511635` orange bitcoin coin; `5852702108343604716` white dollar coin outline; `5399971315069232658` orange coin number 1; `6033105092851274492` blue Litecoin coin
+- **coins** (6): `5969872797613168990` gold UC game coins; `5217835641970131929` money stack with star and gold coins; `5321207988592059428` money coins and calculator; `5357197671343869773` stacks of UC coins
+- **colon** (1): `5449660186853648911` paper colon green
+- **color** (1): `5859662339069971619` blue line color picker dropper
+- **colored** (6): `5231200819986047254` colored bar chart; `5292225540688720581` colored loading rings; `5334960765931626355` colored squares loading; `5361741454685256344` colored shapes triangle square circle
+- **colorful** (22): `5406683434124859552` colorful word SALE; `5460682580468730181` black colorful frog hugging heart; `5289558177019341804` colorful hexagon petals; `5372978828593340819` colorful pie wheel
+- **colors** (1): `5958822078688793240` lightning bolt Iran flag colors
+- **comma** (2): `5438230784957754064` paper comma; `5397978622042582578` gold balloon comma
+- **command** (1): `5974226571601382719` blue line slash command
+- **comment** (1): `5972183258090179945` blue line comment square bubble
+- **compass** (1): `5895501169685433852` Safari compass logo
+- **compensation** (1): `5181533869714703525` gold Arabic word تعويض compensation
+- **computer** (7): `5291965957160314746` laptop computer; `5848141969766747959` frog engineer with helmet and computer; `5215186239853964761` old pixel computer; `5321079521825266432` computer monitor with tools
+- **cone** (1): `5900273638560503862` red ice cream cone
+- **confetti** (7): `5461151367559141950` purple party popper confetti; `5289639510815026359` football and blue shoe with confetti; `5215628200578655810` green party popper confetti; `5258288547361732952` yellow clapping hands with confetti
+- **confused** (2): `6019402326110900948` confused worried face; `5958806041280910384` confused face with question marks
+- **construction** (1): `5319164554821770874` construction building with worker
+- **controller** (2): `5213430392798851273` pixel game controller; `5895613311281532521` purple game controller outline
+- **conveyor** (1): `5258127189735411248` ninja frog packing boxes on conveyor
+- **cookie** (2): `5296408950504186559` gingerbread heart cookie; `5296605986423859518` gingerbread man cookie
+- **cool** (4): `5372927752842255296` green label in Russian COOL; `5215331182115300903` green neon star COOL; `5816445248561224253` cool face with purple sunglasses; `5440491660037345013` blue cool face with glasses
+- **copium** (1): `5832569337474452477` green frog breathing COPIUM gas
+- **copper** (1): `5341524979198487377` copper lantern Ramadan
+- **copy** (2): `4940719953985667710` white Arabic name ريوو RIO copy; `5974434516737985904` blue line copy
+- **copyright** (2): `5323442290708985472` blue copyright sign; `5408917074816820688` grey copyright icon
+- **coral** (5): `5460846824313096910` coral red frog hugging grey heart; `5308033876491247752` coral loading dot; `5314776683088192301` light coral verified badge; `5314446537542082357` light coral verified badge rounded
+- **corner** (1): `5859591738397561346` empty with small frog corner
+- **corners** (1): `5307779382499090971` yellow square corners loading
+- **cosmos** (2): `5287238684226104614` dark Cosmos ATOM coin
+- **costume** (6): `5845858198216512116` green frog in chicken costume; `6217659266329744483` cute white cat spider costume left; `5391165773119004350` bunny costume teddy bear with eggs; `5429615157871414036` pink cat costume hooded dog toy
+- **counter** (2): `5299015076529872050` smiling man at counter with BUY button; `5292252487313533574` 1000 at-sign counter
+- **counting** (1): `5904512599482965157` hands counting green money
+- **couple** (5): `6219752886792886212` white glowing couple holding hands; `5260563424034720008` black white couple silhouettes; `6219821580499818829` cute white cat couple left; `6220032467689018849` cute white cat couple right
+- **coupon** (1): `5321395442439692393` red discount coupon percent
+- **covered** (1): `5773894045487077132` green frog covered in pills
+- **covering** (9): `5217527426527035867` hands covering face with money; `5832564050369711570` green frog crying covering eyes; `6219473378911196478` blue cartoon toddler crying covering eyes; `5258076672330073116` tattooed man covering face black white
+- **cr** (3): `5181554988068898272` red neon letters CR; `5258111865292099953` frozen blue CR 7 sign; `5183811714210071576` red letters CR Arabic word سراقين
+- **cr7** (1): `5201849851003807728` black winged player CR7
+- **crate** (1): `5359581816279813759` black yellow Free Fire crate
+- **crazy** (1): `6003609082823448890` crazy party face with stars and hat
+- **cream** (10): `5460646524218278321` cream white frog hugging heart; `5258460015341090584` yellow hand holding ice cream; `5357142691467514291` cream dough cube fruit; `6219646779625839718` pink cream sparkle star
+- **creative** (1): `5321091109647031333` creative idea bulb pencil and gear
+- **credit** (1): `5318911950615224123` dark bank credit card
+- **crescent** (4): `5449569374065152798` smiling crescent moon; `5427041574812937101` gold crescent moon with mosque; `5895726251741547970` orange crescent moon; `5422452097314485034` gold crescent moon necklace
+- **crew** (2): `5258420785109830474` dark blue space crew character; `5260609874106027131` dark red space crew character
+- **cried** (1): `6282645342743696152` kitten meme not funny i cried
+- **crop** (1): `5976453263036255213` blue line crop
+- **cross** (13): `5210952531676504517` red cross mark; `5305651595571144932` red cross icon; `5855064567989673201` red cross circle; `5253730521908782832` green flower with red cross
+- **crossed** (5): `5904662837438979265` blue frog arms crossed; `5373278393972302596` black crossed swords with Arabic calligraphy; `5933575101281735599` man in black arms crossed; `6219796558020352355` blue cartoon toddler arms crossed
+- **crowdex** (1): `5258415626854083477` orange CROWDEX logo with star
+- **crown** (35): `5217822164362739968` orange crown with pink gem; `5411258570727517292` orange crown icon; `5292179202286563408` gold hexagon crown; `5855051433979681272` gold crown with blue gem
+- **crying** (19): `5456580397074778248` crying blue frog in tears pool; `5990281863728468779` green frog crying cheering; `6219473378911196478` blue cartoon toddler crying covering eyes; `5260373762573897624` crying yellow duck
+- **crystal** (15): `5291745981820316569` dark crystal star burst; `5215484976304236801` green crystal gem; `5359322009413113560` blue diamond crystal cube fruit; `5422481118408507694` crystal eagle
+- **crystals** (1): `5294460341021862670` ice blue crystals
+- **cube** (41): `5305611622310519678` dark blue cube logo icon; `5291855756889436325` pink dice cube; `5357247918166265448` blue spirit fox cube fruit; `5321217106807663391` black icon with gold cube
+- **cuddling** (1): `6163481135813760211` two white cats cuddling
+- **cup** (8): `5348520836678559554` black trophy cup; `5859227881653145513` coffee cup from above; `5310192647313301616` coffee cup with orange tea; `5393230552876750097` golden trophy cup with star
+- **cupboard** (1): `5303017891560466467` kitchen cupboard door
+- **cupcake** (3): `5413546967957516771` cupcake with cherry; `5357433941789797685` flower cupcake number 8; `5296511892280338603` pink bunny cupcake
+- **curling** (1): `5328003730660955830` blue frog ice curling
+- **currency** (1): `5402186569006210455` currency exchange arrows
+- **cursor** (4): `5215400223714585312` white mouse cursor; `5321344937919260235` BUY button with cursor; `5215447163412161956` black pixel mouse cursor; `5213414754822925735` white pink mouse cursor
+- **curved** (2): `5962918266308400666` yellow curved up arrow; `5963148566749779554` red curved down arrow
+- **customer** (1): `5318833451497955087` customer support phone agent
+- **cute** (21): `6217321334007928394` pink outline cute cat face with bow; `5422645211929015791` cute statue of liberty; `6220018315771778046` cute white cat in pink dress; `6217659266329744483` cute white cat spider costume left
+- **cwd** (1): `5291845148320214624` gold ticket CWD
+- **cwdinfo** (1): `5289873693906841494` gold CWDINFO logo
+- **cyan** (27): `5857364707660273367` cyan lightning bolt; `5373255780969488694` cyan ball; `6035334344086653813` cyan snowflake coin; `4942836694257762959` cyan word K3KE
+- **cymbals** (2): `5429515712198637494` toy monkey with cymbals; `5796160010648033146` monkey with cymbals

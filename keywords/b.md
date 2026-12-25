@@ -1,0 +1,163 @@
+# Words: b
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **b-day** (2): `5404431410972864937` HAPPY B-DAY candle; `5472026645659401564` B-DAY calendar
+- **ba** (1): `5931315952779006206` green chemical elements Br Ba
+- **baby** (1): `5318946765620124082` mother holding baby
+- **back** (1): `5974120159491657171` blue line left arrow back
+- **backpack** (2): `5931793742120882882` soldier with backpack from behind; `5309924276281837193` black Telegram backpack
+- **badge** (191): `5395444514028529554` 18+ badge; `5305472954996401133` blue verified badge; `5289764782126149615` gold verified badge; `5852599342661113754` white verified badge
+- **bag** (10): `5213094908608392768` yellow money bag outline; `5321132006325623745` hand holding money bag; `5224257782013769471` green money bag with gold bow; `5438548896005520451` plastic bag with green angry herb
+- **bags** (2): `6028116952193439825` gold frog shopping with bags
+- **bahrain** (1): `5292254918265023486` Bahrain flag
+- **bald** (3): `5992440763399539920` green frog bald front; `5915809694911304285` cartoon portrait of bald man with glasses and beard; `5931258335792730971` bald warrior with red face paint
+- **ball** (22): `5411225014148014586` red ball; `5292079679304378894` grey ball sphere; `5370610532086719857` blue ball; `5344008836095155884` Champions League star ball
+- **balloon** (62): `5406926593698312391` yellow hand holding pink balloon; `5359523765501861338` clown teddy bear with red balloon; `5350358953832230891` gold balloon letter A; `5350383177447779958` gold balloon letter B
+- **balloons** (1): `5924977852360431996` blue and purple balloons
+- **balls** (1): `5332688706757206999` red blue pendulum balls loading
+- **ban** (2): `5368623611496111681` red label in Russian BAN; `5213042071920717608` blue BAN square
+- **banana** (1): `5803126675235409895` green frog in banana boat
+- **band** (2): `6050874300267763921` white cigar red band; `5902063158159217691` black top hat gold band
+- **bandage** (1): `5357282909264826079` white mummy bandage cube fruit
+- **bandaged** (1): `5357527404573120118` pink bandaged cube fruit
+- **bandana** (1): `5774159302667278129` rough frog with bandana smoking
+- **bank** (14): `5989793276838812063` black bank card; `5859411701958446805` green frog holding bank card; `5213403875670765022` gold bank card Mastercard; `5319304699604639112` hand with bank cards
+- **banned** (1): `5213224006735376143` hammer BANNED sign
+- **banner** (49): `5989970482894476668` PAYMENT METHODS banner part 1 wallet; `5386829913439346380` red live banner in Russian part 1; `5442907849724306394` Russian banner read the pinned part 1; `5181837197485016213` gold banner Arabic name رنا
+- **bar** (7): `5231200819986047254` colored bar chart; `5291928852937844338` rainbow loading bar; `5337164934557998318` blue bar loading; `5321047687527668889` growth bar chart with arrow
+- **baran** (1): `4958865190083887802` brown name BARAN
+- **barbarian** (1): `5357573442327568068` Clash of Clans barbarian icon
+- **barbed** (1): `5962840643364459451` red heart wrapped in barbed wire
+- **barcelona** (4): `5332268981078204632` FC Barcelona football club badge; `5809988430951619398` Barcelona badge on verified shape; `5929398224111539729` Barcelona badge yellow animated
+- **bare** (1): `6323464385507368038` white bare tree
+- **bars** (2): `5866415724171366022` small frog behind bars; `5933673653601309219` green sound bars circle
+- **basket** (1): `5197698786587080211` Easter basket with bunny
+- **basketball** (1): `5305314298904453400` pink basketball logo
+- **bass** (1): `5260337444330440694` long hair man playing bass guitar
+- **bat** (3): `6220006517496615978` bat costume hero with cute white cat; `5262817744994208381` black bat with white horns; `6298794462726329691` black tribal bat wings
+- **bath** (2): `6010173167241271798` man relaxing in pool bath; `6008061404836269427` blue line bath tub shower
+- **battery** (8): `5289996229323795494` yellow battery half; `6048463019728445543` yellow frog in battery; `5895394134805450291` white battery charging lightning; `5769329581878153194` blue line battery charging
+- **bayern** (1): `5332702837199609476` Bayern Munich football club badge
+- **bazooka** (1): `5307672141460707888` red frog with bazooka and sunglasses
+- **beach** (3): `5402258359384578925` yellow frog on beach chair; `5949344202558019041` two fluffy toys at the beach; `6008362121266466368` blue line beach umbrella travel
+- **bear** (19): `5292281813350231440` pink teddy bear; `5963117136179107678` red devil bear face; `5278369989076749265` red black bear superhero with Telegram gifts; `5832199970286996935` green frog hugging teddy bear
+- **beard** (2): `5915809694911304285` cartoon portrait of bald man with glasses and beard; `5913765586831152198` cartoon portrait of man with short beard
+- **bearded** (12): `5958395506831922299` bearded man in white shirt; `5244441955051514167` painting of bearded man in black headscarf; `5861783460208708935` bearded frog smoking; `5915750432952554304` cartoon portrait of bearded man with glasses
+- **beast** (1): `5181405188199547880` purple beast anime warrior
+- **bed** (4): `5244603299792986288` sleeping rainbow frog in bed; `5276339955604428778` black hooded dog dreaming in bed; `5895487722142830501` teal circle bed sleep; `5895233812266225257` purple bed with moon outline
+- **beer** (1): `5774129504184178341` green frog with beer
+- **behind** (5): `6028193071898827424` purple frog behind window; `5848259261028634661` green frog head in blue shirt from behind; `5931793742120882882` soldier with backpack from behind; `5258240576872023439` white shirt RONALDO 7 player seen from behind
+- **beige** (4): `5460726994725538324` beige brown frog hugging red heart; `6025991935519365511` beige frog smoking HAHA CLASSIC; `6282745741899207833` beige starfish; `5461095245221495281` beige star pattern frog hugging heart
+- **bein** (1): `5463172540513920482` purple beIN Sports HD logo
+- **belarusian** (1): `5366264235636599521` yellow Belarusian ruble icon
+- **bell** (8): `5458603043203327669` golden bell; `5917790551008091872` yellow bell; `5215372534060428125` orange bell; `5318844304880313356` yellow bell ringing
+- **bells** (1): `5296704152196376592` gold Christmas bells with red bow
+- **belly** (1): `5832687303046204624` green frog laughing pointing belly
+- **beret** (2): `5776026780217382408` painter frog with red beret; `5958768713720140845` French frog with beret and bread
+- **beside** (1): `6012543954828925016` man beside TON gravestone
+- **best** (1): `5332557340887520693` gold number 1 BEST SELLER badge
+- **between** (1): `5321538473440583615` exchange boxes between hands
+- **bid** (1): `5184185608293057320` white Arabic word سوم bid
+- **big** (13): `5778476195771323325` green frog in suit big eyes; `4940583206521930446` blue word KLANR big; `6242127952713095920` yellow pleading face big eyes; `5857217592145484756` face with big tongue
+- **bills** (1): `5215239948420003628` dollar bills bundle
+- **bin** (2): `5445267414562389170` teal trash bin; `5974518878485615140` blue line trash bin delete
+- **binance** (4): `5852840913096676638` yellow Binance logo; `5357567025646424400` black yellow Binance logo; `5918044203186658009` Binance yellow shield logo; `5918121972159485094` Binance black shield logo
+- **binders** (1): `5321104857837347349` folder binders
+- **binocular** (1): `5832684940814192333` green frog with binocular eyes
+- **binoculars** (1): `5774021120684464405` green frog with binoculars
+- **bird** (9): `5289772255369243701` blue Twitter bird; `5321158046712343722` yellow round bird emblem; `5931583486291873493` red phoenix bird; `5215223288241859805` blue white bird circle logo
+- **birds** (1): `5357235647444704088` Angry Birds red bird icon
+- **birthday** (16): `5312226980047917883` blue frog birthday party hat; `5305749482170758709` birthday candle number 0; `5294428399350082756` white birthday cake with candles; `6051137105021639978` yellow birthday frog with cake
+- **bison** (1): `5409186347791425289` white flying bison cartoon
+- **bitcoin** (14): `5231005931550030290` orange bitcoin sign; `5990127287855488510` black bitcoin sign; `5370638969065221371` orange bitcoin icon; `5289606877653511635` orange bitcoin coin
+- **black** (314): `5330420418564106772` black frog playing piano; `5990240193955765054` black paper plane Telegram; `5375600536760394134` black fingerprint lock icon; `5289573664671410428` black verified badge
+- **blade** (4): `5355292904887704101` BLOX FRUITS Dark Blade badge; `6251287601832007943` long sword part 2 blade; `5357532988030602652` purple blade cube fruit; `6251301831058659628` long sword part 3 blade
+- **blindfolded** (1): `6086929537105402513` white blindfolded statue head
+- **blob** (1): `5325617665874600234` dark blue blob loading
+- **block** (3): `5307937750828194743` white square with blue block loading; `5972201876773408053` blue line prohibited block circle; `5341459291968642992` green white checker block loading
+- **blocked** (1): `6039706685218491358` blue line blocked user
+- **blocks** (1): `5974582963692637085` blue line move flow blocks
+- **blog** (2): `5321434612541431040` blue blog page with pencil; `5321210690126487274` green BLOG speech bubble
+- **blond** (3): `5915688568243622017` cartoon portrait of blond man; `6163510053828565193` blond anime man LOL; `5931281283802993509` cartoon portrait of blond older man
+- **blossom** (1): `5294490169569732285` pink cherry blossom flower
+- **blox** (8): `5357430475751181980` BLOX FRUITS Fruit Notifier badge; `5355292904887704101` BLOX FRUITS Dark Blade badge; `5357478356046596827` BLOX FRUITS 2x Mastery badge; `5357204624895923292` BLOX FRUITS 2x Money badge
+- **blue** (768): `5447410659077661506` blue globe grid; `5334581434420073897` blue frog standing; `5411480216809792207` green blue gift box icon; `5289575584521793104` blue verified badge
+- **bluetooth** (1): `6019094922416623066` blue line bluetooth audio
+- **blur** (3): `5855199992603480264` blue line photo blur; `5859668558182616986` blue line photo blur off; `5972245681144860312` blue line blur circle
+- **blurry** (3): `5949683298815972685` blurry dog and light; `5960916059929187328` brown green frog screaming blurry; `6109304392572213257` black white blurry photo of hands
+- **blush** (1): `5857298354710515308` green frog kissing blush
+- **blushing** (8): `5832417682179232547` green frog sitting blushing; `6217343319945516981` yellow blushing face hands together; `5953876097429934510` shocked blushing face; `5961042379212330511` blushing frog with bucket hat
+- **bnb** (1): `6035152649790164056` yellow BNB coin
+- **board** (3): `5321120603187454433` presentation board with money chart; `5922584928511333157` teacher face with glasses and board; `5318890269620314419` movie clapper board
+- **boat** (1): `5803126675235409895` green frog in banana boat
+- **boats** (1): `5357308777852851241` BLOX FRUITS Fast Boats badge
+- **body** (1): `5258007304313278403` falling body line drawing
+- **bolt** (7): `5456140674028019486` yellow lightning bolt; `5990276318925691338` black lightning bolt; `5857364707660273367` cyan lightning bolt; `5958822078688793240` lightning bolt Iran flag colors
+- **bolts** (2): `5224607267797606837` two red lightning bolts; `5999084626834888043` pink lightning bolts
+- **bomb** (2): `5292285610101320314` angry bomb on yellow star; `5359771756913514218` grey rocket bomb cube fruit
+- **bone** (1): `6050927759725697441` bone heart
+- **bones** (1): `5330240742902242088` fire skull and bones
+- **bonus** (2): `5321296512162995517` BONUS yellow burst; `5321280470460145769` BONUS gift box
+- **book** (6): `5848478235641253452` green frog reading book; `5321270428826606374` red open book; `6163341175714485550` yellow face reading book; `5307534839946182151` brown gold star book
+- **bookmark** (5): `5222444124698853913` red bookmark; `5371082248344874314` brown bookmark icon; `5467370381419519863` blue bookmark; `5974089910036990990` blue line bookmark
+- **books** (1): `5321271807511110931` office desk with computer and books
+- **boom** (1): `5292217908531831847` red word BOOM
+- **boost** (3): `5181542871966155839` purple Arabic word بوست boost; `5357515627772795233` gold Hyper boost coin with D; `5357105273712432346` gold HYPER BOOST badge
+- **border** (16): `5958665123403930193` gold ornament border part 1; `5958428505065660251` gold ornament border part 2; `5958275118898615899` gold ornament border part 3; `5958295154921051738` gold ornament border part 4
+- **bored** (3): `5832717827378776916` green frog bored hand on cheek; `5960850948224993708` green frog bored leaning; `5778265132488463952` green frog bored
+- **boss** (4): `6012495305734363622` grey frog boss on red throne; `5958446556813203771` gold word BOSS; `5393612160721004137` gold BOSS sign with crown; `5357395196889815357` BLOX FRUITS 2x Boss Drops badge
+- **bot** (3): `5323359973365784232` robot BOT with red headphones; `5181930063267890152` 2024 i5 Arabic bot game picture; `5971808079811972376` blue line robot bot
+- **bottle** (6): `5451814216031809603` champagne bottle and glass; `5296319202867569954` pink love potion bottle; `5258439725915606836` whiskey bottle; `5296397942503007722` champagne bottle popping
+- **bottles** (2): `5321067702075269289` cleaning products bottles; `5321231336034278835` nail polish bottles
+- **bottom** (1): `5393482031801833899` red label in Russian BOTTOM
+- **bounty** (5): `5181869250825946260` game potions EXP and BOUNTY medals; `5357319725724488771` BOUNTY RUSH game icon; `5184089723148174483` BOUNTY RUSH game logo; `5183667042531672989` purple Arabic word باونتي bounty
+- **bouquet** (4): `5192959294470895031` white flowers bouquet; `5359347023302651838` money bouquet with yellow bow; `5933711225975215971` brick bouquet with butterfly; `5294024019589228430` colorful tulips bouquet
+- **bow** (35): `5197191203057079105` white frog with red bow kissing; `6028495398941759268` white frog with red bow and yellow cat; `5240217429514161358` blue frog in bow tie with cocktail; `5224257782013769471` green money bag with gold bow
+- **bowl** (4): `6003664788549277842` brain frog in colorful bowl; `5321494617529548333` ice cream in gold bowl; `5906766555370232803` red ice cream in gold bowl; `6019617667181190094` astronaut in space bowl
+- **box** (29): `5411480216809792207` green blue gift box icon; `5852520873608615476` green gift box; `5454212061913454923` blue frog with gift box; `5850323366476519158` black gift box with gold star
+- **boxes** (3): `5258127189735411248` ninja frog packing boxes on conveyor; `5321038174175108865` truck with boxes moving; `5321538473440583615` exchange boxes between hands
+- **boxing** (1): `5882096632589195480` red boxing gloves
+- **boy** (8): `5242580211282779110` cartoon boy with 6 7; `5393223375986400454` happy straw hat boy with sparkles; `6283045156954313426` dark anime boy meme; `5260373152688540294` dark smiling anime boy
+- **br** (2): `5931315952779006206` green chemical elements Br Ba; `5181897760818857352` light blue neon letters BR
+- **bracelet** (1): `5296322591596766337` gold nail bracelet
+- **bracket** (4): `5451953209763440445` paper open bracket; `5398017216618703707` gold balloon open bracket; `5451793600188785543` paper close bracket; `5397720301234563253` gold balloon close bracket
+- **braids** (2): `5438343910101381922` brown cartoon dog with cap and braids; `5258118827434083241` dark figure with braids smoke
+- **brain** (2): `6003664788549277842` brain frog in colorful bowl; `5305248109163455218` purple brain line drawing
+- **brawl** (1): `5357510499581841673` Brawl Stars skull icon
+- **brazil** (1): `5289523795806136760` Brazil flag
+- **bread** (1): `5958768713720140845` French frog with beret and bread
+- **breaking** (1): `5918278480767752318` red Arabic breaking news sign
+- **breathing** (1): `5832569337474452477` green frog breathing COPIUM gas
+- **brick** (10): `5775981249269078163` red brick wall; `5334841288531386159` red brick heart building; `5429319273279421882` orange brick; `5929173541487385678` red brick egg
+- **briefcase** (6): `5325951165790198552` blue frog with briefcase; `5861996610845675576` business frog with briefcase; `5321300076985852076` briefcase with growth chart; `5307525253579179294` dark blue briefcase
+- **bright** (10): `5852484701394049164` bright yellow up arrow; `5976415793741566556` golden star bright; `5213406375341731253` bright green ring; `5393462150398255740` bright green verified badge
+- **bro** (1): `5370758678393660260` green label in Russian BRO
+- **broken** (11): `5271588897141331169` black hooded dog with broken heart; `5913352630020608263` purple broken heart; `5334904192622403796` blue broken ring loading; `5828184794340528714` sad face stop hand with broken heart
+- **bronze** (2): `5453902265922376865` bronze medal number 3; `5895318023689998340` gold bronze 3D star
+- **brooch** (3): `5244571143372842043` silver Telegram plane brooch; `5895646833501279501` pink gold heart brooch
+- **broom** (2): `5294021605817608143` witch broom; `5974057212450967530` blue line broom clean
+- **brown** (52): `5438249300561792814` brown leather frog with money; `5371082248344874314` brown bookmark icon; `6010560813809539484` blue frog with sunglasses and brown dog; `6035140250219580246` brown PancakeSwap bunny
+- **browser** (2): `5282843764451195532` blue browser window; `5989800655592627058` black browser window
+- **brush** (5): `5370854490524136160` teal paint brush icon; `5334775631366331709` Iraq flag brush paint; `5976784422194646600` blue line paint brush; `5976684164773055879` blue line wide brush theme
+- **bubble** (29): `5337080053119336309` heart in speech bubble; `5409313122341120180` gold chat bubble star icon; `5292049318180564324` red speech bubble; `5963177476174649255` white speech bubble dots
+- **bubbles** (10): `5443038326535759644` blue chat bubbles; `5989971281758394805` black chat bubbles; `5956391732789646927` yellow chat bubbles; `5969892992549392832` green soap with bubbles
+- **bucket** (2): `5961042379212330511` blushing frog with bucket hat; `5321307498689339087` cleaning bucket and spray
+- **builder** (1): `5449453637581453726` builder teddy bear with hammer
+- **building** (3): `5334841288531386159` red brick heart building; `5319164554821770874` construction building with worker; `5321172885824347698` tall office building
+- **buildings** (2): `5318863589283471780` city buildings with location pin; `5974384068052127237` blue line buildings
+- **bulb** (8): `5422439311196834318` yellow light bulb; `5409291200828042736` yellow light bulb icon; `5292129810162659963` green light bulb; `5318867192761035476` light bulb idea
+- **bump** (1): `6028257633847218854` two fists bump
+- **bundle** (2): `5215239948420003628` dollar bills bundle; `5215706742645599766` green cash money bundle
+- **bunny** (10): `6035140250219580246` brown PancakeSwap bunny; `6219703894100940053` pink bunny ear character shy; `5391165773119004350` bunny costume teddy bear with eggs; `6219796579495187493` angry bunny face swearing
+- **burger** (1): `6007918193446752402` blue line burger food
+- **burgundy** (3): `5314800125019693906` burgundy verified badge; `5314698411604189713` burgundy verified badge rounded; `5316677395095234015` burgundy star
+- **burning** (13): `5990206744750463605` dark grey burning heart; `6012773894493051070` blue frog in burning room; `5942627642506222527` burning heart dice; `6051074080671537093` cyan burning heart
+- **burst** (4): `5291745981820316569` dark crystal star burst; `4951745238113714746` brown star burst; `5213414681808480994` pink SALE burst; `5321296512162995517` BONUS yellow burst
+- **busd** (1): `6035127176339131324` yellow BUSD logo
+- **business** (4): `5861996610845675576` business frog with briefcase; `5321215431770381616` three business men team; `5318793817539748218` business team handshake; `5318834516649844881` business people talking
+- **businessman** (1): `5321282055303078085` businessman with globe
+- **butterfly** (5): `5290030438738309144` light blue butterfly; `5197427559402335156` colorful Easter egg with butterfly; `5933711225975215971` brick bouquet with butterfly; `5294461797015777032` pink high heels with butterfly wings
+- **button** (23): `5264919878082509254` red record button; `5299015076529872050` smiling man at counter with BUY button; `5918199698182640933` green dot button; `5474135470306795316` grey blue GIFT button
+- **buy** (5): `5299015076529872050` smiling man at counter with BUY button; `5305596559860213845` green label BUY; `5321344937919260235` BUY button with cursor; `5393203619136840566` red BUY tag
+- **bybit** (2): `5925045175972795985` Bybit shield logo; `5318823508648669340` Bybit logo text

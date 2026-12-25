@@ -1,0 +1,2200 @@
+{
+ "back": {
+  "ar": "رجوع",
+  "picks": [
+   {
+    "id": "5974120159491657171",
+    "emoji": "◀️",
+    "look": "blue line left arrow back",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5213358684024877471",
+    "emoji": "⬅️",
+    "look": "dark green double left arrow",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "next": {
+  "ar": "التالي",
+  "picks": [
+   {
+    "id": "5974121443686878290",
+    "emoji": "➡️",
+    "look": "blue line right turn arrow forward",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5416117059207572332",
+    "emoji": "➡️",
+    "look": "blue right arrow",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318822452086709692",
+    "emoji": "➡️",
+    "look": "green right arrow",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5213297128553590938",
+    "emoji": "➡️",
+    "look": "green double right arrow",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "home": {
+  "ar": "الرئيسية",
+  "picks": [
+   {
+    "id": "6008131872364694876",
+    "emoji": "🏠",
+    "look": "blue line house home",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5416041192905265756",
+    "emoji": "🏠",
+    "look": "orange house",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321047159246691991",
+    "emoji": "🏡",
+    "look": "house with trees",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "menu": {
+  "ar": "القائمة",
+  "picks": [
+   {
+    "id": "5974393057418677108",
+    "emoji": "🍔",
+    "look": "blue line menu three lines",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5319109506225938985",
+    "emoji": "🤳",
+    "look": "hand holding phone with list",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "settings": {
+  "ar": "الإعدادات",
+  "picks": [
+   {
+    "id": "5974104203688152439",
+    "emoji": "⚙",
+    "look": "blue line gear settings",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409102321051266958",
+    "emoji": "⚙️",
+    "look": "grey gear settings icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5341715473882955310",
+    "emoji": "⚙️",
+    "look": "grey gear settings",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321079521825266432",
+    "emoji": "🖥",
+    "look": "computer monitor with tools",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "search": {
+  "ar": "بحث",
+  "picks": [
+   {
+    "id": "5976655487276421359",
+    "emoji": "🔎",
+    "look": "blue line search magnifier",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5370756715593641579",
+    "emoji": "🔍",
+    "look": "blue search magnifier icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5231012545799666522",
+    "emoji": "🔍",
+    "look": "purple magnifying glass",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   }
+  ]
+ },
+ "add": {
+  "ar": "إضافة",
+  "picks": [
+   {
+    "id": "5974453749601537448",
+    "emoji": "🏠",
+    "look": "blue line house add",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5397916757333654639",
+    "emoji": "➕",
+    "look": "green plus sign",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5989994624905648835",
+    "emoji": "➕",
+    "look": "black plus sign",
+    "style": "black glossy",
+    "pack": "Tag_store_top_1_by_fStikBot",
+    "animated": true
+   },
+   {
+    "id": "5215192162613866090",
+    "emoji": "✅",
+    "look": "purple square plus sign",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "delete": {
+  "ar": "حذف",
+  "picks": [
+   {
+    "id": "5974518878485615140",
+    "emoji": "🗑",
+    "look": "blue line trash bin delete",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409324297846026427",
+    "emoji": "🗑️",
+    "look": "red trash icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5445267414562389170",
+    "emoji": "🗑",
+    "look": "teal trash bin",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   }
+  ]
+ },
+ "edit": {
+  "ar": "تعديل",
+  "picks": [
+   {
+    "id": "5974056714234760142",
+    "emoji": "🔗",
+    "look": "blue line pencil edit",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5395444784611480792",
+    "emoji": "✏️",
+    "look": "orange pencil",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318899005583793901",
+    "emoji": "✏️",
+    "look": "yellow pencil writing",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "6037541944391902618",
+    "emoji": "✏️",
+    "look": "yellow pencil",
+    "style": "edited classic yellow smileys and planets",
+    "pack": "Edited_Emojis",
+    "animated": true
+   }
+  ]
+ },
+ "copy": {
+  "ar": "نسخ",
+  "picks": [
+   {
+    "id": "5974434516737985904",
+    "emoji": "📄",
+    "look": "blue line copy",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5319232995125632167",
+    "emoji": "🖋",
+    "look": "clipboard checklist with pencil",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "save": {
+  "ar": "حفظ",
+  "picks": [
+   {
+    "id": "5974089910036990990",
+    "emoji": "⭐️",
+    "look": "blue line bookmark",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5371082248344874314",
+    "emoji": "🔖",
+    "look": "brown bookmark icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5222444124698853913",
+    "emoji": "🔖",
+    "look": "red bookmark",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5440630065358459541",
+    "emoji": "⬜️",
+    "look": "blue bookmark",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "confirm": {
+  "ar": "تأكيد",
+  "picks": [
+   {
+    "id": "5305345952813460799",
+    "emoji": "✅",
+    "look": "green check icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5206607081334906820",
+    "emoji": "✔️",
+    "look": "green check mark",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321332138916716881",
+    "emoji": "✔️",
+    "look": "green check mark outline",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5440547189669516347",
+    "emoji": "✅",
+    "look": "blue check mark",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "cancel": {
+  "ar": "إلغاء",
+  "picks": [
+   {
+    "id": "5305651595571144932",
+    "emoji": "❌",
+    "look": "red cross icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5210952531676504517",
+    "emoji": "❌",
+    "look": "red cross mark",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318894152270749024",
+    "emoji": "❎",
+    "look": "red circle cross mark",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5440681540541502133",
+    "emoji": "❌",
+    "look": "blue cross mark",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "refresh": {
+  "ar": "تحديث",
+  "picks": [
+   {
+    "id": "6012661228910939253",
+    "emoji": "🔄",
+    "look": "blue line refresh sync arrows",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409029671679456644",
+    "emoji": "🔄",
+    "look": "teal swap icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5402186569006210455",
+    "emoji": "💱",
+    "look": "currency exchange arrows",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321538473440583615",
+    "emoji": "💱",
+    "look": "exchange boxes between hands",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "download": {
+  "ar": "تنزيل",
+  "picks": [
+   {
+    "id": "5974141780357025338",
+    "emoji": "⬇️",
+    "look": "blue line download arrow",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5461114091537989303",
+    "emoji": "📥",
+    "look": "green download icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   }
+  ]
+ },
+ "upload": {
+  "ar": "رفع",
+  "picks": [
+   {
+    "id": "5974192980662160632",
+    "emoji": "📤",
+    "look": "blue line unarchive box up",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5460775738309374982",
+    "emoji": "📤",
+    "look": "red upload icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   }
+  ]
+ },
+ "share": {
+  "ar": "مشاركة",
+  "picks": [
+   {
+    "id": "5974249837439224721",
+    "emoji": "➡️",
+    "look": "blue line share forward arrow",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409293249527440475",
+    "emoji": "🛜",
+    "look": "blue share icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   }
+  ]
+ },
+ "link": {
+  "ar": "رابط",
+  "picks": [
+   {
+    "id": "5974492756494519709",
+    "emoji": "🔗",
+    "look": "blue line chain link",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5408908046795568495",
+    "emoji": "🔗",
+    "look": "blue chain link icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5271604874419647061",
+    "emoji": "🔗",
+    "look": "blue chain link",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5990058336450518800",
+    "emoji": "🔗",
+    "look": "black chain link",
+    "style": "black glossy",
+    "pack": "Tag_store_top_1_by_fStikBot",
+    "animated": true
+   }
+  ]
+ },
+ "profile": {
+  "ar": "حسابي",
+  "picks": [
+   {
+    "id": "5974038293120027938",
+    "emoji": "👤",
+    "look": "blue line user profile circle",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5328015949842918281",
+    "emoji": "👤",
+    "look": "gold person with star icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321137001372589774",
+    "emoji": "👨‍🦱",
+    "look": "man user avatar",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "users": {
+  "ar": "المستخدمين",
+  "picks": [
+   {
+    "id": "6001526766714227911",
+    "emoji": "👥",
+    "look": "blue line two users group",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5319106456799158575",
+    "emoji": "👫",
+    "look": "group of three people",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "support": {
+  "ar": "الدعم",
+  "picks": [
+   {
+    "id": "5974229895906069525",
+    "emoji": "❓",
+    "look": "blue line question circle help",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409313122341120180",
+    "emoji": "💬",
+    "look": "gold chat bubble star icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5443038326535759644",
+    "emoji": "💬",
+    "look": "blue chat bubbles",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318833451497955087",
+    "emoji": "☎️",
+    "look": "customer support phone agent",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "help": {
+  "ar": "مساعدة",
+  "picks": [
+   {
+    "id": "5974229895906069525",
+    "emoji": "❓",
+    "look": "blue line question circle help",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5314504236132747481",
+    "emoji": "⁉️",
+    "look": "red exclamation and question mark",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5319014106412359226",
+    "emoji": "❔",
+    "look": "purple red question mark circle",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5440410480860487077",
+    "emoji": "❓",
+    "look": "blue question mark",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "info": {
+  "ar": "معلومات",
+  "picks": [
+   {
+    "id": "5305296139782759646",
+    "emoji": "ℹ️",
+    "look": "blue info icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5334544901428229844",
+    "emoji": "ℹ️",
+    "look": "blue info square",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5440854455924840813",
+    "emoji": "‼️",
+    "look": "blue info square",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "language": {
+  "ar": "اللغة",
+  "picks": [
+   {
+    "id": "5972247240217988372",
+    "emoji": "🅰",
+    "look": "blue line translate",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5411575221486380956",
+    "emoji": "📖",
+    "look": "blue translate icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5447410659077661506",
+    "emoji": "🌐",
+    "look": "blue globe grid",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321268483206423031",
+    "emoji": "🌏",
+    "look": "blue globe pie",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "notifications": {
+  "ar": "الإشعارات",
+  "picks": [
+   {
+    "id": "5974076810386738645",
+    "emoji": "🔔",
+    "look": "blue line bell notification",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5458603043203327669",
+    "emoji": "🔔",
+    "look": "golden bell",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318844304880313356",
+    "emoji": "🔔",
+    "look": "yellow bell ringing",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5215372534060428125",
+    "emoji": "🔔",
+    "look": "orange bell",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "message": {
+  "ar": "رسالة",
+  "picks": [
+   {
+    "id": "5775973900580031963",
+    "emoji": "✉",
+    "look": "blue line mail envelope",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409313122341120180",
+    "emoji": "💬",
+    "look": "gold chat bubble star icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5253742260054409879",
+    "emoji": "✉️",
+    "look": "blue envelope mail",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321328737302618433",
+    "emoji": "📩",
+    "look": "blue envelope open letter",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "channel": {
+  "ar": "القناة",
+  "picks": [
+   {
+    "id": "5976771524407856876",
+    "emoji": "👥",
+    "look": "blue line megaphone channel",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5305691500112290856",
+    "emoji": "📣",
+    "look": "red megaphone icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5424818078833715060",
+    "emoji": "📣",
+    "look": "orange megaphone",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321483832866655091",
+    "emoji": "📢",
+    "look": "pink megaphone",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "send": {
+  "ar": "إرسال",
+  "picks": [
+   {
+    "id": "5974464899336637626",
+    "emoji": "➡️",
+    "look": "blue line send plane",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409143419593321597",
+    "emoji": "✈️",
+    "look": "blue Telegram icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5319250406923051255",
+    "emoji": "📨",
+    "look": "blue paper plane",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5990240193955765054",
+    "emoji": "✈️",
+    "look": "black paper plane Telegram",
+    "style": "black glossy",
+    "pack": "Tag_store_top_1_by_fStikBot",
+    "animated": true
+   }
+  ]
+ },
+ "pay": {
+  "ar": "دفع",
+  "picks": [
+   {
+    "id": "5974575468974705730",
+    "emoji": "💳",
+    "look": "blue line bank card",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5364263511021104021",
+    "emoji": "💵",
+    "look": "green dollar icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5409048419211682843",
+    "emoji": "💵",
+    "look": "green dollar sign",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5319304699604639112",
+    "emoji": "💳",
+    "look": "hand with bank cards",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "wallet": {
+  "ar": "المحفظة",
+  "picks": [
+   {
+    "id": "5305716715865287983",
+    "emoji": "👛",
+    "look": "blue wallet icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321124674816450723",
+    "emoji": "💵",
+    "look": "orange wallet with cards",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "balance": {
+  "ar": "الرصيد",
+  "picks": [
+   {
+    "id": "5364263511021104021",
+    "emoji": "💵",
+    "look": "green dollar icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5409048419211682843",
+    "emoji": "💵",
+    "look": "green dollar sign",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321207988592059428",
+    "emoji": "💵",
+    "look": "money coins and calculator",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5990185656461040204",
+    "emoji": "💲",
+    "look": "black dollar sign",
+    "style": "black glossy",
+    "pack": "Tag_store_top_1_by_fStikBot",
+    "animated": true
+   }
+  ]
+ },
+ "top-up": {
+  "ar": "شحن الرصيد",
+  "picks": [
+   {
+    "id": "5364263511021104021",
+    "emoji": "💵",
+    "look": "green dollar icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5409048419211682843",
+    "emoji": "💵",
+    "look": "green dollar sign",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321132006325623745",
+    "emoji": "💵",
+    "look": "hand holding money bag",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5213094908608392768",
+    "emoji": "💰",
+    "look": "yellow money bag outline",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "shop": {
+  "ar": "المتجر",
+  "picks": [
+   {
+    "id": "5409187507432616198",
+    "emoji": "🏪",
+    "look": "blue shop store icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321391065868016022",
+    "emoji": "🏪",
+    "look": "shop store with red awning",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "cart": {
+  "ar": "السلة",
+  "picks": [
+   {
+    "id": "5321437417155075640",
+    "emoji": "🛒",
+    "look": "blue shopping cart",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "buy": {
+  "ar": "شراء",
+  "picks": [
+   {
+    "id": "5305596559860213845",
+    "emoji": "🟢",
+    "look": "green label BUY",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321344937919260235",
+    "emoji": "🛒",
+    "look": "BUY button with cursor",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5393203619136840566",
+    "emoji": "🛒",
+    "look": "red BUY tag",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   }
+  ]
+ },
+ "sold": {
+  "ar": "مباع",
+  "picks": [
+   {
+    "id": "5305418434681546200",
+    "emoji": "🔴",
+    "look": "red label SOLD",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321391598443962485",
+    "emoji": "💵",
+    "look": "SOLD hanging sign",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "discount": {
+  "ar": "خصم",
+  "picks": [
+   {
+    "id": "5373007939881707113",
+    "emoji": "💯",
+    "look": "grey percent icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5229064374403998351",
+    "emoji": "🛍",
+    "look": "teal percent sign",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321506952675597305",
+    "emoji": "➗",
+    "look": "red percent discount badge",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5989901514309638787",
+    "emoji": "💯",
+    "look": "black percent sign",
+    "style": "black glossy",
+    "pack": "Tag_store_top_1_by_fStikBot",
+    "animated": true
+   }
+  ]
+ },
+ "sale": {
+  "ar": "عروض",
+  "picks": [
+   {
+    "id": "5406683434124859552",
+    "emoji": "🛍",
+    "look": "colorful word SALE",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321407751815963463",
+    "emoji": "📢",
+    "look": "SALE megaphone",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5393312625406811708",
+    "emoji": "🛍",
+    "look": "colorful word SALE",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   },
+   {
+    "id": "5213348870024605308",
+    "emoji": "🛍",
+    "look": "neon SALE sign",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "delivery": {
+  "ar": "التوصيل",
+  "picks": [
+   {
+    "id": "5319264966862185379",
+    "emoji": "🚛",
+    "look": "fast delivery truck",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "6048816912148734412",
+    "emoji": "👑",
+    "look": "yellow MRKT truck car",
+    "style": "black and yellow marketplace items and characters",
+    "pack": "Tyler_Emojis",
+    "animated": true
+   }
+  ]
+ },
+ "order": {
+  "ar": "الطلبات",
+  "picks": [
+   {
+    "id": "5972158252790582632",
+    "emoji": "🗒",
+    "look": "blue line clipboard paste",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5319232995125632167",
+    "emoji": "🖋",
+    "look": "clipboard checklist with pencil",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "gift": {
+  "ar": "هدية",
+  "picks": [
+   {
+    "id": "5974412071238897156",
+    "emoji": "🎁",
+    "look": "blue line gift box with star",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5411480216809792207",
+    "emoji": "🎁",
+    "look": "green blue gift box icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321280470460145769",
+    "emoji": "🎁",
+    "look": "BONUS gift box",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5215440433198413312",
+    "emoji": "🎁",
+    "look": "black gift box",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "referral": {
+  "ar": "دعوة الأصدقاء",
+  "picks": [
+   {
+    "id": "5789844385793314484",
+    "emoji": "👤",
+    "look": "blue line add user circle",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5319135336159256541",
+    "emoji": "🤝",
+    "look": "handshake",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5989882242791381239",
+    "emoji": "🤝",
+    "look": "black handshake",
+    "style": "black glossy",
+    "pack": "Tag_store_top_1_by_fStikBot",
+    "animated": true
+   }
+  ]
+ },
+ "vip": {
+  "ar": "في آي بي",
+  "picks": [
+   {
+    "id": "5411258570727517292",
+    "emoji": "👑",
+    "look": "orange crown icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5217822164362739968",
+    "emoji": "👑",
+    "look": "orange crown with pink gem",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5920537225543553922",
+    "emoji": "😍",
+    "look": "heart eyes face with flower crown",
+    "style": "edited classic yellow smileys and planets",
+    "pack": "Edited_Emojis",
+    "animated": true
+   },
+   {
+    "id": "5393355570784803187",
+    "emoji": "👑",
+    "look": "orange label VIP",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   }
+  ]
+ },
+ "verified": {
+  "ar": "موثق",
+  "picks": [
+   {
+    "id": "5305472954996401133",
+    "emoji": "✅",
+    "look": "blue verified badge",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5393510885392162670",
+    "emoji": "🤔",
+    "look": "blue verified badge",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   }
+  ]
+ },
+ "top": {
+  "ar": "الأفضل",
+  "picks": [
+   {
+    "id": "5431609822288033666",
+    "emoji": "🤫",
+    "look": "blue words TOP SECRET",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5902063158159217691",
+    "emoji": "🎩",
+    "look": "black top hat gold band",
+    "style": "edited classic yellow smileys and planets",
+    "pack": "Edited_Emojis",
+    "animated": true
+   },
+   {
+    "id": "5393230552876750097",
+    "emoji": "🏆",
+    "look": "golden trophy cup with star",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   }
+  ]
+ },
+ "statistics": {
+  "ar": "الإحصائيات",
+  "picks": [
+   {
+    "id": "5974083454701145202",
+    "emoji": "📊",
+    "look": "blue line bar chart statistics",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5305732671668790148",
+    "emoji": "📈",
+    "look": "green chart up arrow icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5231200819986047254",
+    "emoji": "📊",
+    "look": "colored bar chart",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321047687527668889",
+    "emoji": "📈",
+    "look": "growth bar chart with arrow",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "calendar": {
+  "ar": "التقويم",
+  "picks": [
+   {
+    "id": "5974092143419985273",
+    "emoji": "🗓",
+    "look": "blue line calendar",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5413879192267805083",
+    "emoji": "🗓",
+    "look": "red calendar",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318959865270378673",
+    "emoji": "🗓",
+    "look": "calendar with clock",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "time": {
+  "ar": "الوقت",
+  "picks": [
+   {
+    "id": "5974585609392492550",
+    "emoji": "⏲",
+    "look": "blue line timer gauge",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5303265904446971491",
+    "emoji": "🕒",
+    "look": "grey clock icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5319180304466845444",
+    "emoji": "🕓",
+    "look": "yellow wall clock",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "location": {
+  "ar": "الموقع",
+  "picks": [
+   {
+    "id": "6021868195684552067",
+    "emoji": "📍",
+    "look": "blue line location pin",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5371004539501586730",
+    "emoji": "📍",
+    "look": "green location pin icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5391032818111363540",
+    "emoji": "📍",
+    "look": "blue location pin",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321279349473680063",
+    "emoji": "🗺",
+    "look": "map with red location pin",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "phone": {
+  "ar": "اتصال",
+  "picks": [
+   {
+    "id": "6019358113717555283",
+    "emoji": "📞",
+    "look": "blue line phone call ringing",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5321044818489516103",
+    "emoji": "☎️",
+    "look": "green phone receiver on yellow circle",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "camera": {
+  "ar": "كاميرا",
+  "picks": [
+   {
+    "id": "5974208124716846431",
+    "emoji": "📷",
+    "look": "blue line camera square",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5377736484126238044",
+    "emoji": "📹",
+    "look": "blue Instagram camera icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5318752169241879478",
+    "emoji": "📷",
+    "look": "yellow circle camera",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "music": {
+  "ar": "موسيقى",
+  "picks": [
+   {
+    "id": "5974130136700685521",
+    "emoji": "🎵",
+    "look": "blue line music note",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5370754319001890753",
+    "emoji": "🎵",
+    "look": "pink music note icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   }
+  ]
+ },
+ "video": {
+  "ar": "فيديو",
+  "picks": [
+   {
+    "id": "5348125953090403204",
+    "emoji": "▶️",
+    "look": "red play button",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321073105144127857",
+    "emoji": "📹",
+    "look": "yellow circle video camera",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5357265441632832595",
+    "emoji": "❤️",
+    "look": "3D red YouTube button",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": false
+   },
+   {
+    "id": "5213374188856814038",
+    "emoji": "📺",
+    "look": "red YouTube logo circle",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "lock": {
+  "ar": "قفل",
+  "picks": [
+   {
+    "id": "6003424016977628379",
+    "emoji": "🔒",
+    "look": "blue line padlock lock",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409044699770026104",
+    "emoji": "🔒",
+    "look": "gold padlock star icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5296369303661067030",
+    "emoji": "🔒",
+    "look": "purple padlock",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5990103579636014511",
+    "emoji": "🔓",
+    "look": "black padlock",
+    "style": "black glossy",
+    "pack": "Tag_store_top_1_by_fStikBot",
+    "animated": true
+   }
+  ]
+ },
+ "security": {
+  "ar": "الأمان",
+  "picks": [
+   {
+    "id": "6048537430036844009",
+    "emoji": "🛡",
+    "look": "blue line shield check security",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5251203410396458957",
+    "emoji": "🛡",
+    "look": "purple shield with check mark",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   }
+  ]
+ },
+ "warning": {
+  "ar": "تحذير",
+  "picks": [
+   {
+    "id": "5780371577723948313",
+    "emoji": "❗️",
+    "look": "blue line shield warning",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5305483159838695059",
+    "emoji": "❗️",
+    "look": "yellow exclamation icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5447644880824181073",
+    "emoji": "⚠️",
+    "look": "yellow warning triangle",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318851902677458747",
+    "emoji": "‼️",
+    "look": "question and exclamation bubbles",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "error": {
+  "ar": "خطأ",
+  "picks": [
+   {
+    "id": "5972201876773408053",
+    "emoji": "🚫",
+    "look": "blue line prohibited block circle",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5260293700088511294",
+    "emoji": "⛔️",
+    "look": "red no-entry sign",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318894152270749024",
+    "emoji": "❎",
+    "look": "red circle cross mark",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5440455363268728434",
+    "emoji": "⛔️",
+    "look": "blue no-entry circle",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "success": {
+  "ar": "نجاح",
+  "picks": [
+   {
+    "id": "5305345952813460799",
+    "emoji": "✅",
+    "look": "green check icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5206607081334906820",
+    "emoji": "✔️",
+    "look": "green check mark",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321332138916716881",
+    "emoji": "✔️",
+    "look": "green check mark outline",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5440547189669516347",
+    "emoji": "✅",
+    "look": "blue check mark",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "loading": {
+  "ar": "جاري التحميل",
+  "picks": [
+   {
+    "id": "5958388480265426451",
+    "emoji": "😁",
+    "look": "thin wavy circle loading",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5386367538735104399",
+    "emoji": "⌛",
+    "look": "blue loading spinner",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5215484787325676090",
+    "emoji": "🕐",
+    "look": "grey white loading spinner",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "new": {
+  "ar": "جديد",
+  "picks": [
+   {
+    "id": "5303156782212885664",
+    "emoji": "🆕",
+    "look": "blue label NEW",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5382357040008021292",
+    "emoji": "🆕",
+    "look": "red word NEW",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321232564394925096",
+    "emoji": "🆕",
+    "look": "yellow NEW badge",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5395706674537343091",
+    "emoji": "🆕",
+    "look": "red word NEW",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   }
+  ]
+ },
+ "hot": {
+  "ar": "رائج",
+  "picks": [
+   {
+    "id": "5976383044615934151",
+    "emoji": "🗑",
+    "look": "blue line trash with fire auto delete",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5305533376596326292",
+    "emoji": "🔥",
+    "look": "red fire icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5424972470023104089",
+    "emoji": "🔥",
+    "look": "fire flame",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321364617459408766",
+    "emoji": "🔥",
+    "look": "orange fire flame",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "star": {
+  "ar": "نجمة",
+  "picks": [
+   {
+    "id": "5854868854919925803",
+    "emoji": "⭐",
+    "look": "blue line star",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5411211025439548989",
+    "emoji": "⭐",
+    "look": "gold star icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5438496463044752972",
+    "emoji": "⭐️",
+    "look": "yellow star",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321235094130662506",
+    "emoji": "🏅",
+    "look": "gold star medal",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "heart": {
+  "ar": "قلب",
+  "picks": [
+   {
+    "id": "5776243912289029922",
+    "emoji": "❤",
+    "look": "blue line heart",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5303047209007232478",
+    "emoji": "❤️",
+    "look": "pink heart icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5337080053119336309",
+    "emoji": "👍",
+    "look": "heart in speech bubble",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321204445244039082",
+    "emoji": "💖",
+    "look": "red speech bubble with heart",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "like": {
+  "ar": "إعجاب",
+  "picks": [
+   {
+    "id": "6008275560495582704",
+    "emoji": "👍",
+    "look": "blue line thumbs up",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5305367354635495430",
+    "emoji": "👍",
+    "look": "green thumbs up icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321068316255591981",
+    "emoji": "👍",
+    "look": "thumbs up",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5440384032451877242",
+    "emoji": "👍",
+    "look": "blue thumbs up",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ },
+ "game": {
+  "ar": "ألعاب",
+  "picks": [
+   {
+    "id": "5377377966026171484",
+    "emoji": "🎲",
+    "look": "grey dice one",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5213430392798851273",
+    "emoji": "🎮",
+    "look": "pixel game controller",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "robot": {
+  "ar": "بوت",
+  "picks": [
+   {
+    "id": "5971808079811972376",
+    "emoji": "🤖",
+    "look": "blue line robot bot",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409209454715496819",
+    "emoji": "🤖",
+    "look": "blue robot icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321100459790838211",
+    "emoji": "🤖",
+    "look": "blue support robot with headset",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5393606963810572452",
+    "emoji": "⭐️",
+    "look": "black robot face with green eyes",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   }
+  ]
+ },
+ "admin": {
+  "ar": "المشرف",
+  "picks": [
+   {
+    "id": "5972226216353074147",
+    "emoji": "🛡",
+    "look": "blue line shield star admin",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5411258570727517292",
+    "emoji": "👑",
+    "look": "orange crown icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5217822164362739968",
+    "emoji": "👑",
+    "look": "orange crown with pink gem",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5920537225543553922",
+    "emoji": "😍",
+    "look": "heart eyes face with flower crown",
+    "style": "edited classic yellow smileys and planets",
+    "pack": "Edited_Emojis",
+    "animated": true
+   }
+  ]
+ },
+ "idea": {
+  "ar": "فكرة",
+  "picks": [
+   {
+    "id": "6001517450930163276",
+    "emoji": "💡",
+    "look": "blue line light bulb idea",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409291200828042736",
+    "emoji": "💡",
+    "look": "yellow light bulb icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5422439311196834318",
+    "emoji": "💡",
+    "look": "yellow light bulb",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318867192761035476",
+    "emoji": "💡",
+    "look": "light bulb idea",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "celebrate": {
+  "ar": "احتفال",
+  "picks": [
+   {
+    "id": "6006047670764834362",
+    "emoji": "🎉",
+    "look": "blue line party popper",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5409084853419273954",
+    "emoji": "🎉",
+    "look": "pink party popper icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5461151367559141950",
+    "emoji": "🎉",
+    "look": "purple party popper confetti",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5215628200578655810",
+    "emoji": "🎉",
+    "look": "green party popper confetti",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "fast": {
+  "ar": "سريع",
+  "picks": [
+   {
+    "id": "5305357952952084200",
+    "emoji": "⚡️",
+    "look": "yellow lightning icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5456140674028019486",
+    "emoji": "⚡️",
+    "look": "yellow lightning bolt",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321351139852032814",
+    "emoji": "🚀",
+    "look": "rocket launch",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5440814783311927811",
+    "emoji": "⚡️",
+    "look": "blue lightning bolt",
+    "style": "light blue",
+    "pack": "zakarowich",
+    "animated": true
+   }
+  ]
+ }
+}

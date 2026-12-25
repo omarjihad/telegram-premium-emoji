@@ -1,0 +1,93 @@
+# Words: r
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **rack** (1): `5321038822715172369` clothes rack
+- **radar** (2): `5289761754174205430` blue search radar; `5895443668663275064` yellow radar pulse circle
+- **radio** (1): `6041661505223531507` purple car with astronaut and radio
+- **rafel** (1): `4949662299234239265` pink name Rafel
+- **rahmat** (1): `5895567853347671574` green label RAHMAT
+- **rain** (2): `5399913388845322366` sad rain cloud; `5823187398028168504` green frog in rain with umbrella
+- **rainbow** (23): `5409109841538994759` rainbow; `5244603299792986288` sleeping rainbow frog in bed; `5291928852937844338` rainbow loading bar; `5278398000853453648` rainbow frog glowing
+- **raincoat** (1): `5832618763958095771` green frog in yellow raincoat
+- **raining** (1): `5832384984593206481` green frog raining money
+- **raised** (2): `6014912861220901895` smirking raised eyebrow face; `5974073919873748148` blue line raised hand stop
+- **raising** (2): `5823706865732684874` green frog raising hand; `5974416568069655298` blue line person raising hand
+- **rajhi** (2): `5816630692364161253` white blue bank Al Rajhi logo; `5357515198276064593` blue Al Rajhi Bank logo
+- **ramadan** (1): `5341524979198487377` copper lantern Ramadan
+- **rank** (1): `5184051601018455223` purple Arabic word رانك rank
+- **rating** (2): `5321082416633225364` man with star rating review; `5319132784948681967` phone with star rating and finger
+- **ravel** (1): `4949587884630868703` pink name Ravel
+- **raven** (1): `5199471023237400634` RIP gravestone with raven and candles
+- **rays** (2): `4954036521561752373` brown star with rays; `6298593870573737225` white glowing heart with rays
+- **razer** (1): `5183861763463971600` Razer Gold logo circle
+- **reactions** (1): `5183886429461152882` phone in hand with social reactions
+- **reactor** (1): `5258416679121095440` blue white glowing reactor circle
+- **read** (5): `5442907849724306394` Russian banner read the pinned part 1; `5443013651948672524` Russian banner read the pinned part 2; `5443120416245716885` Russian banner read the pinned part 3; `5442716517521202051` Russian banner read the pinned part 4
+- **reading** (4): `5848478235641253452` green frog reading book; `6048861163196783957` black figure reading newspaper; `6163341175714485550` yellow face reading book; `5931374321384557692` green frog with glasses reading paper
+- **real** (5): `5332820102691693499` Real Madrid football club badge; `5839317001679409765` Real Madrid badge half animated; `5809840898825002142` Real Madrid badge on verified shape
+- **reaper** (1): `5962882454871086607` purple grim reaper with scythe
+- **rearing** (1): `5931697573508158351` black horse rearing
+- **rec** (1): `5215389490591310661` white REC label
+- **receiver** (1): `5321044818489516103` green phone receiver on yellow circle
+- **recent** (1): `5974309640563854343` blue line recent emoji face
+- **record** (6): `5264919878082509254` red record button; `5323457975929545524` vinyl record black blue; `5321175883711519775` red record dot; `5296356358629646853` orange blue record player
+- **rectangle** (1): `5787425666370642389` black rectangle
+- **red** (401): `5224607267797606837` two red lightning bolts; `5197191203057079105` white frog with red bow kissing; `5989806067251419993` black red frog with yellow eyes; `5305691500112290856` red megaphone icon
+- **reddish** (2): `5316877914233381433` reddish brown verified badge rounded; `5319313912309490172` reddish brown star
+- **redo** (1): `5278488289655949001` black car REDO trophy
+- **reem** (2): `4943132136468120837` gold name REEM; `4947621090257011302` white name Reem
+- **refresh** (1): `6012661228910939253` blue line refresh sync arrows
+- **refusing** (2): `5832498930075569576` green frog refusing disgusted; `6163458406846831562` yellow face refusing Arabic text
+- **relaxing** (1): `6010173167241271798` man relaxing in pool bath
+- **remove** (1): `6014820764237171679` blue line folder remove arrow
+- **reply** (2): `5974047570249387560` blue line left turn arrow reply; `5974490089319828950` blue line reply message
+- **resting** (1): `5832521895265701137` green frog resting smiling
+- **review** (2): `5321082416633225364` man with star rating review; `5321067096484880391` girl with pink star review
+- **rey** (1): `5289918670804364971` LANA DEL REY word cards
+- **ribbon** (18): `5942924532120559360` purple heart gift with gold ribbon; `5872744852403265844` black ribbon badge triangle logo; `5197390760122556297` gold star medal with blue ribbon; `5951892127481860949` golden star medal with blue ribbon
+- **rich** (1): `5971844776012551840` rich frog in armchair
+- **riding** (3): `5197463156091296554` gold frog riding a rocket; `6010608968982863617` blue frog riding green up arrow; `6048559235585810900` yellow frog riding MRKT rocket
+- **rifle** (3): `5847957479446547693` soldier frog with rifle; `5931765335207187475` soldier aiming rifle; `5470077185773579690` soldier teddy bear with rifle
+- **right** (44): `5416117059207572332` blue right arrow; `5852578061098163396` yellow right arrow; `5368509223632118184` small green right triangle; `5467579421772783098` blue circle right arrow
+- **ring** (43): `5989998881218239376` black ring; `5289849581960440075` yellow loading ring; `5465263691370865900` blue number 2 with ring; `5278251336310227310` ice blue frog with ring
+- **ringing** (3): `5321490326857195357` red exclamation alert ringing; `6019358113717555283` blue line phone call ringing; `5318844304880313356` yellow bell ringing
+- **rings** (4): `5292225540688720581` colored loading rings; `5197260274721137118` golden star with rings; `5258089552936994416` black planet with rainbow rings; `5895221391220804630` colorful activity rings
+- **rio** (3): `4942714158840808163` white Arabic name ريوو RIO; `4940719953985667710` white Arabic name ريوو RIO copy; `4947474112181175089` gold name RIO
+- **rip** (2): `5213060381366300423` grey tombstone RIP CHAT; `5199471023237400634` RIP gravestone with raven and candles
+- **riyal** (1): `5916008285609138612` green Arabic riyal shield
+- **roaring** (3): `5965413019537117624` roaring lion; `5183780992309003507` gold black roaring lion head; `5965483152058093747` wild cat with horns roaring
+- **robe** (1): `6039788109208490319` king frog with crown and robe
+- **robed** (1): `5854976529750038342` robed man with staff
+- **roblox** (1): `5357251925370753685` Roblox logo
+- **robot** (6): `5409209454715496819` blue robot icon; `5292166880025390644` black robot face with green eyes; `5321100459790838211` blue support robot with headset; `5359675004185234968` purple robot cube fruit
+- **robux** (1): `5357497253902699678` gold Robux logo
+- **rock** (5): `5965515334248043211` cheetah standing on rock; `5215673679987355184` blue holographic rock; `5181750868642366823` gold star rock gem; `5215688583523871119` blue crystal rock
+- **rocket** (9): `5197463156091296554` gold frog riding a rocket; `5303391304607115756` blue rocket icon; `6028101378642025736` purple frog on TON rocket to the moon; `5467491473727461699` blue rocket with orange stars
+- **roll** (1): `6037173994543648373` purple black sushi roll logo
+- **ronaldo** (3): `5202078772760686433` Portugal shirt RONALDO 7; `5258240576872023439` white shirt RONALDO 7 player seen from behind; `5201811076039059119` yellow blue shirt RONALDO 7
+- **roof** (1): `6012468526613272811` black caped hero frog on roof
+- **room** (1): `6012773894493051070` blue frog in burning room
+- **rose** (16): `6008095352257777752` man in tuxedo with red rose; `5363938656874673963` yellow hand holding red rose; `6109642745800823784` white rose on black; `5294409398414764955` red rose in glass dome
+- **roses** (4): `6163207859929618533` orange kitten holding red roses; `5359446125378038818` number 8 made of red roses; `6181239451193186312` black roses necklace; `6242325881985963760` thorn crown with dark roses
+- **rotate** (2): `6048710199391301312` blue line rotate camera; `6010590938710152619` blue line rotate
+- **rough** (1): `5774159302667278129` rough frog with bandana smoking
+- **round** (8): `5963142137183736673` white round smirking face; `5321502644823403620` red round gear emblem; `5341766506684358444` black round sunglasses; `5929487954568289296` round seal animal portrait
+- **rounded** (53): `5321297830717954537` red gradient verified badge rounded; `5319255625308315654` orange gradient verified badge rounded; `5321105364643487459` dark yellow gradient verified badge rounded; `5321340801865751111` green gradient verified badge rounded
+- **row** (1): `5321180818628944563` orange circles row
+- **royal** (5): `5958429991124341920` purple gold royal crown; `5183865130718331913` golden royal crown; `5960876898417382176` red white royal crown; `5960906185799373190` red gold royal crown
+- **royale** (1): `5357273481811614122` Clash Royale icon
+- **roz** (1): `4956371510596994009` pink name Roz
+- **rp** (1): `5183810382770210221` grey neon letters RP
+- **rtfm** (1): `5397861996500622746` red label RTFM
+- **rubber** (1): `5357170570100233466` pink rubber cube fruit
+- **rubbing** (1): `5832590898210278688` green frog rubbing hands
+- **ruble** (5): `5231449120635370684` green ruble sign; `5364257253253756113` red ruble icon; `5467381702953309344` blue square ruble; `5190953888341046662` gold balloon ruble sign
+- **run** (1): `5357556318292956426` Temple Run 2 icon
+- **rune** (3): `5922600167055300627` black shield with rune symbol; `6289484902068918337` black rune symbol; `5967446613537331933` red rune symbol
+- **runner** (3): `5183766067297649789` blue hexagon runner icon; `5183883620552541202` red hexagon runner icon; `5181397818035668106` green hexagon runner icon
+- **running** (3): `5931615552517705480` black horse running; `5334680648164580850` teal circle running logo; `6044021512443269887` red white running shoe
+- **runway** (1): `6219644000781997241` person in black suit on runway
+- **rush** (3): `5184089723148174483` BOUNTY RUSH game logo; `5357319725724488771` BOUNTY RUSH game icon; `5184202629248451680` BOUNTY RUSH game app picture
+- **russia** (1): `5289994781919817307` Russia flag
+- **russian** (31): `5289776777969806231` green label TOP in Russian; `5368424251999134211` orange label ADMIN in Russian; `5442907849724306394` Russian banner read the pinned part 1; `5372927752842255296` green label in Russian COOL

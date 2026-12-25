@@ -1,0 +1,105 @@
+# Words: m
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **machine** (3): `6012498681578658243` toy claw machine; `5438480588845652367` slot machine 777; `6010518216323899149` slot machine
+- **made** (1): `5359446125378038818` number 8 made of red roses
+- **madrid** (5): `5332820102691693499` Real Madrid football club badge; `5839317001679409765` Real Madrid badge half animated; `5809840898825002142` Real Madrid badge on verified shape
+- **magenta** (9): `5307780589384900520` magenta loading dot; `5215309806063067577` magenta right chevron; `5318792941366420276` magenta gradient verified badge; `5213469773353986419` magenta police siren light
+- **magic** (1): `5296612373040231095` gold magic lamp
+- **magma** (1): `5359573750331233083` black lava magma cube fruit
+- **magnifier** (2): `5370756715593641579` blue search magnifier icon; `5976655487276421359` blue line search magnifier
+- **magnifying** (1): `5231012545799666522` purple magnifying glass
+- **magnolia** (1): `6282573084213909212` pink magnolia flower
+- **mail** (3): `5253742260054409879` blue envelope mail; `5184152622944224220` yellow mail envelope 1 notification; `5775973900580031963` blue line mail envelope
+- **making** (2): `5999265900224584419` white gloves making heart hands; `6242023464748719832` two swans making heart
+- **male** (1): `5321033956517224555` male nurse doctor with checklist
+- **mammoth** (2): `5357510512466743560` white skull mammoth cube fruit; `5357172902267474599` purple gold mammoth cube fruit
+- **man** (62): `5299015076529872050` smiling man at counter with BUY button; `5332634624529047787` black white man portrait icon; `6012543954828925016` man beside TON gravestone; `5958509636997880337` man walking outside
+- **manchester** (4): `5334656072361713693` Manchester United football club badge; `5812022965549667756` Manchester City badge half animated; `5390882270917701016` Manchester City football club badge; `5825437157732391123` Manchester City badge on verified shape
+- **mane** (1): `5184195229019800702` gold lion mane silhouette
+- **manga** (1): `6282669609308918970` black white manga scene with cute cat
+- **manicure** (1): `5318766235259773361` manicure nail on purple circle
+- **many** (7): `5951700382961898593` golden star with many trails; `5931372504613393084` many laughing emoji faces; `5933808554229110556` monkey hiding face with many hands; `5895512031657725404` many falling purple stars
+- **map** (4): `5773894251645507386` green frog with treasure map; `5321279349473680063` map with red location pin; `5972015625516617062` blue line map; `5974540576660393791` blue line map photo
+- **mark** (48): `5274099962655816924` red exclamation mark; `5990243896217574083` black exclamation mark; `5857352153470867637` pink exclamation mark; `5465647107396379596` blue square exclamation mark
+- **marker** (1): `6010095119095565386` blue line marker tool circle
+- **marketing** (2): `5321042567926652202` megaphone marketing circle; `5321516715136261495` online marketing megaphone laptop
+- **marks** (7): `5440660757194744323` double red exclamation marks; `5989957486323440834` black double exclamation marks; `5963241531316901275` yellow and blue question marks; `5467484722038873535` blue square quotation marks
+- **marmot** (2): `5934016520840548513` brown marmot standing; `6037584511812768115` brown marmot eating
+- **maroon** (3): `5316877149729203550` maroon verified badge; `5314609613155345101` maroon verified badge rounded; `5318804649447268592` maroon star
+- **marsda** (1): `5895497153891011900` purple label MARSDA
+- **mascot** (1): `5183776912090072230` yellow smiling king mascot with crown
+- **mask** (13): `5251324597193709038` blue mask ninja frog sitting; `6003527212156853628` gold demon mask; `5859555733686717474` green frog with gas mask and woman; `5915980836473147537` red hood with white mustache mask
+- **mastercard** (3): `5213403875670765022` gold bank card Mastercard; `5812216964927459442` MasterCard logo left part; `5812036009365343919` MasterCard logo right part
+- **mastery** (1): `5357478356046596827` BLOX FRUITS 2x Mastery badge
+- **math** (2): `5798580289143840722` blue frog solving math; `5456493350972589651` blue frog thinking math
+- **matrix** (1): `5832202637461687208` green hacker frog with sunglasses matrix
+- **max** (2): `5184156965156160791` purple Arabic word ماكس max; `5357560042029603882` Free Fire MAX game icon
+- **may** (1): `5228808106590373197` 1 MAY with red flowers
+- **maze** (1): `5913764311225864335` pink heart maze
+- **mbc** (2): `5384341581186736908` MBC 2 TV logo; `5382030051262865989` green MBC 3 TV logo
+- **medal** (9): `5440539497383087970` gold medal number 1; `5989950365267663648` black medal with question mark; `5197390760122556297` gold star medal with blue ribbon; `5951892127481860949` golden star medal with blue ribbon
+- **medals** (1): `5181869250825946260` game potions EXP and BOUNTY medals
+- **medical** (1): `5321393101682515019` cart with medical plus
+- **medicine** (1): `5974224694700674406` blue line pill medicine
+- **meditating** (1): `5847977738807283401` green frog meditating
+- **meeting** (1): `5848357242117557630` two frogs in meeting smoking
+- **megaphone** (10): `5424818078833715060` orange megaphone; `5305691500112290856` red megaphone icon; `5215668805199473901` red white megaphone; `5321483832866655091` pink megaphone
+- **melting** (2): `5916005137398108340` black melting heart red inside; `5902194554093705005` melting pleading face
+- **meme** (9): `5963194166417561390` long-neck cat meme; `5929300264497453950` smiling white cat meme; `6282645342743696152` kitten meme not funny i cried; `5929421975280686705` cat with open mouth meme
+- **memory** (1): `5854727876913401191` blue line SD memory card
+- **men** (3): `5321215431770381616` three business men team; `6037237190692445535` three men in car; `6043993809904212739` three men in car second
+- **menu** (1): `5974393057418677108` blue line menu three lines
+- **mercedes** (2): `5332823920917617924` gold Mercedes logo; `5346115272740710223` silver Mercedes logo
+- **message** (7): `5974165668965125715` blue line add quote message; `5974490089319828950` blue line reply message; `5974056615450513203` blue line voice message bubble; `5974408347502251601` blue line forward message bubble
+- **messages** (1): `5976377521287990495` blue line stacked messages
+- **messenger** (2): `5393338433865295133` Messenger logo; `5357174195052630271` 3D pink Messenger button
+- **messi** (1): `5201835458568398557` Argentina shirt MESSI 10
+- **messy** (1): `5832592787995889111` green frog messy crying
+- **metal** (3): `5215621964286142449` green metal plumbob gem; `5357113099142845078` silver metal cube fruit; `5258475391324031806` dark red metal rose
+- **meteor** (1): `5258006320765764724` flying fire meteor
+- **methods** (6): `5989970482894476668` PAYMENT METHODS banner part 1 wallet; `5992476394448231424` PAYMENT METHODS banner part 2; `5992141807905937664` PAYMENT METHODS banner part 3; `5989892765461256426` PAYMENT METHODS banner part 4
+- **microphone** (6): `5294339927318739359` purple studio microphone; `5375312018037318995` blue microphone icon; `5321373009825505014` red circle microphone; `5974341303062761843` blue line microphone
+- **middle** (1): `5924529973170805432` SOLD sign middle part
+- **milan** (2): `5348454745721807323` Inter Milan football club badge; `5395623652819481940` AC Milan football club badge
+- **milkshake** (1): `5258378333653056711` purple milkshake
+- **million** (1): `5913268573215660720` blue 1 MILLION trophy
+- **minecraft** (1): `5357584149681033546` MINECRAFT game icon
+- **minus** (3): `5990103326232942988` black minus sign; `5451955516160878640` paper minus sign; `5397941251532139203` gold balloon minus sign
+- **mirror** (2): `5868607811054737682` gold coin mirror with man; `6010381245521858058` blue line mirror flip
+- **mirrored** (1): `5368621446832595368` orange swirl ornament mirrored
+- **mittens** (1): `5294083354562422010` red winter mittens
+- **mixing** (1): `6026028219403083384` red frog mixing chemicals
+- **mobile** (2): `5343777612235808864` orange PUBG Mobile logo; `5357194239665000219` PUBG Mobile game icon
+- **mode** (2): `6012403552348015524` blue line moon night mode; `6014700496562950076` blue line sun day mode
+- **molecule** (1): `5931606782194487211` chemical molecule structure
+- **monero** (1): `6035156541030534150` orange Monero coin
+- **money** (24): `5375438457579540146` star frog holding money; `5990051327063890003` black figure holding money fan; `5904512599482965157` hands counting green money; `5456375582969334963` blue frog at laptop earning money
+- **monitor** (3): `5321171601629125754` monitor with star laptop; `5321079521825266432` computer monitor with tools; `5321405492663166001` online shopping monitor bag check
+- **monkey** (3): `5429515712198637494` toy monkey with cymbals; `5933808554229110556` monkey hiding face with many hands; `5796160010648033146` monkey with cymbals
+- **monster** (1): `5289807242172836944` pink ghost flame monster
+- **moon** (13): `5449569374065152798` smiling crescent moon; `5289970923376487124` yellow moon and stars; `6028101378642025736` purple frog on TON rocket to the moon; `6147919631781730014` black tree on red moon
+- **mosque** (1): `5427041574812937101` gold crescent moon with mosque
+- **mother** (1): `5318946765620124082` mother holding baby
+- **motorcycle** (2): `5990095685486123587` black cat-ear motorcycle helmet; `5357527194119729439` pink cat-ear motorcycle helmet
+- **mouse** (4): `5832366400269716756` green frog mouse ears; `5215400223714585312` white mouse cursor; `5215447163412161956` black pixel mouse cursor; `5213414754822925735` white pink mouse cursor
+- **mouth** (9): `5843949948541864880` green frog mouth open with spatula; `5929421975280686705` cat with open mouth meme; `5825869240032302120` shy face hands on mouth; `5832168213298809949` green frog mouth open
+- **move** (1): `5974582963692637085` blue line move flow blocks
+- **movie** (1): `5318890269620314419` movie clapper board
+- **moving** (1): `5321038174175108865` truck with boxes moving
+- **mrkt** (22): `5303536878228645753` yellow MRKT icon; `5875087894502187454` yellow MRKT logo; `6048346712014070113` yellow black MRKT circle; `5875435602169569450` yellow shield MRKT logo
+- **much** (1): `5773947324556383889` green frog holding THANK YOU SO MUCH sign
+- **mug** (1): `5294152950212488707` red hot chocolate mug with cream
+- **mulled** (1): `5294503363709264657` mulled wine glass with lemon
+- **multiply** (1): `5397841719960022238` gold balloon multiply sign
+- **mummy** (1): `5357282909264826079` white mummy bandage cube fruit
+- **munich** (1): `5332702837199609476` Bayern Munich football club badge
+- **muscle** (2): `5933847758690587560` orange classic muscle car; `5321245393462259565` gold muscle arm trophy
+- **muscles** (1): `5774127867801638499` green frog with big muscles
+- **muscular** (2): `5832651319810198805` muscular green frog; `5934005740472636774` muscular dog meme
+- **mushroom** (1): `5294047418571056509` red white mushroom
+- **music** (9): `5463107823946717464` blue music notes; `5370754319001890753` pink music note icon; `5929546997483704366` Apple Music logo square; `5321152489024660566` pink music notes
+- **mustache** (6): `5391112412445288650` funny face with glasses and mustache; `5915980836473147537` red hood with white mustache mask; `5181438770548835437` white mustache anime pirate with blue lightning; `5916007443795547257` pixel white mustache mask
+- **muted** (7): `5316944589305683020` muted purple verified badge; `5895444136814711015` blue muted speaker outline; `5974558538213625534` blue line speaker muted; `5316938967193493481` muted purple verified badge rounded
+- **mystery** (1): `5303021778505864562` UFC mystery box

@@ -1,0 +1,227 @@
+# Words: s
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **sad** (17): `5399913388845322366` sad rain cloud; `5436161684462932267` brown frog sad with chart going down; `5848468842547777394` green frog wide eyes sad; `6219495644021658407` blue cartoon toddler sitting sad
+- **sadim** (1): `4947211006779589531` gold name sadim
+- **safari** (1): `5895501169685433852` Safari compass logo
+- **sale** (8): `5406683434124859552` colorful word SALE; `5213348870024605308` neon SALE sign; `5321407751815963463` SALE megaphone; `5183781881367233488` green Arabic word للبيع for sale on white
+- **saluting** (1): `5859416770019856426` green frog saluting
+- **samsung** (1): `5341617174966443671` blue Samsung logo
+- **sand** (2): `5357223368133203599` yellow sand cube fruit; `5255736834276753310` sand castle
+- **santa** (7): `6219725377527355599` grey kitten with santa hat waving; `5294473217333816365` 2025 ice snake with santa hat; `5260495202774189792` black Santa hat; `5294539733492326706` green snake with santa hat
+- **satin** (4): `6217397642691878424` dark red satin bow; `6219985588120982818` pink satin bow; `6217747411943563287` silver satin bow; `6219602391138833101` light pink satin bow
+- **saturn** (1): `6053051015463179656` black planet Saturn with stars
+- **saucer** (1): `6026149483509717012` green UFO flying saucer
+- **saudi** (1): `5292291760494489227` Saudi Arabia flag
+- **sausage** (1): `5847995391122869577` green frog with sausage
+- **scale** (2): `5917951444777967212` scale with frog and bitcoin; `5918027976800213150` scale with man and dollar
+- **scam** (3): `5305479118274470494` red label SCAM; `5843887194774703137` green frog holding SCAM sign
+- **scan** (1): `5318944927374122225` QR code scan
+- **scared** (1): `5260477580523374357` scared white dog
+- **scarf** (3): `5456648738594393733` blue frog drinking coffee with red scarf; `5429446125138512793` Arab scarf hooded dog toy; `5258071376635398741` black hooded dog toy red scarf
+- **scene** (2): `6219909687458928036` woman playing guitar injured scene; `6282669609308918970` black white manga scene with cute cat
+- **scholar** (2): `6010228606679127080` bearded scholar with turban; `5870602999457387098` seated scholar statue
+- **scientist** (2): `5929210886228022616` old scientist with white hair; `5929541405436286015` old scientist white hair portrait
+- **scratched** (1): `5215204871422093648` red scratched cross mark
+- **scream** (1): `5974412775613535850` crying scream face big eyes
+- **screaming** (4): `5850544050486119759` red demon frog in fire screaming; `5929146474603483609` white cat screaming meme; `5859330565731259694` red screaming angry face; `5960916059929187328` brown green frog screaming blurry
+- **scribble** (1): `5472305977447447589` green blue scribble icon
+- **script** (1): `4945410062567867183` yellow name Clara script
+- **scythe** (1): `5962882454871086607` purple grim reaper with scythe
+- **sd** (1): `5854727876913401191` blue line SD memory card
+- **sea** (1): `5215670591905869044` sea green dot
+- **seal** (1): `5929487954568289296` round seal animal portrait
+- **search** (5): `5370756715593641579` blue search magnifier icon; `5289761754174205430` blue search radar; `5976655487276421359` blue line search magnifier; `6039550820855319523` blue line search user
+- **seated** (1): `5870602999457387098` seated scholar statue
+- **secret** (1): `5431609822288033666` blue words TOP SECRET
+- **section** (1): `5190609118431291822` paper section sign
+- **security** (3): `4938591144855470786` Iraqi National Security Service emblem; `5321467851293334718` security camera CCTV; `6048537430036844009` blue line shield check security
+- **seen** (1): `5258240576872023439` white shirt RONALDO 7 player seen from behind
+- **selfie** (1): `5962946458473732315` bearded man selfie
+- **seller** (1): `5332557340887520693` gold number 1 BEST SELLER badge
+- **send** (1): `5974464899336637626` blue line send plane
+- **serious** (1): `5915725814200013821` cartoon portrait of serious man
+- **service** (1): `4938591144855470786` Iraqi National Security Service emblem
+- **settings** (7): `5341715473882955310` grey gear settings; `5409102321051266958` grey gear settings icon; `5292186684119591112` blue gears settings; `5307544885874664176` black white gear settings
+- **seven** (1): `5377572004058673185` red lucky seven icon
+- **sh** (1): `5452044353264428522` paper letters sh pink
+- **shadow** (3): `5215546042149251367` white dot with red shadow; `5357299603802706626` dark red shadow demon cube fruit; `5215473225273713259` black dot with red shadow
+- **shaking** (1): `5832584382744890735` two frogs shaking hands
+- **shape** (5): `5289805184883501377` blue half shape; `5299020093051644255` small blue shape; `5809840898825002142` Real Madrid badge on verified shape; `5825437157732391123` Manchester City badge on verified shape
+- **shapes** (2): `5361741454685256344` colored shapes triangle square circle; `5325900626909994389` pink purple quarter shapes loading
+- **share** (4): `5409293249527440475` blue share icon; `5184181248901252097` dark share arrow button; `5974249837439224721` blue line share forward arrow
+- **shark** (1): `5325701400557037087` grey shark icon
+- **shiba** (2): `6035334283957111910` red Shiba Inu dog coin; `5931593510745543120` dog meme shiba
+- **shield** (38): `5251203410396458957` purple shield with check mark; `5918059802507875775` Telegram shield logo; `5872922414941217639` blue shield Telegram logo; `6034874116866051424` white blue shield Trust Wallet logo
+- **shin** (3): `4947703699657982655` orange word shin; `4956322797077922455` red name SHIN; `4956293423796585294` dark red name SHIN
+- **shining** (1): `5895420007688441174` Uzbekistan flag star shining
+- **shiny** (2): `5294251085920233518` purple shiny plum; `6014614949404351746` shiny purple candy
+- **shirt** (12): `5958395506831922299` bearded man in white shirt; `5202078772760686433` Portugal shirt RONALDO 7; `5843425996891492307` green frog in black shirt; `6008121482838806461` man in orange shirt looking
+- **shirtless** (2): `5965209201864089349` shirtless cartoon man looking; `5958468237808113324` shirtless man dancing
+- **shisha** (1): `5933724398639910964` yellow hookah shisha
+- **shocked** (5): `5224349269112165367` shocked blue frog with exclamation; `5832225005651365030` green frog shocked; `5931604492976919205` grey cat holding head shocked; `5953876097429934510` shocked blushing face
+- **shoe** (4): `5289639510815026359` football and blue shoe with confetti; `6044021512443269887` red white running shoe; `5224294190451538499` red high heel shoe with price tag; `6046228678956814536` white red sneaker shoe
+- **shoes** (2): `6219949974252163800` yellow sad ball character with shoes; `5424697196979196685` black sneakers shoes
+- **shooting** (2): `5278697561937446024` blue ninja frog shooting gun; `5469744063815102906` shooting star rainbow
+- **shop** (2): `5409187507432616198` blue shop store icon; `5321391065868016022` shop store with red awning
+- **shopping** (8): `6028116952193439825` gold frog shopping with bags; `5321437417155075640` blue shopping cart; `5451937962629544243` pink shopping gift bag; `5321432525187325516` full grocery shopping cart
+- **short** (3): `5913765586831152198` cartoon portrait of man with short beard; `5328019488895934554` blue short line loading; `5915867148688822497` cartoon portrait of woman with short black hair
+- **shower** (2): `5857421087695965811` green frog washing hair in shower; `6008061404836269427` blue line bath tub shower
+- **shrimp** (1): `5325615982247455685` orange shrimp icon
+- **shrink** (1): `5857364059120209819` blue line shrink arrows
+- **shrugging** (4): `5843611058442342544` green frog shrugging; `6219782045325858488` blue cartoon toddler shrugging; `5843851044034974267` small green frog shrugging; `6161299674679482413` yellow crying face shrugging Arabic text
+- **shushing** (2): `6222094167955215642` blue face shushing; `5953778318204474462` long nose shushing face
+- **shy** (9): `5832672073092173081` green frog sitting shy; `6219703894100940053` pink bunny ear character shy; `5825869240032302120` shy face hands on mouth; `5961004209837970302` green frog shy hands
+- **side** (3): `5902264596420368702` two blue frogs side by side; `5861877498517654958` green frog side look; `6219979295993895351` blue cartoon toddler side view
+- **sign** (82): `5229064374403998351` teal percent sign; `5989901514309638787` black percent sign; `5292087809677470666` orange 18+ sign; `6012495709461290160` black hooded figure with GUILTY sign
+- **signal** (2): `5289626368215100291` pink green live signal; `5213457300768958175` white LIVE signal label
+- **signature** (2): `5814205693699297258` orange bank card with signature; `5974239538107649980` blue line signature text
+- **signet** (1): `5296599750131346123` gold signet ring Telegram
+- **silhouette** (6): `5341387935381986865` black doctor silhouette; `4951865368348984264` pink woman in dress silhouette; `5184195229019800702` gold lion mane silhouette; `6291547942364912589` black electric guitar silhouette
+- **silhouettes** (2): `5260563424034720008` black white couple silhouettes; `5260276404255228689` black silhouettes of couple
+- **silly** (1): `5210731353745693605` silly blue frog with propeller hat tongue out
+- **silver** (28): `5447203607294265305` silver medal number 2; `5460955688849149233` silver frog with gold eyes hugging heart; `6026014797630284003` silver frog with gold stars; `5897519808609522197` silver star
+- **sine** (1): `5974053252491119713` blue line sine wave
+- **siren** (14): `5395695537687123235` red alarm siren; `5215432191156169379` purple police siren light; `5213469773353986419` magenta police siren light; `5213419616725903784` red police siren light
+- **sitting** (19): `5364348087517091614` yellow frog sitting; `5962930648699116351` man with red straps sitting; `5963013258100086414` bearded man sitting in dark; `5219868462876229629` black hooded dog sitting Telegram
+- **six** (1): `5375098145845851916` yellow dice six
+- **sketch** (4): `6325759671864923341` sketch anime girl long hair; `6323463401959855994` sketch anime girl with flowers; `6323518184267716166` sketch anime girl shy; `6323287793632023508` sketch anime girl in sweater
+- **sketched** (1): `5183722451904758805` yellow black sketched crown
+- **skull** (16): `5291745088467119634` orange laughing flame skull; `5942930295966668605` skull with heart eyes; `5321362835047985289` dark red horned skull emblem; `5931569415979013014` dark red handprint with skull
+- **sky** (4): `5332600281970517875` sky blue dot loading; `5317025575209019647` sky blue verified badge; `5316544190979514276` sky blue verified badge rounded; `5319259568088293852` sky blue star
+- **slash** (2): `5190927577371389495` paper slash red neon; `5974226571601382719` blue line slash command
+- **sleep** (1): `5895487722142830501` teal circle bed sleep
+- **sleeping** (8): `5244603299792986288` sleeping rainbow frog in bed; `5411376712392928421` blue sleeping zzz icon; `5292291833508932266` blue sleeping zzz; `5456357252048915470` sleeping blue frog zzz
+- **sleepy** (2): `5846197380373810711` green frog smug sleepy; `5958698108752762347` sleepy frog in purple pajamas
+- **sleeve** (1): `5425026762704717062` black Telegram long sleeve shirt
+- **slice** (1): `5406864011729843560` chocolate cake slice with candle
+- **sliders** (1): `5974318114534329432` blue line sliders filters
+- **slime** (1): `5293999143138649509` purple cauldron with green slime
+- **slot** (3): `6010518216323899149` slot machine; `5438480588845652367` slot machine 777; `5859403554405485775` START coin slot
+- **sly** (1): `5850710428929232183` green frog sly
+- **smartphone** (1): `5289767629689467506` smartphone with gold wallpaper
+- **smile** (4): `5327898942048872738` blue sticker smile icon; `5886332191897555942` green frog evil smile; `5974290527959386992` blue line sticker smile; `5974347006779329639` blue line theater mask smile
+- **smiling** (21): `5461117441612462242` yellow smiling face; `5299015076529872050` smiling man at counter with BUY button; `5370814165076191032` orange smiling face icon; `5312211694259314081` blue frog smiling
+- **smirking** (6): `5963142137183736673` white round smirking face; `6048385126201564065` black figure head smirking green eyes; `5395811712257530607` man with black cap smirking; `5920136449260262194` smirking face with gun
+- **smoke** (3): `5933960338373349582` cigarette with smoke; `5357349081825957726` white blue smoke flower cube fruit; `5258118827434083241` dark figure with braids smoke
+- **smoking** (23): `5438204181930349633` gold frog statue smoking; `6025991935519365511` beige frog smoking HAHA CLASSIC; `5832587969042582864` green frog smoking; `6050703347684480430` black white cigar smoking
+- **smug** (2): `5846197380373810711` green frog smug sleepy; `5848369328155528601` green frog smug
+- **snake** (5): `5931303321280188466` red snake dragon; `5310189005181036109` green snake line loading; `5294473217333816365` 2025 ice snake with santa hat; `5294539733492326706` green snake with santa hat
+- **snapchat** (3): `5292280868457426548` yellow Snapchat logo; `5780370860464410336` yellow Snapchat ghost logo; `5357480958796780551` 3D yellow Snapchat button
+- **sneaker** (1): `6046228678956814536` white red sneaker shoe
+- **sneakers** (1): `5424697196979196685` black sneakers shoes
+- **snooze** (1): `5971822248909081604` blue line bell snooze zzz
+- **snow** (3): `5935792167694899372` falling white snow dots; `5357521494698120901` white snow ice cube fruit; `5294122623448411968` snow globe with house
+- **snowflake** (6): `5449449325434266744` blue snowflake; `5371083549719965710` teal snowflake icon; `5255974869954208458` light blue snowflake; `6035334344086653813` cyan snowflake coin
+- **so** (1): `5773947324556383889` green frog holding THANK YOU SO MUCH sign
+- **soap** (2): `5969892992549392832` green soap with bubbles; `5877707631279216165` jar with pink soap and pendant
+- **social** (1): `5183886429461152882` phone in hand with social reactions
+- **socks** (1): `5321097049586822704` dark blue socks
+- **sofa** (2): `5861931460486761846` green frog on blue sofa; `6217367955877926620` cute white cat sleeping on orange sofa
+- **soil** (1): `5318966866067071395` hands holding plant in soil
+- **solana** (2): `5370932637454084263` purple Solana icon; `6034974692115221805` black Solana coin
+- **solar** (1): `5373341542876454985` gold solar system circle
+- **sold** (6): `5305418434681546200` red label SOLD; `5924693942137263848` SOLD sign left part; `5321391598443962485` SOLD hanging sign; `5184013092341679347` red Arabic word مباع sold
+- **soldier** (6): `5339475145926943115` prisoner frog with duck soldier; `5847957479446547693` soldier frog with rifle; `5931765335207187475` soldier aiming rifle; `5470077185773579690` soldier teddy bear with rifle
+- **solid** (2): `5972282179776940830` blue line Telegram plane solid; `5972187557352443077` blue line premium star solid
+- **solving** (1): `5798580289143840722` blue frog solving math
+- **soon** (1): `5440621591387980068` blue word SOON
+- **soqqa** (1): `5895325492638125139` green label SOQQA
+- **sort** (1): `5783105032350076195` blue line up and down arrows sort
+- **sorting** (1): `5292129896062002227` chat sorting bubble with icons
+- **sound** (2): `5465631761478229214` blue sound wave; `5933673653601309219` green sound bars circle
+- **south** (1): `5393527038764163420` South Korea flag
+- **space** (3): `5258420785109830474` dark blue space crew character; `6019617667181190094` astronaut in space bowl; `5260609874106027131` dark red space crew character
+- **spacetoon** (1): `5384525079369490178` Spacetoon TV logo
+- **spades** (1): `5375099241062506431` black spades card icon
+- **spain** (1): `5292104293761951856` Spain flag
+- **spam** (2): `5390944410504535549` red label in Russian SPAM; `5897917797459037730` red label SPAM
+- **sparkle** (8): `6220017396648776568` silver sparkle star; `5902292131455705435` black diamond with sparkle; `6219646779625839718` pink cream sparkle star; `6219611157167084066` black sparkle stars
+- **sparkler** (1): `5294406409117524942` sparkler
+- **sparklers** (1): `5449816553727998023` sparklers
+- **sparkles** (17): `5325547803936572038` yellow sparkles; `5221995880437029003` amazed blue frog with sparkles; `6005661956931850799` golden star with sparkles; `5913753646822068907` pink heart with sparkles
+- **sparkly** (3): `5199528206431981121` pink sparkly frog dancing; `5852636219250317264` purple sparkly star; `5461053300570882044` pink sparkly frog hugging heart
+- **sparks** (1): `6050880214437730559` dark cigar with sparks
+- **spartan** (1): `5323262434658510670` golden Spartan helmet
+- **spatula** (1): `5843949948541864880` green frog mouth open with spatula
+- **speaker** (6): `5388632425314140043` grey speaker volume; `5215431534026173983` purple neon speaker; `5895444136814711015` blue muted speaker outline; `5976746905655316100` blue line speaker volume
+- **spear** (1): `5181730016576145559` white cape anime captain with spear
+- **speech** (12): `5337080053119336309` heart in speech bubble; `5409350497146540872` orange frog giving a speech; `5292049318180564324` red speech bubble; `5963177476174649255` white speech bubble dots
+- **speed** (5): `5857385387927803652` black speed right arrow; `5976544483846654540` blue line speed gauge; `6026302448769961329` blue line 1X speed; `6026270421198836009` blue line 1.5X speed
+- **spells** (1): `5258431732981465770` black MOON SPELLS book
+- **sphere** (3): `5292079679304378894` grey ball sphere; `5334643333488713810` colorful line sphere loading; `5332627104041281019` purple star sphere
+- **spider** (6): `5291925734791587206` green spider; `6051044204879026156` pink heart in spider web; `5357568833827658304` purple dark spider cube fruit; `6217659266329744483` cute white cat spider costume left
+- **spiky** (1): `5357143266993132936` grey spiky cube fruit
+- **spin** (1): `5357037430409024930` blue twisted spin cube fruit
+- **spinner** (4): `5386367538735104399` blue loading spinner; `5327887976997331125` red square loading spinner; `5215484787325676090` grey white loading spinner; `5328274090262275771` blue square loading spinner
+- **spinning** (2): `5334786841230974661` black red spinning star eye symbol; `5818994019593622761` purple red spinning letters on black
+- **spiral** (3): `5292087027993422611` black gold spiral circle; `6163702077521401037` black galaxy spiral; `5289717322737529624` colorful spiral swirl
+- **spirit** (2): `5357247918166265448` blue spirit fox cube fruit; `5357257087921444079` blue spirit portal cube fruit
+- **splash** (1): `5215286931067251318` red white target splash
+- **spoon** (1): `5332377841319290604` dark spoon
+- **sports** (5): `5199615755045344644` gold frog in orange sports car; `5463172540513920482` purple beIN Sports HD logo; `5219856776270217697` white black sports car; `5933921997200298208` yellow black sports car
+- **spotify** (3): `5926990577114550753` Spotify logo square; `5931768393223901245` green Spotify logo circle; `5954076942985597611` Spotify shield logo
+- **spray** (3): `5776235541397772346` green frog with cap and spray can; `5321307498689339087` cleaning bucket and spray; `5257963143459538835` red Wasted spray gun
+- **square** (55): `5334544901428229844` blue info square; `5289629168533778019` green square; `5764964915852876957` black empty square; `5395528059732370434` blue square
+- **squares** (3): `5303279236025429027` white squares grid logo; `5334694808671756040` three blue squares loading; `5334960765931626355` colored squares loading
+- **stack** (2): `5217835641970131929` money stack with star and gold coins; `5783078953308655968` blue line database stack
+- **stacked** (1): `5976377521287990495` blue line stacked messages
+- **stacks** (1): `5357197671343869773` stacks of UC coins
+- **staff** (1): `5854976529750038342` robed man with staff
+- **stamp** (1): `5253542346506662509` white dove on postage stamp
+- **standing** (15): `5303444278733746980` green frog standing; `6037114792714444258` blue frog standing; `5962971566852544026` bearded man standing in white; `5328299280245495347` small blue frog standing
+- **star** (186): `5438496463044752972` yellow star; `5375438457579540146` star frog holding money; `5323715755571718738` green gift icon with star; `5291745981820316569` dark crystal star burst
+- **starfish** (1): `6282745741899207833` beige starfish
+- **staring** (1): `5832287978461859247` green frog staring
+- **stars** (11): `5289886235211344606` two purple blue stars; `6026014797630284003` silver frog with gold stars; `5467491473727461699` blue rocket with orange stars; `5951727492795470854` many falling gold stars
+- **start** (1): `5859403554405485775` START coin slot
+- **statistics** (1): `5974083454701145202` blue line bar chart statistics
+- **statue** (20): `5438204181930349633` gold frog statue smoking; `6012595795084189055` blue frog with golden award statue; `5949489514186544158` white frog statue; `5456365610055275609` golden emperor statue on throne
+- **stc** (2): `5812116784815279860` purple STC logo; `5816655216627420526` green purple STC Pay logo
+- **steel** (6): `5461025121290454354` steel grey frog hugging heart; `5990139129080322826` black steel wristwatch; `5314336380220875199` steel blue verified badge; `5987577142433553349` steel chronograph watch
+- **sticker** (3): `5327898942048872738` blue sticker smile icon; `5372984162942745351` red Arabic words sticker channel; `5974290527959386992` blue line sticker smile
+- **stickers** (2): `5951611421304296400` blue DMJ stickers logo; `5375248740284135346` red Arabic words order stickers
+- **stocking** (1): `5296503542863914083` red Christmas stocking with candy
+- **stone** (3): `5242597137748892007` grey stone frog waving; `5393162091098054296` stone head statue smoking; `5810152846594675873` stone head with fake nose glasses
+- **stop** (5): `5370900395134592037` red stop hand icon; `5213125716408808971` red STOP sign; `5213415377593185638` black STOP circle; `5828184794340528714` sad face stop hand with broken heart
+- **stopwatch** (1): `5958272262745365730` blue stopwatch
+- **storage** (1): `5357243898076877596` BLOX FRUITS Fruit Storage badge
+- **store** (4): `5409187507432616198` blue shop store icon; `5958384589025057390` red Huawei store logo; `5321391065868016022` shop store with red awning; `5321087226996596140` food store on phone
+- **straps** (1): `5962930648699116351` man with red straps sitting
+- **straw** (4): `5776259928222078479` green frog with straw hat covering mouth; `5393223375986400454` happy straw hat boy with sparkles; `5773909322685748270` green frog with straw hat; `5393612981059759816` grinning straw hat boy
+- **strawberries** (1): `5294180699996186933` chocolate strawberries box
+- **strawberry** (3): `6012699746177653355` pink strawberry cake; `6219654871344224460` red strawberry; `6163395352431957051` red strawberry with leaf
+- **streaming** (1): `5215542223923325458` pixel STREAMING Twitch sign
+- **string** (1): `5224596414415256150` yellow string lights
+- **stripe** (1): `5863997013338623426` purple Stripe S logo
+- **striped** (4): `5460625732281600013` red blue striped frog hugging heart; `6028419897711663859` red black striped frog cheering; `5213134259098761044` dark striped triangle; `5460907623870137919` red white striped frog hugging heart
+- **structure** (1): `5931606782194487211` chemical molecule structure
+- **studio** (1): `5294339927318739359` purple studio microphone
+- **study** (1): `6007996353261603963` blue line graduation cap study
+- **sudan** (1): `5292228482741321074` Sudan flag
+- **suit** (7): `5341808837882028707` anonymous suit with globe emblem; `5825534997087391628` green frog in suit; `5931432200363840018` cartoon portrait of man in suit; `6219644000781997241` person in black suit on runway
+- **sun** (8): `5402477260982731644` smiling sun; `5915865864493605261` Iran lion and sun flag heart; `6217298931458513255` gold sun with pearl; `5818835608314844901` half moon half sun
+- **sunglasses** (16): `5305487794108405635` green frog with sunglasses and laptop; `6010560813809539484` blue frog with sunglasses and brown dog; `5341502701203103643` black aviator sunglasses; `5206329424584152256` blue frog with sunglasses
+- **sunset** (2): `5859355820138959282` green frog with sunset sunglasses; `5188468322047371084` paper sunset palm vacation
+- **superhero** (1): `5278369989076749265` red black bear superhero with Telegram gifts
+- **support** (3): `5321100459790838211` blue support robot with headset; `5181882311821493287` purple Arabic word الدعم support; `5318833451497955087` customer support phone agent
+- **surfboard** (1): `5255956938465771781` orange blue surfboard
+- **surprised** (1): `5992163643519669293` green frog surprised
+- **sushi** (2): `6037173994543648373` purple black sushi roll logo; `5850465435404733948` green frog in pink lying with sushi
+- **suspicious** (3): `5834600998739381814` green frog suspicious close; `6163688264906576754` yellow suspicious face Arabic text; `5947207426263487570` suspicious eye face
+- **swans** (2): `6163450697380533811` two white swans heart; `6242023464748719832` two swans making heart
+- **swap** (4): `5409029671679456644` teal swap icon; `6037400506823871682` purple swap arrows logo; `5974326631454477674` blue line swap exchange circles; `5294508856972447548` green diamond swap icon
+- **swearing** (1): `6219796579495187493` angry bunny face swearing
+- **sweater** (1): `6323287793632023508` sketch anime girl in sweater
+- **sweating** (2): `5832562469821746227` green frog sweating nervous; `5850485295333510617` green frog sweating
+- **swirl** (6): `5289717322737529624` colorful spiral swirl; `5368671367237476199` orange swirl ornament; `6033047780807675250` green swirl logo Tornado; `5332739932832146628` orange purple swirl loading
+- **switch** (5): `5292137906176011615` green toggle switch on; `5852897782758643041` toggle switch off; `5215260113291455937` grey toggle switch off
+- **sword** (15): `5321022334335724730` blue winged sword emblem; `5960800074337359179` frog hand holding sword right; `5181871338180052293` pink dress anime pirate with sword; `6253703306187642506` long sword part 1 tip
+- **swords** (1): `5373278393972302596` black crossed swords with Arabic calligraphy
+- **swordsman** (1): `5181518781494592401` black coat anime swordsman
+- **symbol** (6): `5922600167055300627` black shield with rune symbol; `5334786841230974661` black red spinning star eye symbol; `6219766914156074523` black sun symbol; `5967446613537331933` red rune symbol
+- **sync** (1): `6012661228910939253` blue line refresh sync arrows
+- **syria** (1): `5291856624472829302` Syria flag
+- **syringe** (2): `5291836317867455574` syringe with green liquid; `5341402525385891912` syringe with drops
+- **system** (1): `5373341542876454985` gold solar system circle

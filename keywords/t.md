@@ -1,0 +1,120 @@
+# Words: t
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **t-shirts** (1): `5323414004054366857` pink t-shirts on hangers
+- **table** (2): `5850353912283926295` nervous green frog eating at table; `6219948342164590955` white hair anime girl at table
+- **tablet** (1): `5258454083991275148` astronaut frog with tablet
+- **tag** (3): `5318791476782571940` red orange words HASH TAG; `5224294190451538499` red high heel shoe with price tag; `5393203619136840566` red BUY tag
+- **tags** (1): `5321555322597285658` discount tags 30% 50%
+- **talking** (1): `5318834516649844881` business people talking
+- **tall** (1): `5321172885824347698` tall office building
+- **tapping** (2): `5197469787520802297` hand tapping gold star coins; `5305467350064047192` purple hand tapping fingers
+- **target** (3): `5460653580849541908` green blue target G icon; `5215286931067251318` red white target splash; `5321031456846257640` hashtag on target
+- **tarot** (1): `5447657898870086204` purple tarot cards
+- **tattoo** (2): `5373068292762116598` black eagle head tattoo; `5931747300639510638` red winged dragon tattoo
+- **tattooed** (1): `5258076672330073116` tattooed man covering face black white
+- **taxi** (2): `5321464612887995861` taxi with sign; `5318999318839960068` yellow taxi car
+- **tea** (1): `5310192647313301616` coffee cup with orange tea
+- **teacher** (1): `5922584928511333157` teacher face with glasses and board
+- **teal** (59): `5229064374403998351` teal percent sign; `5460846351866690007` yellow teal frog hugging pink heart; `5409029671679456644` teal swap icon; `4954274471339885339` teal Arabic name كاضم
+- **team** (3): `4954169884591260427` gold TEAM 313 emblem; `5321215431770381616` three business men team; `5318793817539748218` business team handshake
+- **teamwork** (1): `5321497168740097573` hands together teamwork
+- **tear** (1): `5848253857959775691` clown frog wiping tear
+- **tears** (1): `5456580397074778248` crying blue frog in tears pool
+- **teddy** (16): `5292281813350231440` pink teddy bear; `5332748097565004384` brown teddy bear; `5832199970286996935` green frog hugging teddy bear; `5206502842478638898` teddy bear with red bow
+- **teeth** (3): `5832450835031788642` green frog big teeth grin; `5861662350720898737` orange angry teeth face; `5960645610133527078` green frog laughing big teeth
+- **telegram** (34): `5990240193955765054` black paper plane Telegram; `5409143419593321597` blue Telegram icon; `5291879022727279980` Telegram logo circle; `6010386880518955019` black hooded figure holding Telegram flag
+- **telethon** (1): `4938256747291739144` gold TELETHON ARAB logo
+- **temple** (1): `5357556318292956426` Temple Run 2 icon
+- **tenge** (1): `5364288885687888967` teal tenge icon
+- **tennis** (1): `5974237656911973356` blue line tennis ball
+- **terrified** (1): `5796158584718890772` terrified thin face
+- **tether** (6): `5371101266460060340` green Tether USDT icon; `5915758816728718414` Tether USDT shield logo; `5321231658156830001` green Tether USDT logo; `6035288280562404083` green Tether USDT coin
+- **text** (14): `5318823508648669340` Bybit logo text; `5215173273347698630` white text 24/7; `6161299674679482413` yellow crying face shrugging Arabic text; `5974239538107649980` blue line signature text
+- **th** (1): `5456501369676505911` paper letters TH
+- **thank** (1): `5773947324556383889` green frog holding THANK YOU SO MUCH sign
+- **thanks** (1): `5213309687037964344` grey word THANKS
+- **theater** (2): `5974347006779329639` blue line theater mask smile; `5976452369683057639` blue line sad theater mask
+- **theme** (1): `5976684164773055879` blue line wide brush theme
+- **thick** (1): `5318944107035370134` blue thick right arrow
+- **thieves** (1): `5181472284178645966` red Arabic word السراق thieves
+- **thin** (8): `5850264052978159801` green frog standing thin; `5325919653615115810` thin blue ring loading; `5321159876368408171` blue thin right arrow; `5796158584718890772` terrified thin face
+- **thinking** (7): `5456493350972589651` blue frog thinking math; `5832166379347776054` green frog thinking; `5915941150975332532` man in dark coat thinking; `5213322863997627593` thinking face outline
+- **thorn** (1): `6242325881985963760` thorn crown with dark roses
+- **thought** (2): `5467538555158943525` light blue thought cloud; `5963143979724708285` white thought cloud
+- **three** (19): `5474284157779617557` three frogs with cake and gifts; `5377519785846284662` green dice three; `5289567024651972940` three blue loading dots; `5953931579817465240` golden star with three trails
+- **throne** (2): `6012495305734363622` grey frog boss on red throne; `5456365610055275609` golden emperor statue on throne
+- **through** (1): `6037288206313987147` blue frog jumping through portals
+- **throwing** (1): `5224273823716645461` blue frog throwing pan
+- **thumb** (1): `6050773179557745617` gold star thumb
+- **thumbs** (13): `5990002549120309761` black thumbs up; `5305367354635495430` green thumbs up icon; `5856973290110719391` black neon thumbs up; `5832262767003831740` green frog thumbs up
+- **ticket** (1): `5291845148320214624` gold ticket CWD
+- **tie** (3): `5199797045614907698` grey frog in bow tie with cocktail; `5240217429514161358` blue frog in bow tie with cocktail; `5323292194486903352` dark blue bow tie
+- **tiktok** (6): `5918112939843263052` TikTok shield logo; `6050896745766850063` black TikTok logo; `5212961902061169442` TikTok logo note; `5357468378837569986` 3D black TikTok button
+- **tilde** (1): `5190954755924438448` paper wave tilde pink
+- **tilted** (9): `5290026049281731384` red tilted square logo; `5852921662776809366` blue Telegram logo tilted; `5197290395326782260` golden star tilted; `5915740979729535606` two red hearts tilted
+- **timer** (2): `5944775370967357165` red check circle timer; `5974585609392492550` blue line timer gauge
+- **tiny** (2): `5922364072703038519` tiny golden star; `5328312053478202282` tiny red heart
+- **tip** (1): `6253703306187642506` long sword part 1 tip
+- **tired** (2): `5834796183528147995` clown frog tired smoking; `5796368067453786780` sad tired face
+- **toad** (1): `5294420144422938617` green toad with red kiss
+- **today** (1): `5321316131573604809` ONLY TODAY calendar
+- **toddler** (12): `6219473378911196478` blue cartoon toddler crying covering eyes; `6219796558020352355` blue cartoon toddler arms crossed; `6219495644021658407` blue cartoon toddler sitting sad; `6219497447907923409` blue cartoon toddler sitting hands on face
+- **toddlers** (1): `6219904310159873979` blue and green cartoon toddlers kissing
+- **together** (4): `5778163681065964877` green frog crying hands together; `5321497168740097573` hands together teamwork; `6217343319945516981` yellow blushing face hands together; `6242194142454094048` yellow face looking up hands together
+- **toggle** (5): `5292137906176011615` green toggle switch on; `5852897782758643041` toggle switch off; `5215260113291455937` grey toggle switch off
+- **toggles** (1): `5974256078026706583` blue line toggles options
+- **toilet** (3): `5278631943427099933` orange ninja frog on toilet; `5832533925469098183` toilet door sign; `5848315971776811004` green frog on toilet
+- **tombstone** (1): `5213060381366300423` grey tombstone RIP CHAT
+- **ton** (20): `5409321884074419506` blue TON icon; `6012543954828925016` man beside TON gravestone; `5918280894539372491` dollar and TON coin exchange; `5321330914851040564` blue TON coin
+- **tongue** (6): `5990267733286067220` black laughing face tongue out; `5292032877045755874` white ghost tongue out; `5210731353745693605` silly blue frog with propeller hat tongue out; `5857217592145484756` face with big tongue
+- **tonkeeper** (2): `5949675507745295677` black Tonkeeper diamond logo; `5242542514354814785` black Tonkeeper diamond icon
+- **tonnel** (1): `5875501422543380564` dark triangle Tonnel logo
+- **tool** (2): `6010509600619499098` blue line pen tool circle; `6010095119095565386` blue line marker tool circle
+- **tools** (1): `5321079521825266432` computer monitor with tools
+- **top** (9): `5431609822288033666` blue words TOP SECRET; `5289776777969806231` green label TOP in Russian; `6025908170772192354` gold frog top hat with red heart; `5960861462304919633` yellow TOP sign with trophies
+- **torch** (2): `5832249220676980347` green frog holding torch; `5422541471288950420` green torch with gold flame
+- **tornado** (1): `6033047780807675250` green swirl logo Tornado
+- **torso** (1): `5258474691244361770` black white photo torso lifting shirt
+- **toy** (14): `6012498681578658243` toy claw machine; `5379808015572571742` brown toy horse; `5429349728892522445` galaxy dark blue hooded dog toy; `5465579650640014900` toy rocket white pink
+- **toys** (1): `5949344202558019041` two fluffy toys at the beach
+- **tractor** (3): `5825774016312383609` black Tractor 1970 football club badge; `5825883503618693556` red shield Tractor 1970 badge; `6050815716913846897` red burning heart TRACTOR
+- **traders** (1): `5865945824684419097` teal sword TRADERS
+- **trading** (1): `5451882707875276247` green and red trading candles
+- **tradingview** (1): `5321245612505574621` TradingView logo
+- **trail** (1): `6217350509720770106` white star with trail
+- **trails** (7): `5951940205345771959` golden star with two trails; `5953931579817465240` golden star with three trails; `5954317306535351574` golden star glossy with trails; `5951700382961898593` golden star with many trails
+- **translate** (2): `5411575221486380956` blue translate icon; `5972247240217988372` blue line translate
+- **transparent** (3): `6089100402555362227` empty transparent; `5327861060437289589` blue verified badge transparent check; `5327930789231338804` blue verified badge rounded transparent check
+- **trash** (4): `5445267414562389170` teal trash bin; `5409324297846026427` red trash icon; `5974518878485615140` blue line trash bin delete; `5976383044615934151` blue line trash with fire auto delete
+- **travel** (1): `6008362121266466368` blue line beach umbrella travel
+- **treasure** (2): `5990011753235225264` black treasure chest; `5773894251645507386` green frog with treasure map
+- **tree** (3): `6323464385507368038` white bare tree; `5346086380495738936` Christmas tree; `6147919631781730014` black tree on red moon
+- **trees** (1): `5321047159246691991` house with trees
+- **trefoil** (1): `5958311256753443656` blue Adidas trefoil logo
+- **triangle** (21): `5447644880824181073` yellow warning triangle; `5408873034222168563` dark triangle logo icon; `5291929991104179314` gold eye triangle; `5857394381589321508` red warning triangle
+- **tribal** (1): `6298794462726329691` black tribal bat wings
+- **tricycle** (1): `5260264876563006996` gold tricycle trophy
+- **triple** (2): `5449683594425410231` green triple up arrows; `5447183459602669338` red triple down arrows
+- **tron** (3): `5372981066271334855` red Tron TRX icon; `5289908367177823816` red Tron TRX logo
+- **trophies** (1): `5960861462304919633` yellow TOP sign with trophies
+- **trophy** (15): `5963144306142224370` cartoon man with trophy on podium; `5348520836678559554` black trophy cup; `5278488289655949001` black car REDO trophy; `5393230552876750097` golden trophy cup with star
+- **truck** (4): `5321038174175108865` truck with boxes moving; `6048816912148734412` yellow MRKT truck car; `5319264966862185379` fast delivery truck; `5321454081628184089` ambulance delivery truck with clock
+- **trust** (4): `5917965888752982688` Trust wallet dark blue shield logo; `6034874116866051424` white blue shield Trust Wallet logo; `5181488815507768164` gold Arabic words قيم ثقة trust; `5184027768244929663` gold i5 Arabic word ثقة trust
+- **trx** (3): `5372981066271334855` red Tron TRX icon; `5289908367177823816` red Tron TRX logo
+- **tub** (1): `6008061404836269427` blue line bath tub shower
+- **tulips** (1): `5294024019589228430` colorful tulips bouquet
+- **turban** (1): `6010228606679127080` bearded scholar with turban
+- **turkey** (1): `5289697617427573788` Turkey flag
+- **turkish** (1): `5364032806852799813` orange Turkish lira icon
+- **turn** (2): `5974121443686878290` blue line right turn arrow forward; `5974047570249387560` blue line left turn arrow reply
+- **turned** (2): `5832330099206131916` green frog turned away drooling; `5832181050956057704` green frog turned away
+- **tusd** (1): `6032802911837227377` blue TUSD coin
+- **tuxedo** (5): `5845830268044185765` green frog in tuxedo with drink; `6008095352257777752` man in tuxedo with red rose; `5845880789744488517` green frog in tuxedo waving; `5832588566043036828` green frog in tuxedo big eyes
+- **tv** (3): `5384525079369490178` Spacetoon TV logo; `5384341581186736908` MBC 2 TV logo; `5382030051262865989` green MBC 3 TV logo
+- **twisted** (1): `5357037430409024930` blue twisted spin cube fruit
+- **twitch** (4): `5949322779261144670` purple Twitch logo; `5212998216009659081` dark purple Twitch logo; `5215542223923325458` pixel STREAMING Twitch sign
+- **twitter** (5): `5289772255369243701` blue Twitter bird; `5215371116721219624` blue Twitter logo circle; `5357096408899932458` 3D dark blue Twitter button; `5895661346195771163` blue Twitter logo dark circle
+- **two** (27): `5224607267797606837` two red lightning bolts; `5357524282131916310` two frogs holding a gift at night; `5375461560208636972` teal dice two; `5289886235211344606` two purple blue stars
+- **typing** (4): `5845693314422017237` green frog typing on keyboard; `5305794398938735107` blue chat typing bubble; `5440889232275036277` blue chat bubble typing; `5974397103277870813` blue line typing message bubble

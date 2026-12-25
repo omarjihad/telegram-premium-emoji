@@ -1,0 +1,75 @@
+# Words: h
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **hacker** (1): `5832202637461687208` green hacker frog with sunglasses matrix
+- **haha** (2): `6025991935519365511` beige frog smoking HAHA CLASSIC; `5260542576263464098` yellow duck smoking HAHA CLASSIC
+- **hair** (28): `5339493519797035553` red clown frog with rainbow hair; `5832636231590087941` clown frog rainbow hair; `5915980415566352691` cartoon portrait of smiling man dark hair; `5181710637683705242` white hair anime pirate jumping
+- **half** (5): `5289996229323795494` yellow battery half; `5839317001679409765` Real Madrid badge half animated; `5818835608314844901` half moon half sun; `5289805184883501377` blue half shape
+- **halloween** (2): `5398066445533847819` orange halloween pumpkin
+- **halo** (3): `5291736451287886298` orange angel with halo; `5375124632909150982` black cat angel with halo and wings; `5289679849147903691` angel teddy bear with halo and wings
+- **hammer** (4): `5305612154886465341` grey anvil hammer icon; `5213224006735376143` hammer BANNED sign; `5449453637581453726` builder teddy bear with hammer; `5213214428958306222` hammer and wrench outline
+- **hamster** (1): `6219963082492351956` white hamster with hearts
+- **hand** (46): `5224736245665511429` hand microphone; `5990005031611407075` black figure with white hand and money; `5370900395134592037` red stop hand icon; `5852477382769776900` hand pointing up outline
+- **handbag** (2): `5989944236349332347` black luxury handbag; `5294445901341811600` orange luxury handbag
+- **handle** (2): `6251458751983787256` long sword part 5 handle; `5873256275634037226` neon light sword red handle
+- **handprint** (1): `5931569415979013014` dark red handprint with skull
+- **hands** (27): `5989944257824168376` black clapping hands; `5904512599482965157` hands counting green money; `5999265900224584419` white gloves making heart hands; `5217527426527035867` hands covering face with money
+- **handshake** (4): `5989882242791381239` black handshake; `6048341772801678558` black hand and blue hand handshake; `5319135336159256541` handshake; `5318793817539748218` business team handshake
+- **hangers** (1): `5323414004054366857` pink t-shirts on hangers
+- **hanging** (3): `5321391598443962485` SOLD hanging sign; `5776006271748545679` yellow MRKT hanging banner; `6007870794187673399` blue line hanging sign
+- **happy** (9): `5204205378572689336` blue frog happy; `5832614688034131571` green frog wide eyes happy; `5404431410972864937` HAPPY B-DAY candle; `5393223375986400454` happy straw hat boy with sparkles
+- **hash** (1): `5318791476782571940` red orange words HASH TAG
+- **hashtag** (6): `5370617382559592359` purple hashtag icon; `5321103126965526028` yellow hashtag speech bubble; `5332385366102018703` fire hashtag; `5449555539975481957` paper hashtag blue
+- **hat** (40): `5269531045165816230` clown face with green hat; `6025908170772192354` gold frog top hat with red heart; `5875217185902698174` black ribbon badge face with hat; `5312226980047917883` blue frog birthday party hat
+- **hay** (1): `5357401888448861375` Hay Day chicken icon
+- **hd** (1): `5463172540513920482` purple beIN Sports HD logo
+- **head** (20): `5289614776098370015` bear head with green X eyes; `5373068292762116598` black eagle head tattoo; `5848259261028634661` green frog head in blue shirt from behind; `5931604492976919205` grey cat holding head shocked
+- **headphones** (5): `5456185161299297081` blue frog with headphones; `5845740017896394081` green frog with headphones; `5323359973365784232` robot BOT with red headphones; `6217456475153897213` white bunny with headphones
+- **headscarf** (1): `5244441955051514167` painting of bearded man in black headscarf
+- **headset** (2): `5850475451268469732` green gamer frog red eyes headset; `5321100459790838211` blue support robot with headset
+- **heart** (161): `5337080053119336309` heart in speech bubble; `5390981622101223272` green frog hugging pink heart; `5987569093664841953` black heart with question mark; `5303047209007232478` pink heart icon
+- **heartbeat** (1): `5308018680896952933` heartbeat pulse line
+- **hearts** (16): `5375578507873132592` dark red hearts card icon; `5963130317433739204` two pink hearts; `5913508056297115807` two red hearts; `5470080737711502911` red hearts with sparkles
+- **heel** (1): `5224294190451538499` red high heel shoe with price tag
+- **heels** (1): `5294461797015777032` pink high heels with butterfly wings
+- **hello** (1): `5825753765541580659` green frog waving hello
+- **helmet** (8): `5990095685486123587` black cat-ear motorcycle helmet; `5341458544644334026` black PUBG character with helmet; `5848141969766747959` frog engineer with helmet and computer; `5956201444263597935` worker frog with helmet and wrench
+- **help** (1): `5974229895906069525` blue line question circle help
+- **herb** (1): `5438548896005520451` plastic bag with green angry herb
+- **here** (1): `5422454549740790142` grey Russian text your logo here
+- **hero** (2): `6012468526613272811` black caped hero frog on roof; `6220006517496615978` bat costume hero with cute white cat
+- **hexagon** (17): `5292179202286563408` gold hexagon crown; `5190715990102520321` white blue hexagon emblem; `5328272518304243616` white circle hexagon loading; `5181744220032992233` white and dark hexagon gems
+- **hexagons** (1): `6014928975938195798` blue hexagons logo
+- **hiba** (2): `4947675425888272872` blue name HIBA; `4947684930650899309` gold name HIBA
+- **hibiscus** (1): `6282973740238116075` pink hibiscus flower
+- **hiding** (1): `5933808554229110556` monkey hiding face with many hands
+- **high** (2): `5224294190451538499` red high heel shoe with price tag; `5294461797015777032` pink high heels with butterfly wings
+- **hips** (1): `5848065364730055999` green frog standing hands on hips
+- **hockey** (1): `5199453551310441401` white hockey mask
+- **hodl** (1): `5368375328026666147` green label HODL
+- **holder** (1): `5294022250062703366` candle on holder
+- **holding** (39): `5357524282131916310` two frogs holding a gift at night; `5990051327063890003` black figure holding money fan; `6010386880518955019` black hooded figure holding Telegram flag; `5958353935843465685` hand holding red heart
+- **hole** (1): `5274019968889950945` black hooded dog in hole waving
+- **holographic** (1): `5215673679987355184` blue holographic rock
+- **home** (2): `5471946394195470414` paper house home; `6008131872364694876` blue line house home
+- **hood** (2): `5832184130447609502` green frog in blue hood; `5915980836473147537` red hood with white mustache mask
+- **hooded** (22): `6010180271117180009` black hooded and dark red frogs hugging; `5219868462876229629` black hooded dog sitting Telegram; `5429349728892522445` galaxy dark blue hooded dog toy; `6010223628812032181` black hooded figure looking at phone
+- **hoodie** (1): `5321174990358323579` yellow hoodie
+- **hookah** (1): `5933724398639910964` yellow hookah shisha
+- **horn** (1): `5330523175656632877` party horn with confetti
+- **horned** (15): `5321362835047985289` dark red horned skull emblem; `5357260867492663006` green horned dragon cube fruit; `5372930329822659547` black horned cat white eyes; `5357305754195873904` dark blue horned cube fruit
+- **horns** (3): `5965483152058093747` wild cat with horns roaring; `5375390534334447530` black cat with white horns; `5262817744994208381` black bat with white horns
+- **horse** (4): `5931615552517705480` black horse running; `5307918659698564533` orange chess horse outline; `5379808015572571742` brown toy horse; `5931697573508158351` black horse rearing
+- **hot** (3): `5292173030418559633` yellow word HOT; `5958595106847070339` word HOT with fire; `5294152950212488707` red hot chocolate mug with cream
+- **hourglass** (4): `5307773751796964107` black hourglass with arrows; `5215327832040811010` black white pixel hourglass; `5325583469344989152` purple hourglass; `5212985021870123409` red pixel hourglass
+- **hours** (1): `5292128178075086393` 24 hours clock
+- **house** (8): `5416041192905265756` orange house; `5321047159246691991` house with trees; `6289485542019046161` black upside down house outline; `5294122623448411968` snow globe with house
+- **hq** (1): `5854908488878133029` blue line HQ file
+- **hryvnia** (1): `5366270132626697534` pink hryvnia icon
+- **hso** (1): `4947674554009912267` gold name HSO
+- **huawei** (1): `5958384589025057390` red Huawei store logo
+- **hugging** (62): `5390981622101223272` green frog hugging pink heart; `5987922011127552408` black white frog hugging heart; `6010434481641497524` blue frog hugging arch logo; `5278427266760606550` red frog hugging black dog
+- **hummingbird** (1): `6035097953381649764` blue red hummingbird logo
+- **hungry** (1): `5837103989715375061` hungry face with fork and knife
+- **hyper** (3): `5184175575249454047` purple Arabic word هايبر hyper; `5357515627772795233` gold Hyper boost coin with D; `5357105273712432346` gold HYPER BOOST badge

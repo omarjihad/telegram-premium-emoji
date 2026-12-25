@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telegram-premium-emoji"
+version = "1.0.0"
+description = "Find Telegram premium (custom) emoji IDs by meaning, in English or Arabic. Works offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "omarjihad" }]
+keywords = ["telegram", "telegram-bot", "custom-emoji", "premium-emoji", "aiogram", "arabic"]
+
+[project.urls]
+Homepage = "https://omarjihad.github.io/telegram-premium-emoji/"
+Repository = "https://github.com/omarjihad/telegram-premium-emoji"
+
+[project.scripts]
+telegram-premium-emoji = "telegram_premium_emoji.__main__:main"
+
+[tool.setuptools]
+packages = ["telegram_premium_emoji"]
+
+[tool.setuptools.package-data]
+telegram_premium_emoji = ["emoji.tsv", "roles.json"]

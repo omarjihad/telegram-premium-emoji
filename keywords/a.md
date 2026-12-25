@@ -1,0 +1,79 @@
+# Words: a
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **aalsh** (1): `4951734242997437145` blue name AALSH
+- **above** (1): `5859227881653145513` coffee cup from above
+- **ac** (1): `5395623652819481940` AC Milan football club badge
+- **account** (1): `5184139325725475802` purple Arabic word حساب account
+- **activity** (1): `5895221391220804630` colorful activity rings
+- **ada** (1): `6032707859916000779` blue Cardano ADA logo
+- **add** (6): `5789844385793314484` blue line add user circle; `5974165668965125715` blue line add quote message; `5972273671446727832` blue line add photo camera; `5974122470184063756` blue line add emoji face
+- **adel** (1): `4945221144136385178` gold name ADEL
+- **adidas** (2): `5958376024860266480` blue Adidas logo; `5958311256753443656` blue Adidas trefoil logo
+- **admin** (3): `5368424251999134211` orange label ADMIN in Russian; `5972226216353074147` blue line shield star admin; `5974054936118300076` blue line add admin shield star
+- **advisory** (1): `5947480478809329989` PARENTAL ADVISORY label
+- **af** (1): `5357484815677410592` blue AF letters logo
+- **age** (1): `5305380969681825315` red 18 age icon
+- **agent** (1): `5318833451497955087` customer support phone agent
+- **aiming** (1): `5931765335207187475` soldier aiming rifle
+- **airplane** (5): `5291768337125093697` orange airplane circle; `5332498907857429304` airplane with dotted path; `5258282122090681045` gold airplane trophy; `5895245056490605857` blue airplane outline
+- **al** (2): `5816630692364161253` white blue bank Al Rajhi logo; `5357515198276064593` blue Al Rajhi Bank logo
+- **alarm** (4): `5395695537687123235` red alarm siren; `5213349767672769194` red alarm clock; `5215394081911351762` red black alarm clock
+- **alert** (1): `5321490326857195357` red exclamation alert ringing
+- **ali** (2): `4943031088772547227` gold name ali; `4944991612494152374` white name ali
+- **align** (1): `6010548023396928773` blue line align center text
+- **almost** (1): `5289562446216835198` green battery almost full
+- **aloosh** (1): `4940987539038144022` gold name ALOOSH
+- **amazed** (1): `5221995880437029003` amazed blue frog with sparkles
+- **ambulance** (1): `5321454081628184089` ambulance delivery truck with clock
+- **among** (1): `5357069994851061794` Among Us red character icon
+- **ampersand** (1): `5449823687668673142` paper ampersand
+- **ancient** (2): `5956194894438471038` ancient Persian king emblem black white; `6010228726938211023` ancient king grey statue
+- **android** (4): `5409338054626274317` green Android icon; `5321074032857064565` dark blue word ANDROID part 1; `5323302029961993355` dark blue word ANDROID part 2; `5323800473801595104` dark blue word ANDROID part 3
+- **angel** (19): `5291736451287886298` orange angel with halo; `5375124632909150982` black cat angel with halo and wings; `6219826691510899842` white angel wing; `5289679849147903691` angel teddy bear with halo and wings
+- **angry** (19): `5292285610101320314` angry bomb on yellow star; `6012666056454183486` blue frog with red cap angry; `5222124660736431907` angry blue frog in fire; `5832259807771364340` green frog angry
+- **animal** (1): `5929487954568289296` round seal animal portrait
+- **animated** (3): `5839317001679409765` Real Madrid badge half animated; `5812022965549667756` Manchester City badge half animated; `5929398224111539729` Barcelona badge yellow animated
+- **anime** (22): `5846212335449935664` green frog watching anime laptop; `5183940803747120119` anime pirates fighting blue red; `6219948342164590955` white hair anime girl at table; `5260373152688540294` dark smiling anime boy
+- **annoyed** (1): `5771497256167413008` green frog looking up annoyed
+- **anonymous** (1): `5341808837882028707` anonymous suit with globe emblem
+- **another** (1): `6077614581969067688` black text From another point of view
+- **anvil** (1): `5305612154886465341` grey anvil hammer icon
+- **apostrophe** (1): `5456258523635656833` paper apostrophe
+- **app** (5): `6046543654678433005` green Cash App dollar logo; `5318846800256311978` phone with app icons; `5184202629248451680` BOUNTY RUSH game app picture; `5974098293813152457` blue line app grid
+- **apple** (16): `5411292178846608350` black Apple icon; `5289952914578616305` blue Apple logo; `5924885312995072085` Apple shield logo; `5332561309437270889` black Apple logo
+- **arab** (2): `4938256747291739144` gold TELETHON ARAB logo; `5429446125138512793` Arab scarf hooded dog toy
+- **arabia** (1): `5292291760494489227` Saudi Arabia flag
+- **arabic** (218): `5918278480767752318` red Arabic breaking news sign; `5373278393972302596` black crossed swords with Arabic calligraphy; `4938633660736733857` orange Arabic name علش; `5969901805822283934` green neon Arabic word كفتار
+- **arc** (3): `5307581225592954663` blue arc loading; `5309799327093236710` green arc loading; `5309893756244206277` cyan arc loading
+- **arch** (6): `5375149844367191216` dark blue arch icon; `6010434481641497524` blue frog hugging arch logo; `5875084071981293244` dark blue arch Portals logo; `5456369651619499139` blue frog under white arch
+- **arching** (1): `5258440017973380560` golden cat arching
+- **archive** (1): `5974220038956124904` blue line archive box down
+- **argentina** (1): `5201835458568398557` Argentina shirt MESSI 10
+- **arm** (1): `5321245393462259565` gold muscle arm trophy
+- **armchair** (2): `6012783798687635818` blue frog in armchair drinking; `5971844776012551840` rich frog in armchair
+- **arms** (9): `5904662837438979265` blue frog arms crossed; `5832553695203560711` green frog arms up cheering; `4936195210234299252` Iraq eagle coat of arms; `5933575101281735599` man in black arms crossed
+- **arrow** (67): `5416117059207572332` blue right arrow; `5990026957419453239` black down arrow; `5323491626998344414` light blue double arrow logo icon; `6010608968982863617` blue frog riding green up arrow
+- **arrows** (15): `5449683594425410231` green triple up arrows; `5951907756867853736` red neon up arrows; `6037400506823871682` purple swap arrows logo; `5197208747998483054` star and TON exchange arrows
+- **arsenal** (1): `5420558807010912272` Arsenal football club badge
+- **art** (1): `5181490675228607415` gold lion head line art
+- **asiacell** (4): `5184180849469293711` red Arabic word اسياسيل Asiacell; `5814330694427479992` red Asiacell logo square; `5183779703818814840` red Asiacell logo circle
+- **asta** (1): `4947455218620040018` gold name ASTA
+- **asterisk** (1): `5451676150013108608` paper star asterisk orange
+- **astronaut** (5): `5258454083991275148` astronaut frog with tablet; `5292259994916367543` gold astronaut circle; `6012376146161703364` black white astronaut flying; `6019617667181190094` astronaut in space bowl
+- **at-sign** (5): `5408916348967348391` blue at-sign icon; `5292252487313533574` 1000 at-sign counter; `5467719386167023241` blue square at-sign; `5442960776606264391` paper at-sign
+- **atom** (3): `5287238684226104614` dark Cosmos ATOM coin; `6034859771675282090` blue Electrum atom bitcoin logo
+- **attachment** (1): `5972261808747057065` blue line paper clip attachment
+- **attack** (1): `5181897421516440555` anime pirate with red cape attack
+- **attention** (7): `5386748433614774807` red attention banner in Russian part 1; `5388773283061571233` red attention banner in Russian part 2; `5386681118592343902` red attention banner in Russian part 3; `5386866759963781146` red attention banner in Russian part 4
+- **auction** (1): `5411180428092533606` grey auction gavel icon
+- **auctioneer** (1): `6025966663931796352` green frog auctioneer with gavel
+- **audio** (1): `6019094922416623066` blue line bluetooth audio
+- **auto** (1): `5976383044615934151` blue line trash with fire auto delete
+- **avatar** (2): `5321137001372589774` man user avatar; `5318754978150490106` woman user avatar
+- **aviator** (1): `5341502701203103643` black aviator sunglasses
+- **award** (3): `6012595795084189055` blue frog with golden award statue; `5364238222253631309` golden ball football award; `5294409866566199716` gold award statue
+- **away** (3): `5832330099206131916` green frog turned away drooling; `5474140847605819679` paper word away; `5832181050956057704` green frog turned away
+- **awning** (1): `5321391065868016022` shop store with red awning
+- **axe** (1): `6283044186291705308` axe

@@ -1,0 +1,17 @@
+name: Add a pack
+description: Suggest a premium emoji pack · ضيف حزمة
+labels: [pack]
+body:
+  - type: input
+    id: link
+    attributes: { label: "Pack link · رابط الحزمة", placeholder: "https://t.me/addemoji/NAME" }
+    validations: { required: true }
+  - type: textarea
+    id: about
+    attributes: { label: "What is in it? · شنو بيها؟" }
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Content
+      options:
+        - { label: "The pack has no hate symbols, nudity or self-harm", required: true }

@@ -1,0 +1,144 @@
+# Words: p
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **p2p** (11): `5440419298428346042` P2P PRIVATE blue banner part 1; `5442912303605373022` P2P PRIVATE blue banner part 2; `5442884519461936750` P2P PRIVATE blue banner part 3; `5442756288918346705` P2P PRIVATE blue banner part 4
+- **pac-man** (2): `5289667239123889571` black pac-man eating dots; `5895686965675691262` white pac-man eating dots
+- **pacifier** (1): `5325608341500622919` gold pacifier with diamond
+- **pack** (4): `5931524052534432096` red cigarette pack; `5258372389418338947` red white cigarette pack; `5933554451078975411` white cigarette pack; `5258234529558071424` pink cigarette pack
+- **package** (1): `5318851915562360318` cardboard box package
+- **packing** (1): `5258127189735411248` ninja frog packing boxes on conveyor
+- **pad** (1): `6019163762152444232` blue line phone dial pad
+- **padlock** (6): `5296369303661067030` purple padlock; `5990103579636014511` black padlock; `5409044699770026104` gold padlock star icon; `5765140653029724793` gold padlock with star
+- **page** (1): `5321434612541431040` blue blog page with pencil
+- **paint** (6): `5370854490524136160` teal paint brush icon; `5334775631366331709` Iraq flag brush paint; `5931258335792730971` bald warrior with red face paint; `5974572969303739894` blue line paint palette
+- **painter** (2): `6026324151239711179` black frog painter; `5776026780217382408` painter frog with red beret
+- **painting** (2): `5244441955051514167` painting of bearded man in black headscarf; `5321419189313871710` hand painting red nails
+- **pair** (1): `6154262396534790324` white angel wings pair
+- **pajamas** (1): `5958698108752762347` sleepy frog in purple pajamas
+- **palestine** (2): `5969941877867158169` Palestine flag; `5296400656922326643` Palestine fist with flag
+- **palette** (1): `5974572969303739894` blue line paint palette
+- **palm** (1): `5188468322047371084` paper sunset palm vacation
+- **pan** (1): `5224273823716645461` blue frog throwing pan
+- **pancakeswap** (1): `6035140250219580246` brown PancakeSwap bunny
+- **panda** (1): `5460633978618808998` panda grey frog hugging green heart
+- **paper** (91): `5305265301917549162` grey paper clip; `5990240193955765054` black paper plane Telegram; `5409376932670236393` blue paper clip icon; `5857094107540753851` white Telegram paper plane
+- **parental** (1): `5947480478809329989` PARENTAL ADVISORY label
+- **parents** (1): `5319254319638257831` family parents with child
+- **party** (12): `5461151367559141950` purple party popper confetti; `5409084853419273954` pink party popper icon; `5312226980047917883` blue frog birthday party hat; `6039450116757131543` frog with party hat
+- **paste** (1): `5972158252790582632` blue line clipboard paste
+- **path** (1): `5332498907857429304` airplane with dotted path
+- **pattern** (4): `5461095245221495281` beige star pattern frog hugging heart; `5305658201230845328` dark egg pattern icon; `5954182165389382884` golden star trails pattern; `5332518162195816960` blue snowflake pattern
+- **patterned** (1): `5332653226032374977` red patterned heart
+- **pause** (1): `5359543311897998264` blue pause button
+- **paws** (2): `6219767133199407324` cat paws in the dark; `5260251265811647329` cat with paws up
+- **pay** (2): `5816655216627420526` green purple STC Pay logo; `5440869904922204230` PAY GO logo
+- **paying** (1): `5832391435634085121` green frog paying with card at laptop
+- **payment** (6): `5989970482894476668` PAYMENT METHODS banner part 1 wallet; `5992476394448231424` PAYMENT METHODS banner part 2; `5992141807905937664` PAYMENT METHODS banner part 3; `5989892765461256426` PAYMENT METHODS banner part 4
+- **paypal** (4): `6046303600366325042` blue PayPal logo; `5183980622388921054` grey Arabic word بايبال PayPal; `5814536569389846293` dark blue PayPal logo
+- **peace** (2): `5215315200541992389` purple neon peace hand; `5830144278680048124` kissing face peace sign
+- **pearl** (2): `6217298931458513255` gold sun with pearl; `6163694917810918223` pearl white bow
+- **peeking** (2): `5456158077235531537` blue frog peeking; `6048850876750110618` black figure peeking waving
+- **pen** (5): `5321324919076691408` blue notepad with pen; `5307993121546602743` black gold fountain pen; `5258407449236376533` blue purple vape pen; `6010509600619499098` blue line pen tool circle
+- **pencil** (11): `5395444784611480792` orange pencil; `5215672443036772796` paper note and pencil; `5318899005583793901` yellow pencil writing; `6037541944391902618` yellow pencil
+- **pendant** (4): `6181223684368241913` black rose cameo pendant; `5877707631279216165` jar with pink soap and pendant; `6183770827608036232` dark red rose pendant; `5922356217207854950` gold pendant necklace face
+- **pendulum** (1): `5332688706757206999` red blue pendulum balls loading
+- **penguin** (2): `5943030561978194480` penguin wizard with wand; `5942770853895739053` white penguin in red jacket
+- **pentagram** (1): `6163180694261470246` black star pentagram circle
+- **peony** (2): `6089301626068145292` dark red peony flower; `5294441992921574999` pink peony flowers in vase
+- **people** (4): `5319106456799158575` group of three people; `5321052832898490357` four people group; `5318834516649844881` business people talking; `5321227547873124806` people exchange circle
+- **pepsi** (1): `5404722953352912964` Pepsi logo
+- **percent** (9): `5229064374403998351` teal percent sign; `5989901514309638787` black percent sign; `5373007939881707113` grey percent icon; `5465184569483372120` blue square percent
+- **perfume** (1): `5294260161186127696` perfume bottle number 5
+- **persian** (2): `5956194894438471038` ancient Persian king emblem black white; `6046524331620569211` Persian winged emblem
+- **person** (11): `5328015949842918281` gold person with star icon; `6219644000781997241` person in black suit on runway; `5258110649816352388` person playing electric guitar black white; `5974416568069655298` blue line person raising hand
+- **pet** (1): `5294428807371975193` red virtual pet toy
+- **petal** (1): `5253980970041747038` green flower with red petal
+- **petals** (2): `5289558177019341804` colorful hexagon petals; `5307675706283533118` colorful flower petals loading
+- **petrol** (2): `5316767645243023324` petrol blue verified badge; `5316813670112568812` petrol blue verified badge rounded
+- **pharaoh** (1): `6012751934325264976` golden pharaoh mask
+- **phoenix** (2): `5931583486291873493` red phoenix bird; `5931618520340106799` black phoenix eagle
+- **phone** (15): `6010223628812032181` black hooded figure looking at phone; `5847950190887046211` green frog on phone; `5319132784948681967` phone with star rating and finger; `5183886429461152882` phone in hand with social reactions
+- **photo** (20): `5773639813487924348` old photo soldier frog; `5321052386221890541` blue photo camera; `6282785951383032941` dark photo of person lying on ground; `5258474691244361770` black white photo torso lifting shirt
+- **photos** (1): `5895654525787705071` Apple Photos flower logo
+- **piano** (2): `5330420418564106772` black frog playing piano; `6109273357138532087` black white photo woman at piano
+- **picker** (1): `5859662339069971619` blue line color picker dropper
+- **picture** (3): `5184202629248451680` BOUNTY RUSH game app picture; `6109204229639902843` black white photo of framed picture; `5181930063267890152` 2024 i5 Arabic bot game picture
+- **pie** (3): `5372978828593340819` colorful pie wheel; `5321268483206423031` blue globe pie; `5974534868648856687` blue line pie chart
+- **pill** (2): `5341641918273036691` blue pill capsule; `5974224694700674406` blue line pill medicine
+- **pillow** (1): `5850236363324001582` sleeping green frog with pillow
+- **pills** (1): `5773894045487077132` green frog covered in pills
+- **pin** (13): `5397782960512444700` red push pin; `5305331135176286109` orange pin icon; `5465298472016059249` blue push pin; `5213260226194583825` cyan push pin
+- **pinata** (1): `5314589624377554054` colorful donkey pinata
+- **pinching** (1): `6163493372175588239` yellow face pinching Arabic text
+- **pink** (172): `5217822164362739968` orange crown with pink gem; `5199528206431981121` pink sparkly frog dancing; `5409084853419273954` pink party popper icon; `5289556622241180439` pink Apple logo
+- **pinned** (6): `5442907849724306394` Russian banner read the pinned part 1; `5976688884942114037` blue line pinned list; `5443013651948672524` Russian banner read the pinned part 2; `5443120416245716885` Russian banner read the pinned part 3
+- **pinterest** (1): `5357300991077142011` 3D red Pinterest button
+- **pipe** (1): `5773770758450845376` detective frog with hat smoking pipe
+- **pirate** (7): `5289645863071655891` black pirate skull flag; `5960940356559181365` pirate frog with hat; `5181710637683705242` white hair anime pirate jumping; `5359736903253905057` fire pirate hat cube fruit
+- **pirates** (2): `5183940803747120119` anime pirates fighting blue red; `5181806853541069829` anime pirates with fire and ice
+- **pixel** (20): `5913446058444198736` gold pixel star; `5213430392798851273` pixel game controller; `6163653887988340400` pixel yellow faces; `5431862469444249940` paper letter G purple pixel
+- **plane** (9): `5990240193955765054` black paper plane Telegram; `5857094107540753851` white Telegram paper plane; `5319250406923051255` blue paper plane; `5183777212737782973` blue Telegram plane with 1 notification
+- **planet** (14): `5373321201911340818` gold planet circle; `5357213330794632473` purple planet cube fruit; `6296585389247305191` black galaxy planet with stars; `5258089552936994416` black planet with rainbow rings
+- **plant** (2): `5776263192397223030` farmer frog with plant; `5318966866067071395` hands holding plant in soil
+- **plants** (1): `5359801125899883074` Plants vs Zombies 2 icon
+- **plastic** (1): `5438548896005520451` plastic bag with green angry herb
+- **play** (2): `5348125953090403204` red play button; `5918256683808725399` Google Play logo
+- **player** (6): `5943003589583574304` football player celebrating; `5201849851003807728` black winged player CR7; `5296356358629646853` orange blue record player; `5258494916245359398` purple blue record player
+- **playing** (7): `5330420418564106772` black frog playing piano; `5990037750672267707` black playing cards; `5766987244153871994` blue frog playing gamepad; `5847925855602347660` green frog playing cards
+- **playstation** (1): `5780801546899950862` blue PlayStation logo
+- **pleading** (3): `6242127952713095920` yellow pleading face big eyes; `5902194554093705005` melting pleading face; `5830155849321944665` pleading cat face
+- **plug** (1): `5215321329460325304` blue number 2 with plug
+- **plum** (4): `5314483925232395782` dark plum verified badge; `5294251085920233518` purple shiny plum; `5314740549528330619` dark plum verified badge rounded; `5318820089854697534` dark plum star
+- **plumbob** (1): `5215621964286142449` green metal plumbob gem
+- **plus** (6): `5397916757333654639` green plus sign; `5989994624905648835` black plus sign; `5215192162613866090` purple square plus sign; `5321393101682515019` cart with medical plus
+- **pocket** (1): `5902523720387272528` knife in blue pocket
+- **podium** (1): `5963144306142224370` cartoon man with trophy on podium
+- **point** (5): `5300905931586940140` dark four point star logo; `5375077379678970906` white four point star; `6296041508948679185` black eight point star; `6296286085861348720` black four point star sparkle
+- **pointed** (1): `4951992555215520574` brown pointed star
+- **pointing** (17): `6028068526437177680` red white frog with red cap pointing; `5852477382769776900` hand pointing up outline; `5832563590808211234` yellow hand pointing up; `6008018850300302465` man in tuxedo pointing
+- **poison** (1): `5294475296097985110` green poison bottle with skull
+- **police** (13): `5292014795233466480` frog police officer; `5215432191156169379` purple police siren light; `5213469773353986419` magenta police siren light; `5213419616725903784` red police siren light
+- **polish** (1): `5321231336034278835` nail polish bottles
+- **polkadot** (1): `6032898101197409708` pink Polkadot logo
+- **polygon** (2): `5323519419731716155` blue polygon logo icon; `6035077024006015974` purple Polygon logo
+- **pool** (2): `6010173167241271798` man relaxing in pool bath; `5456580397074778248` crying blue frog in tears pool
+- **poop** (1): `5429319870279875032` smiling poop with flies
+- **popcorn** (1): `6012605591904590630` brown frog with popcorn and 3D glasses
+- **popper** (6): `5461151367559141950` purple party popper confetti; `5409084853419273954` pink party popper icon; `5215628200578655810` green party popper confetti; `5193018401810822951` party popper with confetti
+- **popping** (1): `5296397942503007722` champagne bottle popping
+- **portal** (1): `5357257087921444079` blue spirit portal cube fruit
+- **portals** (2): `6037288206313987147` blue frog jumping through portals; `5875084071981293244` dark blue arch Portals logo
+- **portrait** (20): `5332634624529047787` black white man portrait icon; `5915980415566352691` cartoon portrait of smiling man dark hair; `5183838824043644349` red portrait of old king in uniform; `6219873781532333830` dark portrait of woman
+- **portugal** (1): `5202078772760686433` Portugal shirt RONALDO 7
+- **post** (1): `5213279373158789247` orange New Post label
+- **postage** (1): `5253542346506662509` white dove on postage stamp
+- **pot** (2): `6048372885544770794` black figure green eyes with pot of gems; `5384273407170868743` pot of gold with green hat
+- **potion** (1): `5296319202867569954` pink love potion bottle
+- **potions** (1): `5181869250825946260` game potions EXP and BOUNTY medals
+- **pound** (2): `5290017777174722330` purple pound sign; `5364303011835323416` purple pound icon
+- **pr** (1): `5183796587335255227` grey letters PR Arabic word سراقين
+- **praying** (2): `5325650857381893561` blue frog praying; `5215561710189947188` praying hands
+- **premier** (1): `5363852718874042817` purple Premier League lion
+- **premium** (6): `6046186309104438312` pink blue premium star; `5319028808085415529` purple pink premium star; `5895217654599257520` purple blue premium star; `5972187557352443077` blue line premium star solid
+- **presentation** (1): `5321120603187454433` presentation board with money chart
+- **price** (2): `5224294190451538499` red high heel shoe with price tag; `5183901071004665015` purple Arabic word السعر price
+- **princess** (1): `5774084170804367871` princess frog with gold crown
+- **printer** (1): `6048426379362443459` black yellow money printer
+- **prisoner** (1): `5339475145926943115` prisoner frog with duck soldier
+- **private** (10): `5440419298428346042` P2P PRIVATE blue banner part 1; `5442912303605373022` P2P PRIVATE blue banner part 2; `5442884519461936750` P2P PRIVATE blue banner part 3; `5442756288918346705` P2P PRIVATE blue banner part 4
+- **products** (1): `5321067702075269289` cleaning products bottles
+- **profile** (1): `5974038293120027938` blue line user profile circle
+- **programmer** (1): `5321060112868056372` programmer with laptop
+- **prohibited** (2): `5240241223632954241` red prohibited sign; `5972201876773408053` blue line prohibited block circle
+- **propeller** (1): `5210731353745693605` silly blue frog with propeller hat tongue out
+- **pubg** (4): `5341458544644334026` black PUBG character with helmet; `5357194239665000219` PUBG Mobile game icon; `5343609760618912750` black white PUBG logo; `5343777612235808864` orange PUBG Mobile logo
+- **puffed** (2): `5773917805246158598` green frog puffed cheeks; `5922439891760714278` laughing crying puffed cheeks face
+- **pulling** (1): `5798535149037557695` face pulling eyes down
+- **pulse** (5): `5308018680896952933` heartbeat pulse line; `5321121689814179962` purple heart with pulse; `5895443668663275064` yellow radar pulse circle; `5974082402434157917` blue line pulse wave
+- **puma** (2): `5381968740604715009` black Puma logo; `5384146774355091029` red Puma logo
+- **pumpkin** (3): `5398066445533847819` orange halloween pumpkin; `5418106084332184694` zombie teddy bear with pumpkin
+- **puppet** (1): `5832194502793629415` frog puppet lying down
+- **puppy** (1): `5226506532400674396` puppy dog in green gift box
+- **purple** (179): `5222079954421818267` purple word EPIC; `5298546761885848172` orange and purple frogs; `5370617382559592359` purple hashtag icon; `5289665684345727164` purple Discord logo
+- **push** (5): `5397782960512444700` red push pin; `5465298472016059249` blue push pin; `5213260226194583825` cyan push pin; `5974352611711651172` blue line push pin

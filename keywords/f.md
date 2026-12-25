@@ -1,0 +1,82 @@
+# Words: f
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **face** (113): `5461117441612462242` yellow smiling face; `5990267733286067220` black laughing face tongue out; `5370814165076191032` orange smiling face icon; `5292166880025390644` black robot face with green eyes
+- **facebook** (4): `5289560041035148651` blue Facebook logo tilted; `5213434627636604405` blue Facebook logo circle; `5393290819857850806` Facebook logo circle; `5357074929768485183` 3D Facebook button
+- **facepalm** (1): `5278254222528255546` red ninja frog facepalm
+- **faces** (6): `5931372504613393084` many laughing emoji faces; `6163653887988340400` pixel yellow faces; `5962952540147422832` two thinking faces; `5931578040273342586` many laughing emoji faces small
+- **fake** (3): `5449875686837726134` orange word FAKE; `5215232303378211127` red words FAKE NEWS; `5810152846594675873` stone head with fake nose glasses
+- **falcon** (1): `5357313635460862845` brown falcon bird cube fruit
+- **falling** (6): `6012611252671487717` blue frog falling on red down arrow; `5456468092269921247` blue frog falling with red down arrow; `5951727492795470854` many falling gold stars; `5935792167694899372` falling white snow dots
+- **family** (1): `5319254319638257831` family parents with child
+- **fan** (2): `5990051327063890003` black figure holding money fan; `5339413362822357610` red white fan emblem
+- **fangs** (1): `5294223327546599315` red vampire lips with fangs
+- **farmer** (1): `5776263192397223030` farmer frog with plant
+- **fast** (4): `5773896119956280256` blue ninja frog fast; `5319264966862185379` fast delivery truck; `5357308777852851241` BLOX FRUITS Fast Boats badge; `5895463472757477512` dark blue fast ball logo
+- **fat** (8): `5859533859418279473` fat blue shirt frog; `5775976335826491389` fat blue frog waving; `5776104497650603182` fat blue frog with red phone; `5778405887156691085` two fat blue frogs
+- **fc** (2): `5332268981078204632` FC Barcelona football club badge
+- **feb** (1): `5257977213772400201` black calendar 2 FEB
+- **fedora** (1): `5832260147073780752` green frog with fedora hat
+- **field** (3): `6219600402568975894` white cartoon character in green field; `6219959118237536783` black hat cartoon character in green field; `6107063901407417375` black bird over field
+- **fight** (1): `5854958847369680815` black FIGHT CLUB cap
+- **fighter** (1): `5181929543576847433` fire fist anime fighter and warrior
+- **fighting** (1): `5183940803747120119` anime pirates fighting blue red
+- **figure** (16): `5990051327063890003` black figure holding money fan; `6010223628812032181` black hooded figure looking at phone; `6048852345628926519` black figure green eyes holding money; `5424917782204547462` black cape cartoon man figure
+- **file** (3): `5321094300807732771` DOCS document file; `5974308936189218317` blue line file document; `5854908488878133029` blue line HQ file
+- **filming** (1): `5845715987554372896` green frog with camera filming
+- **filters** (1): `5974318114534329432` blue line sliders filters
+- **finger** (6): `5978929663869720531` finger heart hand with pink heart; `5319132784948681967` phone with star rating and finger; `5210744041079063997` yellow finger heart hand; `5872904208574845128` laughing face pointing finger
+- **fingerprint** (5): `5375600536760394134` black fingerprint lock icon; `5875219900322029690` yellow fingerprint lock logo; `5789833309072662185` yellow black fingerprint M logo; `5873191198289569029` blue ribbon badge fingerprint logo
+- **fingers** (3): `5960827450458904160` green frog blushing fingers; `5305467350064047192` purple hand tapping fingers; `5438515519814663394` gold hand sign four fingers
+- **fire** (64): `5424972470023104089` fire flame; `5989927820984327321` black fire flame; `5305533376596326292` red fire icon; `5291975693851176440` pink fire flame
+- **fireworks** (1): `5195100606250889609` colorful fireworks
+- **fish** (1): `5325590014875182860` green fish icon
+- **fist** (6): `5296400656922326643` Palestine fist with flag; `5832508842860088429` green frog fist; `5181929543576847433` fire fist anime fighter and warrior; `5181790021564236653` blue hexagon fist icon
+- **fists** (2): `5859481997688180495` excited green frog fists; `6028257633847218854` two fists bump
+- **five** (1): `5375106606931419838` purple dice five
+- **flag** (38): `5460755126761312667` red flag; `5289536092297505237` Iraq flag; `6010386880518955019` black hooded figure holding Telegram flag; `5852774289563981326` purple flag with star
+- **flags** (2): `5305570244595561790` colorful party flags; `5210817072702964322` B DAY purple flags
+- **flame** (12): `5424972470023104089` fire flame; `5989927820984327321` black fire flame; `5291745088467119634` orange laughing flame skull; `5958685305455254372` orange fire flame
+- **flames** (6): `5990238269810415926` black heart with grey flames; `6050770881750243171` purple heart with orange flames; `5373137055188551739` black horned cat red flames; `5989930621303004669` black heart with light grey flames
+- **flamingo** (2): `5800660170006600265` blue frog on flamingo float; `5258467604548318339` pink flamingo float
+- **flare** (2): `6163310870425247270` white light flare; `6296377074743516443` red white light flare
+- **flat** (1): `5915551777830212134` cartoon portrait of man in flat cap
+- **fleur-de-lis** (1): `5373154814878295502` orange fleur-de-lis
+- **flexing** (1): `5832496894261071430` small green frog flexing
+- **flies** (1): `5429319870279875032` smiling poop with flies
+- **flip** (1): `6010381245521858058` blue line mirror flip
+- **flipping** (1): `5994611603079700779` hand flipping gold coin
+- **float** (2): `5800660170006600265` blue frog on flamingo float; `5258467604548318339` pink flamingo float
+- **floating** (1): `5258470752759353832` floating person silhouette arms open
+- **flood** (1): `5391212833075634747` red label in Russian FLOOD
+- **flow** (1): `5974582963692637085` blue line move flow blocks
+- **flower** (19): `5253980970041747038` green flower with red petal; `5961052480975410278` sad green frog with flower; `5307675706283533118` colorful flower petals loading; `5212936673423274058` purple crystal flower
+- **flowers** (7): `5192959294470895031` white flowers bouquet; `6323463401959855994` sketch anime girl with flowers; `5289610343692145581` pink teddy bear with flowers; `5224515325432727134` I LOVE U pink heart with flowers
+- **fluffy** (2): `5949344202558019041` two fluffy toys at the beach; `6220032703912219641` white fluffy cat with bow
+- **flying** (7): `6012376146161703364` black white astronaut flying; `5409186347791425289` white flying bison cartoon; `4952109352556168005` brown eagle flying; `5931619009966379290` red flying dragon
+- **folder** (3): `5321104857837347349` folder binders; `5974141840486567865` blue line folder; `6014820764237171679` blue line folder remove arrow
+- **food** (3): `5321087226996596140` food store on phone; `6007918193446752402` blue line burger food; `5321438503781802311` food ordering phone app
+- **football** (19): `5289639510815026359` football and blue shoe with confetti; `5943003589583574304` football player celebrating; `5332820102691693499` Real Madrid football club badge; `5825774016312383609` black Tractor 1970 football club badge
+- **forehead** (1): `5944771806144501555` laughing face hand on forehead
+- **forest** (3): `5317039258974822545` forest green verified badge; `5316880482623823309` forest green verified badge rounded; `5319111537745469626` forest green star
+- **fork** (2): `6219597104034091614` woman with dark hair holding fork; `5837103989715375061` hungry face with fork and knife
+- **forward** (3): `5974249837439224721` blue line share forward arrow; `5974121443686878290` blue line right turn arrow forward; `5974408347502251601` blue line forward message bubble
+- **fountain** (1): `5307993121546602743` black gold fountain pen
+- **four** (11): `5235942712988961539` four ninja frogs; `5375543125932550466` blue dice four; `5965458447406211428` cartoon man in circle with four arms; `5300905931586940140` dark four point star logo
+- **fox** (1): `5357247918166265448` blue spirit fox cube fruit
+- **frame** (13): `5183986016867845378` gold frame Arabic word وسيط; `5181782015745196972` gold frame Arabic word مميز; `5181554451197986128` gold frame Arabic word مطقم; `5181908412337751697` gold frame Arabic word اللورد
+- **framed** (1): `6109204229639902843` black white photo of framed picture
+- **free** (4): `5406756500108501710` green word FREE; `5321475324536430464` 100% FREE label; `5357560042029603882` Free Fire MAX game icon; `5359581816279813759` black yellow Free Fire crate
+- **freezing** (1): `6010529649526840682` blue frog freezing in ice cave
+- **french** (1): `5958768713720140845` French frog with beret and bread
+- **friends** (1): `5960860100800287659` two frogs friends laughing
+- **frog** (370): `5199528206431981121` pink sparkly frog dancing; `5987922011127552408` black white frog hugging heart; `6010434481641497524` blue frog hugging arch logo; `5949489514186544158` white frog statue
+- **frogs** (12): `5357524282131916310` two frogs holding a gift at night; `6010180271117180009` black hooded and dark red frogs hugging; `5210667869834090640` blue and green frogs looking; `5848357242117557630` two frogs in meeting smoking
+- **front** (3): `5843730419878464962` green frog sad front; `5215344475039084599` grey megaphone front; `5992440763399539920` green frog bald front
+- **frozen** (3): `6026363196787399476` frozen light blue frog; `5258463794912329990` frozen blue cigar smoking; `5258111865292099953` frozen blue CR 7 sign
+- **fruit** (41): `5357430475751181980` BLOX FRUITS Fruit Notifier badge; `6046087752489897718` blue line apple fruit; `5357243898076877596` BLOX FRUITS Fruit Storage badge; `5357247918166265448` blue spirit fox cube fruit
+- **fruits** (8): `5357430475751181980` BLOX FRUITS Fruit Notifier badge; `5355292904887704101` BLOX FRUITS Dark Blade badge; `5357478356046596827` BLOX FRUITS 2x Mastery badge; `5357204624895923292` BLOX FRUITS 2x Money badge
+- **full** (3): `5289562446216835198` green battery almost full; `5321432525187325516` full grocery shopping cart; `5895504390910905719` green battery full
+- **funny** (2): `5391112412445288650` funny face with glasses and mustache; `6282645342743696152` kitten meme not funny i cried
+- **fur** (2): `6089103769809722078` woman eyes with white fur hat; `5265000004992402454` white fur hat

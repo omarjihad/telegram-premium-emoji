@@ -52,7 +52,7 @@ def sheet(files, out):
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("words", nargs="*", help="words to find in the description")
+    a.add_argument("words", nargs="*", help="words to find in the description, in English or Arabic")
     a.add_argument("--color")
     a.add_argument("--pack")
     a.add_argument("--ids", help="IDs separated by commas")
@@ -60,12 +60,13 @@ def main():
     a.add_argument("--out", default="previews")
     o = a.parse_args()
     ids = set(o.ids.split(",")) if o.ids else None
+    o.color = o.color and o.color.lower()
     colors = NEAR.get(o.color, {o.color})
     rows = [json.loads(x) for x in open(ROOT / "emojis.jsonl", encoding="utf-8")]
     for r in rows:  # the server sends 20 pictures at a time
         r["chunk"] = f"{r['pack']}/{int(r['sheet'].split('/')[-1][:-4]) - 1}"
     rows = [r for r in rows if (not ids or r["id"] in ids) and (not o.pack or r["pack"] == o.pack)
-            and (not o.color or colors & set(r["colors"])) and all(w.lower() in r["look"].lower() for w in o.words)][: o.limit]
+            and (not o.color or colors & set(r["colors"])) and all(w.lower() in f"{r['look']} {r['ar']} {r['tags']}".lower() for w in o.words)][: o.limit]
     if not rows:
         sys.exit("No emoji match. Try another word, or see keywords.md.")
     out = Path(o.out)
@@ -86,8 +87,9 @@ def main():
         print(n, r["id"], r["emoji"], r["look"], "/".join(r["colors"]), r["pack"], sep="\t")
     if len(ok) < len(rows):
         print(f"{len(rows) - len(ok)} have no picture right now.")
-    if ok:
-        sheet([f for _, f in ok], out)
+    if not ok:
+        sys.exit("The pictures could not be loaded. The IDs above are still correct. Try again in a minute.")
+    sheet([f for _, f in ok], out)
 
 
 if __name__ == "__main__":

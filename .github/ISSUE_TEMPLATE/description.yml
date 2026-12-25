@@ -1,0 +1,12 @@
+name: Wrong description
+description: The text does not match the picture · الوصف ما يطابق الصورة
+labels: [description]
+body:
+  - type: input
+    id: emoji
+    attributes: { label: "Emoji ID · الآيدي" }
+    validations: { required: true }
+  - type: input
+    id: look
+    attributes: { label: "What the picture shows · شنو بالصورة" }
+    validations: { required: true }

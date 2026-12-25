@@ -1,0 +1,63 @@
+# Words: w
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **wait** (1): `5326015457155620929` yellow word WAIT
+- **walking** (4): `5958509636997880337` man walking outside; `5272008966417714352` black hooded dog walking from explosion; `5832427444639895002` green frog walking; `5258277500705867469` dark photo man walking
+- **wall** (3): `5850233013249510652` green frog leaning on wall; `5319180304466845444` yellow wall clock; `5775981249269078163` red brick wall
+- **wallet** (8): `5305716715865287983` blue wallet icon; `5852806433099225341` blue wallet; `6034874116866051424` white blue shield Trust Wallet logo; `5321124674816450723` orange wallet with cards
+- **wallpaper** (1): `5289767629689467506` smartphone with gold wallpaper
+- **wand** (2): `6219473327371588523` pink hair cartoon girl with star wand; `5943030561978194480` penguin wizard with wand
+- **warning** (10): `5447644880824181073` yellow warning triangle; `5857394381589321508` red warning triangle; `5215677343594457295` yellow black warning triangle; `5440739793182937488` blue warning triangle
+- **warrior** (9): `5931258335792730971` bald warrior with red face paint; `5183945931938071539` white hair anime warrior with club; `5258336535031350724` white hair warrior man; `5769386318396136050` golden warrior cartoon man
+- **washing** (1): `5857421087695965811` green frog washing hair in shower
+- **wasted** (1): `5257963143459538835` red Wasted spray gun
+- **watch** (5): `5990228064968121111` black digital watch; `5294447494774678466` gold luxury watch green dial; `5990085639557619299` black watch with gold hands; `5989846968224979796` black calculator watch
+- **watching** (1): `5846212335449935664` green frog watching anime laptop
+- **water** (3): `5393512611968995988` blue water drop; `5931793617566830931` brown otter in water; `5974306956209294998` blue line water drop
+- **wave** (5): `5465631761478229214` blue sound wave; `5190954755924438448` paper wave tilde pink; `5974082402434157917` blue line pulse wave; `5974079846928616863` blue line pulse wave off
+- **waving** (13): `5990276323220659005` black waving hand; `5289507870067402616` USA flag waving; `5242597137748892007` grey stone frog waving; `5825753765541580659` green frog waving hello
+- **wavy** (1): `5307721370375823902` thin wavy circle loading
+- **web** (2): `6051044204879026156` pink heart in spider web; `6050706414291131468` dark rose in glass dome with spider web
+- **website** (1): `5321488716244459285` WWW website globe
+- **weights** (1): `6010516021595610316` pink frog lifting weights in gym
+- **welcome** (1): `5213189445133545026` pixel WELCOME speech bubble
+- **west** (1): `4944967199900041847` white word West
+- **wet** (1): `5931560559756447270` green frog big wet eyes close
+- **wh** (1): `5451800519381099590` paper letters wh
+- **whale** (2): `5325557961534251391` blue whale icon; `5440434171900107210` blue whale with P2P word
+- **whatsapp** (5): `5289708969026137840` WhatsApp logo circle; `6001289379576813897` green WhatsApp logo; `5215532388448216191` WhatsApp logo; `5357120503666461723` 3D green WhatsApp button
+- **wheel** (1): `5372978828593340819` colorful pie wheel
+- **whiskey** (1): `5258439725915606836` whiskey bottle
+- **white** (222): `5260316094048018288` white ghost frog; `5990005031611407075` black figure with white hand and money; `5332634624529047787` black white man portrait icon; `5292213875557542298` white circle
+- **wide** (6): `5832614688034131571` green frog wide eyes happy; `4951849790502601784` brown Arabic name محمد wide; `6012439071727555443` zipper mouth face wide eyes; `5976684164773055879` blue line wide brush theme
+- **wild** (1): `5965483152058093747` wild cat with horns roaring
+- **window** (3): `5282843764451195532` blue browser window; `5989800655592627058` black browser window; `6028193071898827424` purple frog behind window
+- **windows** (1): `5328089410963513796` cyan blue diamonds windows
+- **wine** (4): `5798731570776906093` blue frog dining with wine; `5832273822249651614` green frog drinking wine; `5361964771509808811` yellow hand holding wine glass; `5294503363709264657` mulled wine glass with lemon
+- **wing** (3): `6219826691510899842` white angel wing; `5258200264308982106` gold wing left; `5258300895392733758` gold wing right
+- **winged** (6): `5292288887161366055` gold winged star badge; `5321022334335724730` blue winged sword emblem; `5201849851003807728` black winged player CR7; `5931747300639510638` red winged dragon tattoo
+- **wings** (13): `5291821676323941897` pink heart with devil wings; `5316641691032104151` grey gears and wings emblem; `5332467717804924854` dark blue wings shield emblem; `5375124632909150982` black cat angel with halo and wings
+- **winking** (2): `6325466566116775709` cute white cat winking; `5872697861166075790` laughing face winking pointing
+- **winter** (1): `5294083354562422010` red winter mittens
+- **wiping** (1): `5848253857959775691` clown frog wiping tear
+- **wire** (1): `5962840643364459451` red heart wrapped in barbed wire
+- **witch** (2): `5294021605817608143` witch broom; `5294407942420850746` purple witch hat
+- **wizard** (2): `5861468694940487293` wizard frog with hat; `5943030561978194480` penguin wizard with wand
+- **wolf** (4): `5373267411740926844` black wolf head; `5965320840949011222` angry white wolf head; `5931451441817324991` black wolf sitting; `5931569188345747285` white grey wolf circle logo
+- **woman** (14): `5859555733686717474` green frog with gas mask and woman; `4951865368348984264` pink woman in dress silhouette; `5915867148688822497` cartoon portrait of woman with short black hair; `5318754978150490106` woman user avatar
+- **wood** (6): `5181526559680365639` wood sign Arabic word سراق; `5181646827354588184` wood sign Arabic name بيسو; `5181882599584301949` wood sign Arabic word عمك; `5181913373024977805` wood sign Arabic word عمكم
+- **word** (125): `5222079954421818267` purple word EPIC; `5323272776939776732` blue word .gift; `5289918670804364971` LANA DEL REY word cards; `5852565339405030835` yellow word OK
+- **words** (14): `5431609822288033666` blue words TOP SECRET; `5215232303378211127` red words FAKE NEWS; `5318791476782571940` red orange words HASH TAG; `5181775465920070482` gold note Arabic words بيسفولي هيرو
+- **work** (2): `5190750706323171140` paper word WORK; `5976504918607926550` blue line briefcase work
+- **worker** (4): `5956201444263597935` worker frog with helmet and wrench; `5319274179567035076` engineer worker with helmet and gear; `5319164554821770874` construction building with worker; `5321401695912074530` worker at laptop with clock
+- **world** (1): `5388682676431496106` golden World Cup trophy
+- **worried** (3): `5832418871885172599` green frog worried; `6019402326110900948` confused worried face; `6008146690001867326` blue line worried face
+- **wow** (2): `5303479226882603449` teal word WOW; `5289998346742672160` blue word WOW
+- **wrapped** (1): `5962840643364459451` red heart wrapped in barbed wire
+- **wreath** (1): `5294179776578216709` green Christmas wreath
+- **wrench** (2): `5956201444263597935` worker frog with helmet and wrench; `5213214428958306222` hammer and wrench outline
+- **wristwatch** (2): `5990139129080322826` black steel wristwatch; `6026205051796593823` gold silver wristwatch
+- **writing** (1): `5318899005583793901` yellow pencil writing
+- **wtf** (1): `6089164865719506936` white words WTF
+- **www** (1): `5321488716244459285` WWW website globe

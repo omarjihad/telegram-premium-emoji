@@ -1,0 +1,44 @@
+# Words: n
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **nail** (3): `5321231336034278835` nail polish bottles; `5296322591596766337` gold nail bracelet; `5318766235259773361` manicure nail on purple circle
+- **nails** (1): `5321419189313871710` hand painting red nails
+- **name** (157): `4938633660736733857` orange Arabic name علش; `5181646827354588184` wood sign Arabic name بيسو; `4940730249022276266` red Arabic name عمر; `4940581454175276360` red Arabic name عباس
+- **napoli** (1): `5422746839445152215` Napoli football club badge
+- **national** (1): `4938591144855470786` Iraqi National Security Service emblem
+- **navy** (3): `5316542133690180260` navy teal verified badge; `5314272204819538599` navy teal verified badge rounded; `5319112688796705642` navy blue star
+- **nearby** (2): `5979027086612892618` blue line person nearby circle; `5976553640716930004` blue line person nearby off
+- **nearly** (1): `5460813701525309456` nearly invisible grey frog
+- **neck** (1): `5257980434997872633` black white photo man neck chain
+- **necklace** (3): `6181239451193186312` black roses necklace; `5422452097314485034` gold crescent moon necklace; `5922356217207854950` gold pendant necklace face
+- **neon** (32): `5291983854289037148` neon skull face; `5856973290110719391` black neon thumbs up; `5931513401015539048` star inside neon star outline; `5915557468661879434` blue purple neon star
+- **nerd** (1): `5999079541593610152` nerd face with glasses pointing
+- **nervous** (2): `5832562469821746227` green frog sweating nervous; `5850353912283926295` nervous green frog eating at table
+- **netflix** (1): `5215314448922717915` red Netflix N logo
+- **network** (2): `5408900204185283679` purple network nodes icon; `5307865634032329170` orange circuit network
+- **neutral** (3): `5920346765218814257` neutral face with gun; `6006005189243309628` blue line neutral face; `5922526774654145903` neutral face pointing gun left
+- **new** (6): `5382357040008021292` red word NEW; `5303156782212885664` blue label NEW; `5213394688735717942` colorful word NEW; `5321232564394925096` yellow NEW badge
+- **news** (3): `5303473334187503012` blue label NEWS; `5918278480767752318` red Arabic breaking news sign; `5215232303378211127` red words FAKE NEWS
+- **newspaper** (1): `6048861163196783957` black figure reading newspaper
+- **next** (1): `5859424732889222551` green frog holding NEXT GAME sign
+- **nickelodeon** (1): `5375205030401942345` orange Nickelodeon logo
+- **night** (3): `5357524282131916310` two frogs holding a gift at night; `5188329972560832526` paper sleeping zzz night; `6012403552348015524` blue line moon night mode
+- **nike** (1): `5958337039442121702` black Nike logo
+- **ninja** (16): `5235942712988961539` four ninja frogs; `5278697561937446024` blue ninja frog shooting gun; `5773896119956280256` blue ninja frog fast; `5258127189735411248` ninja frog packing boxes on conveyor
+- **no-entry** (4): `5260293700088511294` red no-entry sign; `5904495329419468784` blue frog with no-entry sign; `5440455363268728434` blue no-entry circle
+- **nodes** (1): `5408900204185283679` purple network nodes icon
+- **none** (2): `4945336206310245052` silver word None; `4947353170197087143` pink word NONE
+- **noodles** (2): `5773687277171513662` green frog eating noodles; `5431414916672151690` instant noodles
+- **noor** (1): `4949726083793552629` white name Noor
+- **nose** (3): `5197639889700556537` clown nose frog with rainbow heart; `5953778318204474462` long nose shushing face; `5810152846594675873` stone head with fake nose glasses
+- **note** (6): `5370754319001890753` pink music note icon; `5215672443036772796` paper note and pencil; `5181775465920070482` gold note Arabic words بيسفولي هيرو; `5190450664202842179` gold balloon music note
+- **notebook** (2): `5215209935188534658` notebook with pencil; `5294290067043413049` brown notebook with pen
+- **notepad** (1): `5321324919076691408` blue notepad with pen
+- **notes** (3): `5463107823946717464` blue music notes; `5321152489024660566` pink music notes; `5470135030393090150` golden music notes with star
+- **notification** (4): `5184152622944224220` yellow mail envelope 1 notification; `5974166862966033687` blue line badge notification square; `5183777212737782973` blue Telegram plane with 1 notification; `5974076810386738645` blue line bell notification
+- **notifier** (1): `5357430475751181980` BLOX FRUITS Fruit Notifier badge
+- **now** (3): `5970055600011221236` red digital word NOW; `5215369806756195108` pink words online now; `5321386637756734871` BUY NOW pink badge
+- **number** (94): `5440539497383087970` gold medal number 1; `5411112902616706019` blue number 0; `5291797671751724121` orange number 1; `5399971315069232658` orange coin number 1
+- **numbers** (1): `5294502156823456113` 2025 candy numbers
+- **nurse** (3): `5832302877703409213` nurse frog with red cross hat; `5321033956517224555` male nurse doctor with checklist; `5778437579720367020` nurse fat frog white red cross

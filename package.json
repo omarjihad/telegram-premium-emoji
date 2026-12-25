@@ -1,0 +1,16 @@
+{
+  "name": "telegram-premium-emoji",
+  "version": "1.0.0",
+  "description": "Find Telegram premium (custom) emoji IDs by meaning, in English or Arabic. Works offline.",
+  "type": "module",
+  "exports": { ".": { "types": "./js/index.d.ts", "default": "./js/index.mjs" } },
+  "types": "./js/index.d.ts",
+  "files": ["js", "telegram_premium_emoji/emoji.tsv", "telegram_premium_emoji/roles.json"],
+  "keywords": ["telegram", "telegram-bot", "custom-emoji", "premium-emoji", "emoji", "grammy", "telegraf", "arabic"],
+  "repository": { "type": "git", "url": "git+https://github.com/omarjihad/telegram-premium-emoji.git" },
+  "homepage": "https://omarjihad.github.io/telegram-premium-emoji/",
+  "author": "omarjihad",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}

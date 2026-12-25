@@ -1,0 +1,83 @@
+# Words: d
+
+Up to 4 emoji for each word. The number in brackets is how many emoji have the word.
+
+- **dagger** (1): `6181706816649434444` silver ornate dagger
+- **dai** (1): `6032751750186799376` orange DAI coin
+- **damda** (1): `5895490861763923098` green label DAMDA
+- **dancing** (4): `5199528206431981121` pink sparkly frog dancing; `5958468237808113324` shirtless man dancing; `5273916400048575699` black hooded dog dancing; `5846118456054779532` green frog in green suit dancing
+- **dark** (136): `5458812130801255654` dark red frog hugging pink heart; `5990206744750463605` dark grey burning heart; `5375149844367191216` dark blue arch icon; `5291745981820316569` dark crystal star burst
+- **dash** (1): `5327840856911125897` small dark loading dash
+- **database** (1): `5783078953308655968` blue line database stack
+- **date** (1): `6010329035899412280` black hooded and white frog dinner date
+- **day** (3): `5210817072702964322` B DAY purple flags; `5357401888448861375` Hay Day chicken icon; `6014700496562950076` blue line sun day mode
+- **dead** (1): `5215720490835913468` purple words DEAD CHAT
+- **decorative** (2): `4952135904043991908` blue Arabic word decorative; `4951878326265316114` brown Arabic name محمد decorative
+- **deer** (2): `5934007771992166535` black deer head; `5931586617323033782` black deer jumping
+- **del** (1): `5289918670804364971` LANA DEL REY word cards
+- **delete** (2): `5974518878485615140` blue line trash bin delete; `5976383044615934151` blue line trash with fire auto delete
+- **delivery** (2): `5319264966862185379` fast delivery truck; `5321454081628184089` ambulance delivery truck with clock
+- **demon** (5): `6003527212156853628` gold demon mask; `5850544050486119759` red demon frog in fire screaming; `5357078632030295525` light blue and dark demon cube fruit; `5357299603802706626` dark red shadow demon cube fruit
+- **description** (1): `5184155479097476164` red Arabic word الوصف description
+- **desk** (2): `5321177326820531120` desk with lamp and computer; `5321271807511110931` office desk with computer and books
+- **dessert** (1): `5294433321382604037` white bunny jelly dessert
+- **detective** (1): `5773770758450845376` detective frog with hat smoking pipe
+- **dev** (1): `4952054651852686278` teal word Dev
+- **devices** (1): `5974453277155135447` blue line laptop and phone devices
+- **devil** (3): `5291821676323941897` pink heart with devil wings; `5963117136179107678` red devil bear face; `5332281105770911541` fire devil face
+- **dial** (2): `5294447494774678466` gold luxury watch green dial; `6019163762152444232` blue line phone dial pad
+- **diamond** (27): `5427168083074628963` blue diamond; `5305758346983286417` blue star diamond icon; `6037176111962525206` blue diamond arrow logo; `5242542514354814785` black Tonkeeper diamond icon
+- **diamonds** (2): `5375222270400699766` red diamonds card icon; `5328089410963513796` cyan blue diamonds windows
+- **dice** (8): `5377377966026171484` grey dice one; `5291855756889436325` pink dice cube; `5942627642506222527` burning heart dice; `5375461560208636972` teal dice two
+- **digital** (3): `5990228064968121111` black digital watch; `5970055600011221236` red digital word NOW; `5438202627152159798` paper number 0 digital
+- **dining** (1): `5798731570776906093` blue frog dining with wine
+- **dinner** (1): `6010329035899412280` black hooded and white frog dinner date
+- **dirty** (1): `5929336702999989629` green frog dirty chocolate mouth
+- **disc** (1): `5215352343419167936` CD disc
+- **disco** (1): `5257960214291823402` purple disco ball
+- **discord** (5): `5289665684345727164` purple Discord logo; `5212920584475782268` white Discord logo; `5393609630985265430` Discord logo; `5213098048229485044` Discord logo outline
+- **discount** (3): `5321506952675597305` red percent discount badge; `5321395442439692393` red discount coupon percent; `5321555322597285658` discount tags 30% 50%
+- **disgusted** (1): `5832498930075569576` green frog refusing disgusted
+- **disturb** (1): `5472265471610856247` paper DND do not disturb
+- **divider** (1): `5857377626921899904` two grey lines divider
+- **dizzy** (1): `5962831069882357375` dizzy star circles
+- **dj** (1): `5832195314542447730` green DJ frog with sunglasses
+- **dmj** (1): `5951611421304296400` blue DMJ stickers logo
+- **dnd** (1): `5472265471610856247` paper DND do not disturb
+- **do** (1): `5472265471610856247` paper DND do not disturb
+- **docs** (1): `5321094300807732771` DOCS document file
+- **doctor** (3): `5341387935381986865` black doctor silhouette; `5321134540356329074` woman doctor; `5321033956517224555` male nurse doctor with checklist
+- **document** (3): `5465575278363319550` blue document with clock; `5321094300807732771` DOCS document file; `5974308936189218317` blue line file document
+- **dog** (31): `6010560813809539484` blue frog with sunglasses and brown dog; `5949683298815972685` blurry dog and light; `6035334283957111910` red Shiba Inu dog coin; `5445189787323507179` blue dog with glasses ZNATOK TON logo
+- **dogecoin** (1): `6032688330699705268` gold Dogecoin dog coin
+- **doll** (1): `5294364790884426968` voodoo doll with pin
+- **dollar** (21): `5409048419211682843` green dollar sign; `5990185656461040204` black dollar sign; `5370786166184389699` blue USDC dollar icon; `5852702108343604716` white dollar coin outline
+- **dolphin** (1): `5325757269491622913` blue dolphin icon
+- **dome** (8): `6050706414291131468` dark rose in glass dome with spider web; `5294409398414764955` red rose in glass dome; `6050791446053656263` golden rose in glass dome; `6050942890895481084` dark gold rose in glass dome
+- **donkey** (1): `5314589624377554054` colorful donkey pinata
+- **door** (2): `5303017891560466467` kitchen cupboard door; `5832533925469098183` toilet door sign
+- **doors** (1): `6010218921527876367` two open doors
+- **dot** (34): `5918199698182640933` green dot button; `5467512072390613748` blue square dot; `5307723788442410997` pink loading dot; `5215546042149251367` white dot with red shadow
+- **dots** (18): `5289667239123889571` black pac-man eating dots; `5963177476174649255` white speech bubble dots; `5935792167694899372` falling white snow dots; `5307981757063110606` grey dots loading circle
+- **dotted** (7): `5460977447153467371` red dotted frog hugging heart; `6048613425188181785` pink dotted heart; `5335043177764101699` white dotted ring loading; `5460975510123218576` green dotted frog hugging red heart
+- **double** (13): `5440660757194744323` double red exclamation marks; `5989957486323440834` black double exclamation marks; `5323491626998344414` light blue double arrow logo icon; `5994687258928617105` pink orange double right arrow
+- **dough** (1): `5357142691467514291` cream dough cube fruit
+- **dove** (1): `5253542346506662509` white dove on postage stamp
+- **down** (31): `5447183459602669338` red triple down arrows; `5436161684462932267` brown frog sad with chart going down; `5990026957419453239` black down arrow; `5305405184707436550` red chart down arrow icon
+- **download** (4): `5461114091537989303` green download icon; `5974141780357025338` blue line download arrow; `5976393253753195978` blue line music download; `5972275827520310765` blue line photo download
+- **dragon** (8): `5931313689331241517` red dragon head; `5357260867492663006` green horned dragon cube fruit; `5931657428448842120` red Chinese dragon; `5931303321280188466` red snake dragon
+- **drawing** (2): `5305248109163455218` purple brain line drawing; `5258007304313278403` falling body line drawing
+- **drawn** (1): `6050812332479617331` red heart drawn on paper
+- **dreaming** (1): `5276339955604428778` black hooded dog dreaming in bed
+- **dress** (3): `4951865368348984264` pink woman in dress silhouette; `5181871338180052293` pink dress anime pirate with sword; `6220018315771778046` cute white cat in pink dress
+- **drink** (3): `5845830268044185765` green frog in tuxedo with drink; `6219670865802434280` black hat cartoon character with drink; `5859495445230783591` green frog with energy drink
+- **drinking** (6): `6012783798687635818` blue frog in armchair drinking; `5456648738594393733` blue frog drinking coffee with red scarf; `5846132869965024622` green frog drinking coffee; `6048829371848859838` yellow frog and duck drinking
+- **dripping** (2): `5292159887818632981` black dripping Telegram logo; `5357289849931976059` green dripping dollar with crown
+- **driving** (2): `6028339070722120057` brown frog driving red car; `5278457460380697623` blue frog driving gold car
+- **drooling** (1): `5832330099206131916` green frog turned away drooling
+- **drop** (2): `5393512611968995988` blue water drop; `5974306956209294998` blue line water drop
+- **dropper** (1): `5859662339069971619` blue line color picker dropper
+- **drops** (3): `5341402525385891912` syringe with drops; `5310041868191407556` red drops loading; `5357395196889815357` BLOX FRUITS 2x Boss Drops badge
+- **dryer** (1): `5359442302857143621` pink hair dryer with bow
+- **duck** (7): `5339475145926943115` prisoner frog with duck soldier; `5951762148886582569` yellow duck with star; `5260542576263464098` yellow duck smoking HAHA CLASSIC; `6048829371848859838` yellow frog and duck drinking
+- **dumbbell** (1): `5334796878569544577` teal dumbbell loading

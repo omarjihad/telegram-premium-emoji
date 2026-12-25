@@ -1,0 +1,64 @@
+# Telegram Premium Emoji IDs
+
+> @@TOTAL@@ Telegram premium (custom) emoji IDs from @@PACKS@@ packs, for bot messages and buttons. Every emoji has a description of its picture, Arabic search words, colors and a numbered picture. No token or key is needed.
+
+## Find an emoji
+
+Use the first way that works for you:
+
+1. MCP server: @@API@@mcp with the tools search_emoji, pick_set, get_emoji and preview.
+2. Search link, open it as a normal page: @@API@@search?q=gold+crown&animated=true&limit=5. Arabic works too: @@API@@search?q=تاج+ذهبي
+3. For common buttons such as back, home, pay or settings: [roles.md](@@SITE@@roles.md), a short page with ready IDs.
+4. For any other word: [keywords.md](@@SITE@@keywords.md), then the file of its first letter.
+5. To browse, open one of the category pages below.
+
+Choose by the "look" text, or open the picture link and match the number.
+
+## Use the ID
+
+Message with HTML parse mode. The text inside the tag is the fallback emoji of the same row:
+
+<tg-emoji emoji-id="@@ID@@">@@EMOJI@@</tg-emoji>
+
+Button, inline or reply keyboard:
+
+{"text": "Open", "callback_data": "open", "icon_custom_emoji_id": "@@ID@@"}
+
+## Rules
+
+- Use only IDs found here. Never make up or change an ID. If nothing fits, say so and use a standard emoji.
+- Keep IDs as strings. They are larger than JavaScript's safe integers.
+- Do not choose by the fallback emoji. It often differs from the picture.
+- For buttons that sit together, take every emoji from one pack so they match.
+- Emoji described as "part 1", "part 2" and so on form one picture. Send them in order with nothing between them.
+- Skip emoji marked "safe": false. They show adult words, children, real people or an unknown QR code.
+- Telegram lets a bot use custom emoji in messages it sends directly to private chats, groups and supergroups if the bot's owner has Telegram Premium. Elsewhere, such as channels, the bot needs an extra username bought on Fragment. Without this, Telegram shows the fallback emoji. Source: https://core.telegram.org/bots/api
+
+## Category pages
+
+@@CATLINES@@
+
+## All data
+
+- [emojis.jsonl](@@RAW@@emojis.jsonl): one emoji per line, large. Best for a text search with a shell
+- [emojis.json](@@RAW@@emojis.json): grouped by pack
+- [emojis.csv](@@RAW@@emojis.csv): as a table
+- [roles.json](@@RAW@@roles.json): IDs for @@ROLES@@ common buttons
+- [packs.json](@@RAW@@packs.json): the packs
+- [schema.json](@@RAW@@data/schema.json): the fields
+
+One line of emojis.jsonl:
+
+@@LINE@@
+
+- look: what the picture shows. ar: Arabic words. tags: other English words for search
+- emoji: the standard emoji linked to it, used as the fallback
+- colors: measured from the picture. Gold is often listed as orange or yellow
+- sheet and number: a picture with 20 numbered emoji, and the number of this one on it
+- same_as: the ID of another emoji with the same picture
+
+For the user, share the gallery: @@SITE@@
+
+## Packs
+
+@@PACKLINES@@

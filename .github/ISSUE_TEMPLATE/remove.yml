@@ -1,0 +1,12 @@
+name: My pack
+description: You own a pack and want it removed or credited · الحزمة إلك وتريد تشيلها
+labels: [owner]
+body:
+  - type: input
+    id: link
+    attributes: { label: "Pack link · رابط الحزمة" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "What should we do? · شتريد نسوي؟" }
+    validations: { required: true }

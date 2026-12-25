@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+packs/** linguist-generated
+categories/** linguist-generated
+keywords/** linguist-generated
+index.html linguist-generated
+roles.html linguist-generated
+lottie.js linguist-vendored
+emojis.* linguist-generated
