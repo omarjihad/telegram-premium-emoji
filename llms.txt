@@ -30,11 +30,15 @@ One line of emojis.jsonl:
 
 ## See the artwork
 
-You can look at the real pictures before you choose. With a bot token in the BOT_TOKEN environment variable, run:
+You can look at the real pictures before you choose. No token or key is needed. Run:
 
     python tools/preview.py crown --color gold
 
-It downloads the matching pictures from Telegram and saves them in previews/ with a numbered sheet.png. Open sheet.png to compare them. Never ask the user to paste the token in chat, and never commit previews/ or the token.
+It downloads the matching pictures and saves them in previews/ with a numbered sheet.png. Open sheet.png to compare them. Do not commit previews/.
+
+Without a shell, open https://emojis-bot.omerjihad230.workers.dev/pv/PACK_NAME/N. It returns JSON with up to 20 pictures as data URLs, keyed by ID. N is the position in the pack, counted from 0, divided by 20 and rounded down.
+
+For the user, share this page: https://omarjihad.github.io/telegram-premium-emoji/
 
 ## Pack styles
 

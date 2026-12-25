@@ -17,12 +17,14 @@
 
 ## See the pictures
 
-Open [`index.html`](index.html) in a browser, or the [online page](https://omarjihad.github.io/telegram-premium-emoji/). Add a bot token from [@BotFather](https://t.me/BotFather) and every emoji shows its real picture, loaded straight from Telegram. Search by word or color, then tap one to copy its ID. The token goes only to `api.telegram.org`.
+**[Open the picture page](https://omarjihad.github.io/telegram-premium-emoji/)**. Every emoji shows its real picture. Search by word, color or pack, then tap one to copy its ID. No login or token needed.
 
-From a terminal, or for an AI assistant that can look at images:
+**[افتح صفحة الصور](https://omarjihad.github.io/telegram-premium-emoji/)**: ابحث بالكلمة أو اللون أو الحزمة، واضغط على الملصق حتى تنسخ الآيدي. ما تحتاج توكن.
+
+An AI assistant that can look at images, or anyone with a terminal, can run:
 
 ```
-BOT_TOKEN=... python tools/preview.py crown --color gold
+python tools/preview.py crown --color gold
 ```
 
 ## Use an ID
@@ -62,7 +64,6 @@ Read https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/llm
 ## بالعربي
 
 - إذا تستخدم AI، دزله السطر الي فوق ويا طلبك وهو يختار الآيديات.
-- **حتى تشوف الصور:** افتح [صفحة المعاينة](https://omarjihad.github.io/telegram-premium-emoji/)، وحط توكن أي بوت من @BotFather. تطلع الصور من تليجرام مباشرة، وتضغط على الملصق وينسخ الآيدي. التوكن ما يروح لغير تليجرام.
 - كل ملصق وياه الآيدي، والإيموجي المرتبط بيه، واسم حزمته ورابطها.
 - للمبرمجين: استخدموا `emojis.json`. وللي يريد جدول: `emojis.csv`.
 - البوت يكدر يدز الملصقات المميزة إذا صاحبه عنده تليجرام بريميوم.
@@ -111,6 +112,6 @@ Read https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/llm
 
 ## Credits
 
-The emoji artwork belongs to the creators of each pack and is not included here. This project only lists IDs and links. If you made one of these packs and want it removed, open an issue.
+The emoji artwork belongs to the creators of each pack. No artwork is stored in this repository: it lists IDs and links, and the picture page loads previews from Telegram. If you made one of these packs and want it removed, open an issue.
 
 The list and text in this repository are under the [MIT License](LICENSE).
