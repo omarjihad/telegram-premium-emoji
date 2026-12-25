@@ -5,21 +5,26 @@ const FEM = { زرقاء: "ازرق", زرقه: "ازرق", حمراء: "احم�
 const STOP = new Set("a an the of for with and in on icon emoji sticker premium telegram-emoji ملصق ايموجي ايقونه اريد".split(" "));
 const PICS = "https://emojis-bot.omerjihad230.workers.dev/";
 
+const index = new WeakMap(); // search text of each row
+
 export const norm = s => String(s).toLowerCase().replace(/[\u064b-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه");
 const pad = s => " " + norm(s).replace(/[^\p{L}\p{N}+-]+/gu, " ").trim() + " ";
 
-export function parse(tsv) {
-  return tsv.split("\n").filter(Boolean).map(line => {
-    const r = Object.fromEntries(line.split("\t").map((v, i) => [F[i], v]));
+export function parse(tsv, clean = "") {
+  const ready = clean.split("\n");
+  return tsv.split("\n").filter(Boolean).map((line, at) => {
+    const v = line.split("\t"), r = {};
+    for (let i = 0; i < F.length; i++) r[F[i]] = v[i];
     r.colors = r.colors ? r.colors.split(" ") : []; r.animated = r.animated === "1"; r.n = Number(r.n); r.safe = r.safe !== "0";
     r.sheet = `${PICS}sheet/${r.pack}/${Math.floor((r.n - 1) / 20) + 1}.jpg`; r.number = (r.n - 1) % 20 + 1;
+    if (ready[at]?.startsWith(r.id + "\t")) index.set(r, ready[at]);
     return r;
   });
 }
 
-const index = new WeakMap();
 function texts(r) {
   let t = index.get(r);
+  if (typeof t === "string") { const [, head, look, ar, tags, rest] = t.split("\t"); index.set(r, t = { head, look, ar, tags, rest }); }
   if (!t) index.set(r, t = { head: pad(r.look.split(" with ")[0]), look: pad(r.look), ar: pad(r.ar), tags: pad(r.tags), rest: pad([...r.colors, r.animated ? "animated moving متحرك" : "still static ثابت", r.category, r.pack.replace(/_/g, " ")].join(" ")) });
   return t;
 }

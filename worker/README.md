@@ -28,5 +28,6 @@ The gallery and the numbered pictures come from a second service, which asks Tel
 | `/sheet/PACK/N.jpg` | Picture N of a pack, with 20 emoji numbered 1 to 20 |
 | `/pv/PACK/N` | JSON of ID to small picture for 20 emoji. N starts at 0 |
 | `/pv/PACK/N/f` | The same with the original animation files |
+| `/live/N` | The IDs of part N (200 emoji) that Telegram no longer returns |
 
 It answers only for packs in `tools/ids.json`. If it is down, every ID and description still works.

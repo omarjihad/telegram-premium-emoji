@@ -13,9 +13,9 @@ let cache = null, until = 0;
 async function data() {
   if (cache && Date.now() < until) return cache;
   for (const s of SOURCES) try {
-    const [t, r] = await Promise.all(["emoji.tsv", "roles.json"].map(f => fetch(s + "telegram_premium_emoji/" + f, { cf: { cacheTtl: 3600 } })));
-    if (!t.ok || !r.ok) continue;
-    cache = { rows: parse(await t.text()), roles: await r.json() }; until = Date.now() + 3600e3;
+    const [t, r, c] = await Promise.all(["emoji.tsv", "roles.json", "search.tsv"].map(f => fetch(s + "telegram_premium_emoji/" + f, { cf: { cacheTtl: 3600 } })));
+    if (!t.ok || !r.ok || !c.ok) continue;
+    cache = { rows: parse(await t.text(), await c.text()), roles: await r.json() }; until = Date.now() + 3600e3;
     return cache;
   } catch {}
   if (cache) return cache;

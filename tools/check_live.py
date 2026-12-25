@@ -7,27 +7,23 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-API = "https://emojis-bot.omerjihad230.workers.dev/pv/"
+API = "https://emojis-bot.omerjihad230.workers.dev/live/"
 ids = json.loads((ROOT / "tools/ids.json").read_text(encoding="utf-8"))
+total = sum(1 for p, row in ids["packs"].items() if p != "c" for i in row if i)
 gone, failed = [], []
-for pack, row in ids["packs"].items():
-    for c in range(-(-len(row) // 20)):
-        want = [i for i in row[c * 20 : c * 20 + 20] if i]
-        if not want:
-            continue
-        for wait in (3, 15, 0):
-            try:
-                req = urllib.request.Request(f"{API}{pack}/{c}", headers={"User-Agent": "telegram-premium-emoji check"})
-                with urllib.request.urlopen(req, timeout=60) as r:
-                    have = json.load(r)
-                gone += [f"{i} {pack}" for i in want if not have.get(i)]
-                break
-            except Exception as e:  # network trouble is reported apart from missing emoji
-                err = e
-                time.sleep(wait)
-        else:
-            failed.append(f"{pack}/{c}: {err}")
-        time.sleep(0.3)
-print(f"{len(gone)} emoji not found, {len(failed)} groups could not be checked")
+for part in range(-(-total // 200)):  # 200 emoji in one question to Telegram
+    for wait in (5, 30, 0):
+        try:
+            req = urllib.request.Request(f"{API}{part}", headers={"User-Agent": "telegram-premium-emoji check"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                gone += json.load(r)["missing"]
+            break
+        except Exception as e:  # network trouble is reported apart from missing emoji
+            err = e
+            time.sleep(wait)
+    else:
+        failed.append(f"part {part}: {err}")
+    time.sleep(2)
+print(f"{total} emoji checked, {len(gone)} not found, {len(failed)} parts failed")
 print("\n".join(gone + failed))
-sys.exit(1 if gone or len(failed) > 10 else 0)
+sys.exit(1 if gone or failed else 0)

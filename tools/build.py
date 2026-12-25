@@ -112,6 +112,15 @@ OUT["emojis.csv"] = buf.getvalue()
 OUT["packs.json"] = dump([{k: p[k] for k in ("name", "title", "category", "style", "link", "count")} for p in PACKS], indent=1) + "\n"
 # small table read by the Python package, the JavaScript package and the API
 OUT["telegram_premium_emoji/emoji.tsv"] = "".join("\t".join([x["id"], x["look"], x["ar"], x["tags"], x["emoji"], " ".join(x["colors"]), "1" if x["animated"] else "", x["category"], x["pack"], str((x["n"])), "" if x.get("safe", True) else "0", x.get("same_as", "")]) + "\n" for x in flat)
+
+
+def clean(s):
+    """The same cleaning as pad() in js/core.mjs, done here so that the API starts faster."""
+    s = re.sub("[\u064b-\u0652\u0640]", "", s.lower())
+    return " " + re.sub(r"(?:[^\w+-]|_)+", " ", re.sub("[أإآ]", "ا", s).replace("ى", "ي").replace("ة", "ه")).strip() + " "
+
+
+OUT["telegram_premium_emoji/search.tsv"] = "".join(x["id"] + "\t" + "\t".join(clean(t) for t in (x["look"].split(" with ")[0], x["look"], x["ar"], x["tags"], " ".join((*x["colors"], "animated moving متحرك" if x["animated"] else "still static ثابت", x["category"], x["pack"])))) + "\n" for x in flat)
 OUT["telegram_premium_emoji/roles.json"] = dump(roles, separators=(",", ":")) + "\n"
 ids = {}
 for p in PACKS:

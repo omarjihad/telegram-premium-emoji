@@ -19,7 +19,7 @@ assert.equal(await mcp("notifications/initialized", undefined, null), null);
 assert.equal((await mcp("tools/list")).result.tools.length, 4);
 const f = await mcp("tools/call", { name: "search_emoji", arguments: { query: "gold crown", limit: 2 } });
 assert.equal(f.result.structuredContent.count, 2);
-const p = await mcp("tools/call", { name: "preview", arguments: { id: f.result.structuredContent.results[0].id } });
+let p; for (let n = 0; n < 4 && p?.result.content[0].type !== "image"; n++) { if (n) await new Promise(r => setTimeout(r, 10000)); p = await mcp("tools/call", { name: "preview", arguments: { id: f.result.structuredContent.results[0].id } }); }
 assert.equal(p.result.content[0].type, "image");
 assert.ok(p.result.content[0].data.length > 5000);
 console.log("The API and the MCP server work.");

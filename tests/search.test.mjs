@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { search, get, pickSet, tag, button } from "../js/index.mjs";
+import { parse, search as find } from "../js/core.mjs";
 import worker from "../worker/index.js";
 
 const root = new URL("..", import.meta.url), read = f => readFileSync(new URL(f, root), "utf8"), queries = JSON.parse(read("tests/queries.json"));
@@ -18,6 +19,11 @@ test("Python and JavaScript give the same answers", { skip: !process.env.CI && !
   const code = "import json,sys;sys.path.insert(0,'.');import telegram_premium_emoji as t;print(json.dumps({q:[e.id for e in t.search(q,limit=5)] for q in json.load(open('tests/queries.json',encoding='utf-8'))}))";
   const py = JSON.parse(execFileSync(process.env.PYTHON || "python3", ["-c", code], { cwd: root, encoding: "utf8" }));
   for (const q in queries) assert.deepEqual(search(q, { limit: 5 }).map(e => e.id), py[q], q);
+});
+
+test("ready search text gives the same answers", () => {
+  const rows = parse(read("telegram_premium_emoji/emoji.tsv"), read("telegram_premium_emoji/search.tsv"));
+  for (const q in queries) assert.deepEqual(find(rows, q, { limit: 5 }).map(e => e.id), search(q, { limit: 5 }).map(e => e.id), q);
 });
 
 test("helpers", () => {
