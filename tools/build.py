@@ -231,7 +231,7 @@ OUT["keywords.md"] = (f"# Words\n\n{len(kw)} English words from the emoji descri
 x0 = next(x for x in flat if x["look"] == "yellow lightning bolt")
 catlines = "\n".join(f"- [{c['en']} / {c['ar']}]({SITE}categories/{c['key']}.md): {count(c)} emoji. {'; '.join(dict.fromkeys(BY[x]['style'] for x in c['packs'][:3]))}" for c in CATS)
 VARS = {
-    "TOTAL": f"{total:,}", "PACKS": npacks, "CATS": len(CATS), "ROLES": len(roles), "WORDS": len(kw), "SITE": SITE, "RAW": RAW, "API": API, "PICS": PICS, "REPO": REPO, "VER": VER, "CHECKED": DATA["checked"],
+    "TOTAL": f"{total:,}", "PACKS": npacks, "CATS": len(CATS), "ROLES": len(roles), "WORDS": len(kw), "SITE": SITE, "RAW": RAW, "API": API, "PICS": PICS, "REPO": REPO, "VER": VER, "STYLE": re.search(r'^STYLE = "(\w+)"', (ROOT / "tools/stills.py").read_text(), re.M)[1], "CHECKED": DATA["checked"],
     "ID": x0["id"], "EMOJI": x0["emoji"], "LINE": dump(x0), "CATLINES": catlines,
     "PACKLINES": "\n".join(f"- [{p['name']}]({SITE}packs/{p['name']}.md) ({p['count']}, {p['category']}): {p['style']}" for p in PACKS),
     "CATTABLE": "".join(f"| [{c['en']}]({SITE}categories/{c['key']}.html) | {c['ar']} | {count(c)} | {'; '.join(dict.fromkeys(BY[x]['style'] for x in c['packs'][:2]))} |\n" for c in CATS).rstrip(),

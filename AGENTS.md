@@ -18,6 +18,7 @@ No packages are needed for the build or the Python tests. Run all three before a
 - `data/categories.json`: categories and their packs.
 - `data/site.html`, `data/README.md`, `data/README.ar.md`, `data/llms.txt`, `data/SKILL.md`: templates. `@@NAME@@` values come from `tools/build.py`.
 - `worker/index.js`: search API and MCP server.
+- `tools/stills.py`: draws the small pictures the website shows and stores them with the bot. It runs on GitHub after `tools/ids.json` changes. Raise `STYLE` to draw all of them again.
 
 Do not edit generated files: `index.html`, `README.md`, `README.ar.md`, `llms.txt`, `skills/`, `packs/`, `categories/`, `keywords/`, `keywords.md`, `roles.*`, `packs.json`, `emojis.csv`, `emojis.jsonl`, `sitemap.xml`, `tools/ids.json`, `telegram_premium_emoji/emoji.tsv`.
 
