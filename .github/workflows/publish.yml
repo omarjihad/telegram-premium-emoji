@@ -1,0 +1,38 @@
+name: Publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["server.json", "sitemap.xml"]
+permissions:
+  contents: read
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish server.json to the MCP Registry
+        run: |
+          curl -sfLo p.tgz https://github.com/modelcontextprotocol/registry/releases/download/v1.8.1/mcp-publisher_linux_amd64.tar.gz
+          echo "a06c9096dcb9727c13555b6be26c7effa707b01f06a4c561ba7a3635443cf2cc  p.tgz" | sha256sum -c
+          tar xzf p.tgz mcp-publisher
+          name=$(jq -r .name server.json) version=$(jq -r .version server.json)
+          find() { curl -sfG https://registry.modelcontextprotocol.io/v0/servers --data-urlencode "search=$name"; }
+          if find | jq -e --arg v "$version" '.servers[] | select(.server.version == $v)' > /dev/null; then echo "Version $version is already published"; exit 0; fi
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
+          find | jq -c '.servers[]'
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tell Bing and other IndexNow search engines about the pages
+        run: |
+          site=https://omarjihad.github.io/telegram-premium-emoji key=
+          for i in $(seq 30); do curl -sf "$site/$key.txt" && break; sleep 10; done
+          grep -o '<loc>[^<]*' sitemap.xml | cut -c6- | jq -Rn --arg k "$key" --arg s "$site" '{host: "omarjihad.github.io", key: $k, keyLocation: "\($s)/\($k).txt", urlList: [inputs]}' > urls.json
+          jq '.urlList | length' urls.json
+          curl -s --fail-with-body -w '\nHTTP %{http_code}\n' -H 'content-type: application/json; charset=utf-8' -d @urls.json https://api.indexnow.org/indexnow
