@@ -6,7 +6,7 @@
 
 Find a Telegram premium (custom) emoji by what it looks like, and copy its ID into your bot. 4,199 emoji from 37 packs. Every one has a picture, a description and Arabic search words. Free, with no bot token.
 
-**[Open the gallery](https://omarjihad.github.io/telegram-premium-emoji/)** · [Ready IDs for bot buttons](https://omarjihad.github.io/telegram-premium-emoji/roles.html) · [Search API](#search-api) · [MCP server](#use-it-with-an-ai-assistant)
+**[Open the gallery](https://omarjihad.github.io/telegram-premium-emoji/)** · [Ready IDs for bot buttons](https://omarjihad.github.io/telegram-premium-emoji/roles.html) · [Search API](#search-api) · [MCP server](#use-it-with-an-ai-assistant) · [npm](https://www.npmjs.com/package/telegram-premium-emoji)
 
 ![Numbered gift emoji](https://emojis-bot.omerjihad230.workers.dev/sheet/gifts_emoji_by_stickerparsebot/6.jpg)
 
@@ -77,7 +77,7 @@ Answers are JSON. The full description is in [openapi.json](https://telegram-emo
 
 ```
 pip install git+https://github.com/omarjihad/telegram-premium-emoji
-npm install github:omarjihad/telegram-premium-emoji
+npm install telegram-premium-emoji
 ```
 
 ```python
