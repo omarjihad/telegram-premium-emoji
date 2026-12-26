@@ -1,0 +1,31 @@
+name: npm
+# Puts a new version in the npm waiting list. The owner approves it on npmjs.com with 2FA.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["package.json", ".github/workflows/npm.yml"]
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      TOKEN: ${{ secrets.NPM_TOKEN }} # only for the first version; later versions use trusted publishing
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node --test
+      - name: Stage this version
+        run: |
+          name=$(jq -r .name package.json) version=$(jq -r .version package.json)
+          if [ -n "$(npm view "$name@$version" version 2> /dev/null)" ]; then echo "$version is already on npm"; exit 0; fi
+          if [ -z "$TOKEN" ] && ! npm view "$name" name > /dev/null 2>&1; then echo "Add the NPM_TOKEN secret first"; exit 0; fi
+          npm install -g npm@11.21.3
+          if [ -n "$TOKEN" ]; then npm config set //registry.npmjs.org/:_authToken "$TOKEN"; fi
+          npm stage publish --access public --provenance
