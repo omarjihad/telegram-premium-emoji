@@ -72,7 +72,7 @@ https://telegram-emoji.omerjihad230.workers.dev/search?q=تاج+ذهبي
 ```
 
 ```python
-# pip install git+https://github.com/omarjihad/telegram-premium-emoji
+# pip install telegram-premium-emoji
 from telegram_premium_emoji import search
 print(search("تاج ذهبي")[0].id)
 ```

@@ -16,7 +16,7 @@ license: MIT
 4. Compare the `look` text with what the user wants. If you can view images, open the `sheet` picture and find the `number`.
 5. Put the ID in the code as a string, with its `emoji` value as the fallback.
 
-No network? Clone the repository and use `python -m telegram_premium_emoji search crown --color yellow`.
+No access to the search link? `pip install telegram-premium-emoji`, then `telegram-premium-emoji search crown --color yellow`. It works offline.
 
 ## Code
 

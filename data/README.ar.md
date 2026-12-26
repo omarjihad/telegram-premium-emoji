@@ -72,7 +72,7 @@ claude mcp add --transport http telegram-emoji @@API@@mcp
 ```
 
 ```python
-# pip install git+https://github.com/@@REPO@@
+# pip install telegram-premium-emoji
 from telegram_premium_emoji import search
 print(search("تاج ذهبي")[0].id)
 ```

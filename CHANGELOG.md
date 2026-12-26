@@ -8,7 +8,7 @@
 - Every emoji has Arabic words, and there are six new button names: subscribe, withdraw, deposit, rules, daily and contest
 - `pick_set` with a named pack never takes an emoji from another pack
 - MCP tools describe exactly which values they accept
-- The JavaScript package is on npm: `npm install telegram-premium-emoji`
+- The packages are on npm and PyPI: `npm install telegram-premium-emoji` and `pip install telegram-premium-emoji`
 - Public usage counts at `/stats`, by day and kind of request, with nothing about visitors
 - The website loads much faster: it asks only for the small pictures it shows, and loads the animation when an emoji is opened.
 

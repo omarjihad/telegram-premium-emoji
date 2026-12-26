@@ -10,7 +10,8 @@ Use the first way that works for you:
 2. Search link, open it as a normal page: @@API@@search?q=gold+crown&animated=true&limit=5. Arabic works too: @@API@@search?q=تاج+ذهبي
 3. For common buttons such as back, home, pay or settings: [roles.md](@@SITE@@roles.md), a short page with ready IDs.
 4. For any other word: [keywords.md](@@SITE@@keywords.md), then the file of its first letter.
-5. To browse, open one of the category pages below.
+5. In code, offline: `pip install telegram-premium-emoji` or `npm install telegram-premium-emoji`, then `search("gold crown")`.
+6. To browse, open one of the category pages below.
 
 Choose by the "look" text, or open the picture link and match the number.
 
