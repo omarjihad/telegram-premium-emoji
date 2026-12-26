@@ -83,7 +83,7 @@ const filters = {
 };
 const hints = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const TOOLS = [
-  { name: "search_emoji", title: "Search Telegram emoji", description: "Find Telegram premium (custom) emoji IDs by meaning, brand or color, in English or Arabic. Small spelling mistakes are fine. Use whenever you write a Telegram bot message or button that needs an icon. Never invent emoji IDs.",
+  { name: "search_emoji", title: "Search Telegram emoji", description: "Find Telegram premium (custom) emoji IDs by meaning, brand or color, in English or Arabic. Tolerates typos. Use whenever you write a Telegram bot message or button that needs an icon. Never invent emoji IDs.",
     inputSchema: { type: "object", properties: { query: { type: "string", minLength: 1, maxLength: 200, description: "What the picture shows, such as \"gold crown\", \"paypal\" or \"تاج ذهبي\"" }, ...filters }, required: ["query"] }, annotations: hints },
   { name: "pick_set", title: "Pick matching button icons", description: "Get one Telegram premium emoji for each bot button, in one matching style. Give the names of the buttons, such as back, home, pay, cart, settings, support.",
     inputSchema: { type: "object", properties: { buttons: { type: "array", items: { type: "string", minLength: 1, maxLength: 60 }, minItems: 1, maxItems: 30, description: "Button names or meanings, in English or Arabic" }, pack: filters.pack }, required: ["buttons"] }, annotations: hints },
