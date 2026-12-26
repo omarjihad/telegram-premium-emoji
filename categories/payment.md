@@ -13,7 +13,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5814248445803761615` | orange bitcoin coin | برتقالي بيتكوين عملة | 💵 | no |
-| 2 | `5812224365156109443` | blue Zain Cash logo | أزرق زين كاش نقد شعار شعارات | 💵 | no |
+| 2 | `5812224365156109443` | blue Zain Cash logo | أزرق زين كاش نقد سحب شعار شعارات | 💵 | no |
 | 3 | `5814607255961606006` | iTunes gift card | هدية هدايا بطاقة كارت | 💵 | no |
 | 4 | `5814205693699297258` | orange bank card with signature | برتقالي بنك مصرف بطاقة كارت | 💵 | no |
 | 5 | `5812280706537099161` | green Tether USDT coin | أخضر تيثر عملة | 💵 | no |

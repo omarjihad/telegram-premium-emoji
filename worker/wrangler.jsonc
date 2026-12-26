@@ -2,6 +2,7 @@
   "name": "telegram-emoji",
   "main": "index.js",
   "compatibility_date": "2026-01-01",
-  "observability": { "enabled": true },
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
+  // The live server also has the D1 database "emoji-stats" as STATS. See "What is counted" in README.md.
   "services": [{ "binding": "PICS", "service": "emojis-bot" }]
 }

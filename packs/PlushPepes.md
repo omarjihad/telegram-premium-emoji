@@ -27,12 +27,12 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `5244603299792986288` | sleeping rainbow frog in bed | نايم نوم قوس قزح ضفدع ضفادع فراش | 💤 | yes |
 | 10 | `5409350497146540872` | orange frog giving a speech | برتقالي ضفدع ضفادع كلام | 🌍 | yes |
 | 11 | `5390981622101223272` | green frog hugging pink heart | أخضر ضفدع ضفادع يحضن وردي قلب قلوب | ❤️ | yes |
-| 12 | `5375438457579540146` | star frog holding money | نجمة نجوم ضفدع ضفادع شايل فلوس مال | 💵 | yes |
+| 12 | `5375438457579540146` | star frog holding money | نجمة نجوم ضفدع ضفادع شايل فلوس مال أرباح سحب | 💵 | yes |
 | 13 | `5364348087517091614` | yellow frog sitting | أصفر ضفدع ضفادع كاعد | 🤣 | yes |
 | 14 | `5334581434420073897` | blue frog standing | أزرق ضفدع ضفادع واقف | 🤷 | yes |
 | 15 | `5298546761885848172` | orange and purple frogs | برتقالي بنفسجي | 🤝 | yes |
 | 16 | `5305487794108405635` | green frog with sunglasses and laptop | أخضر ضفدع ضفادع نظارة شمسية لابتوب | 🕶️ | yes |
-| 17 | `5438249300561792814` | brown leather frog with money | بني ضفدع ضفادع فلوس مال | 💸 | yes |
+| 17 | `5438249300561792814` | brown leather frog with money | بني ضفدع ضفادع فلوس مال أرباح سحب | 💸 | yes |
 | 18 | `5235942712988961539` | four ninja frogs | نينجا | 😎 | yes |
 | 19 | `5258127189735411248` | ninja frog packing boxes on conveyor | نينجا ضفدع ضفادع | 💰 | yes |
 | 20 | `5251324597193709038` | blue mask ninja frog sitting | أزرق قناع نينجا ضفدع ضفادع كاعد | 📨 | yes |
@@ -55,13 +55,13 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 10 | `5292014795233466480` | frog police officer | ضفدع ضفادع شرطة شرطي | 🔍 | yes |
 | 11 | `5307672141460707888` | red frog with bazooka and sunglasses | أحمر ضفدع ضفادع نظارة شمسية | ⛔️ | yes |
 | 12 | `5258454083991275148` | astronaut frog with tablet | رائد فضاء ضفدع ضفادع | 🤖 | yes |
-| 13 | `5303017891560466467` | kitchen cupboard door |  | 🔔 | yes |
-| 14 | `5299015076529872050` | smiling man at counter with BUY button | مبتسم يبتسم رجل آت شراء اشتري زر | 🏆 | yes |
+| 13 | `5303017891560466467` | kitchen cupboard door | مطبخ خزانة كنتور باب | 🔔 | yes |
+| 14 | `5299015076529872050` | smiling man at counter with BUY button | مبتسم يبتسم رجل آت عداد شراء اشتري زر | 🏆 | yes |
 | 15 | `5461014598620578590` | green frog hugging pink heart | أخضر ضفدع ضفادع يحضن وردي قلب قلوب | 🐸 | yes |
 | 16 | `5458773738088598597` | rainbow frog hugging heart | قوس قزح ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |
 | 17 | `5460705863486440964` | blue frog hugging heart | أزرق ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |
 | 18 | `5460972087034286422` | purple green gradient frog hugging heart | بنفسجي أخضر ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |
-| 19 | `5460977447153467371` | red dotted frog hugging heart | أحمر ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |
+| 19 | `5460977447153467371` | red dotted frog hugging heart | أحمر منقط ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |
 | 20 | `5460787107087810742` | purple frog hugging green heart | بنفسجي ضفدع ضفادع يحضن أخضر قلب قلوب | 🐸 | yes |
 
 ## PlushPepes, picture 3
@@ -101,7 +101,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5460869467380679053` | black blue frog hugging heart | أسود أزرق ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |
 | 3 | `5460813701525309456` | nearly invisible grey frog | رمادي ضفدع ضفادع | 🐸 | yes |
 | 4 | `5461141592213587260` | pink frog hugging black heart | وردي ضفدع ضفادع يحضن أسود قلب قلوب | 🐸 | yes |
-| 5 | `5460975510123218576` | green dotted frog hugging red heart | أخضر ضفدع ضفادع يحضن أحمر قلب قلوب | 🐸 | yes |
+| 5 | `5460975510123218576` | green dotted frog hugging red heart | أخضر منقط ضفدع ضفادع يحضن أحمر قلب قلوب | 🐸 | yes |
 | 6 | `5460889546352789556` | black outline frog hugging heart | أسود ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |
 | 7 | `5460633978618808998` | panda grey frog hugging green heart | باندا رمادي ضفدع ضفادع يحضن أخضر قلب قلوب | 🐸 | yes |
 | 8 | `5460646524218278321` | cream white frog hugging heart | أبيض ضفدع ضفادع يحضن قلب قلوب | 🐸 | yes |

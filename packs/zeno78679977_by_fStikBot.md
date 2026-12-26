@@ -80,7 +80,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `6217614225007712371` | blue cartoon toddler angry arms crossed | أزرق كرتون عصبي غضبان زعلان | 😠 | no |
 | 9 | `6220025376698014294` | blue cartoon toddler sitting | أزرق كرتون كاعد | 🫤 | no |
 | 10 | `6219798151453218856` | blue cartoon toddler close face | أزرق كرتون وجه وجوه | 🫢 | no |
-| 11 | `6219896016578024854` | blue cartoon toddler laughing | أزرق كرتون ضحك يضحك | 😘 | no |
+| 11 | `6219896016578024854` | blue cartoon toddler laughing | أزرق كرتون ضحك يضحك هههه ضحكة | 😘 | no |
 | 12 | `6219782045325858488` | blue cartoon toddler shrugging | أزرق كرتون ما أدري | 🥴 | no |
 | 13 | `6220032703912219641` | white fluffy cat with bow | أبيض قطة بزونة قطط فيونكة شريط | 🎀 | no |
 | 14 | `6219821580499818829` | cute white cat couple left | كيوت حلو أبيض قطة بزونة قطط زوجين حبايب يسار | 🎀 | no |
@@ -107,12 +107,12 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `6219750726424335811` | cute white cat pink close | كيوت حلو أبيض قطة بزونة قطط وردي | 🐾 | no |
 | 9 | `6219765552651441124` | yellow angry face pointing Arabic words سيتم مغادر | أصفر عصبي غضبان زعلان وجه وجوه يأشر عربي | 🆙 | no |
 | 10 | `6217343319945516981` | yellow blushing face hands together | أصفر خجلان وجه وجوه يد أيادي | 🚲 | no |
-| 11 | `6219984372645238416` | yellow blushing face with hearts | أصفر خجلان وجه وجوه | 🆙 | no |
+| 11 | `6219984372645238416` | yellow blushing face with hearts | أصفر خجلان وجه وجوه قلوب قلب | 🆙 | no |
 | 12 | `6219502554624038974` | pink bunny character covering eyes | وردي أرنب عيون | 🚺 | no |
 | 13 | `6219644000781997241` | person in black suit on runway | شخص أسود | 🍱 | no |
 | 14 | `6219597104034091614` | woman with dark hair holding fork | امرأة غامق شعر شايل | 🆘 | no |
 | 15 | `6219979295993895351` | blue cartoon toddler side view | أزرق كرتون | 🌛 | no |
-| 16 | `6219963082492351956` | white hamster with hearts | أبيض | 👏 | yes |
+| 16 | `6219963082492351956` | white hamster with hearts | أبيض قلوب قلب | 👏 | yes |
 | 17 | `6219948342164590955` | white hair anime girl at table | أبيض شعر بنت آت | 😃 | yes |
 | 18 | `6219687272577504448` | crying face with pink bow | يبكي بكاء يبجي وجه وجوه وردي فيونكة شريط | 🤩 | yes |
 | 19 | `6222094167955215642` | blue face shushing | أزرق وجه وجوه | 🤫 | no |
@@ -135,7 +135,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `6283071948960306944` | white angel wings | أبيض ملاك أجنحة | 🤍 | no |
 | 10 | `6284986430632498373` | dark angel statue | غامق ملاك تمثال | 😇 | no |
 | 11 | `6282937001087865494` | white angel statue sitting | أبيض ملاك تمثال كاعد | 🗿 | no |
-| 12 | `6283044186291705308` | axe |  | 🪓 | no |
+| 12 | `6283044186291705308` | axe | فأس بلطة | 🪓 | no |
 | 13 | `6282669609308918970` | black white manga scene with cute cat | أسود أبيض كيوت حلو قطة بزونة قطط | 💒 | no |
 | 14 | `6282671215626688478` | kitten with black glasses | قطة صغيرة أسود نظارة | 😎 | no |
 | 15 | `6282645342743696152` | kitten meme not funny i cried | قطة صغيرة مضحك | 🐱 | no |
@@ -157,12 +157,12 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `6107063901407417375` | black bird over field | أسود طير طيور | 🌟 | no |
 | 5 | `6109304392572213257` | black white blurry photo of hands | أسود أبيض صورة يد أيادي | 🌟 | no |
 | 6 | `6109204229639902843` | black white photo of framed picture | أسود أبيض صورة | 🌟 | no |
-| 7 | `6109642745800823784` | white rose on black | أبيض وردة أسود | 🌸 | yes |
+| 7 | `6109642745800823784` | white rose on black | أبيض وردة جوري أسود | 🌸 | yes |
 | 8 | `6163372391536794029` | cute brown hair anime girl | كيوت حلو بني شعر بنت | 🌟 | yes |
 | 9 | `6163653887988340400` | pixel yellow faces | بكسل أصفر | 🌟 | yes |
 | 10 | `6163674052859795210` | yellow sad face hands on cheeks | أصفر حزين زعلان وجه وجوه يد أيادي | 🌟 | yes |
 | 11 | `6161299674679482413` | yellow crying face shrugging Arabic text | أصفر يبكي بكاء يبجي وجه وجوه ما أدري عربي | 🍅 | no |
-| 12 | `6161016249787620173` | laughing cat Arabic text | ضحك يضحك قطة بزونة قطط عربي | 🐱 | no |
+| 12 | `6161016249787620173` | laughing cat Arabic text | ضحك يضحك هههه ضحكة قطة بزونة قطط عربي | 🐱 | no |
 | 13 | `6163510053828565193` | blond anime man LOL | رجل ضحك | 🌔 | no |
 | 14 | `6163539865196565412` | white van Arabic word زعلن | أبيض عربي كلمة | 🚗 | no |
 | 15 | `6163362444392535425` | yellow faces kissing on cheek Arabic text | أصفر بوسة عربي | 👍 | no |
@@ -182,8 +182,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `6163450697380533811` | two white swans heart | أبيض بجعات قلب قلوب | 🦢 | no |
 | 3 | `6163694917810918223` | pearl white bow | أبيض فيونكة شريط | 🐚 | no |
 | 4 | `6163674443701819226` | person hugging portrait | شخص يحضن صورة | 🍛 | no |
-| 5 | `6163341175714485550` | yellow face reading book | أصفر وجه وجوه يقرا كتاب | 📚 | no |
-| 6 | `6163289674761639542` | yellow shy face with pink hearts | أصفر خجول وجه وجوه وردي | 💞 | no |
+| 5 | `6163341175714485550` | yellow face reading book | أصفر وجه وجوه يقرا كتاب قرآن قراءة | 📚 | no |
+| 6 | `6163289674761639542` | yellow shy face with pink hearts | أصفر خجول وجه وجوه وردي قلوب قلب | 💞 | no |
 | 7 | `6163279302415619779` | man in black smoking | رجل أسود يدخن تدخين | 🉑 | no |
 | 8 | `6163310870425247270` | white light flare | أبيض فاتح | 💥 | no |
 | 9 | `6163180694261470246` | black star pentagram circle | أسود نجمة نجوم دائرة | 😈 | yes |
@@ -192,8 +192,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 12 | `6161195547492357811` | grey cat with glasses | رمادي قطة بزونة قطط نظارة | 🌟 | no |
 | 13 | `6163481135813760211` | two white cats cuddling | أبيض | 🤩 | no |
 | 14 | `6163702077521401037` | black galaxy spiral | أسود مجرة | 🌌 | yes |
-| 15 | `6181223684368241913` | black rose cameo pendant | أسود وردة | 🌟 | no |
-| 16 | `6183770827608036232` | dark red rose pendant | غامق أحمر وردة | 🌟 | no |
+| 15 | `6181223684368241913` | black rose cameo pendant | أسود وردة جوري | 🌟 | no |
+| 16 | `6183770827608036232` | dark red rose pendant | غامق أحمر وردة جوري | 🌟 | no |
 | 17 | `6181706816649434444` | silver ornate dagger | فضي | 🌟 | no |
 | 18 | `6181239451193186312` | black roses necklace | أسود ورود قلادة | 🌟 | no |
 | 19 | `6242127952713095920` | yellow pleading face big eyes | أصفر يترجى وجه وجوه عيون | 🥺 | no |
@@ -206,7 +206,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `6242194142454094048` | yellow face looking up hands together | أصفر وجه وجوه فوق يد أيادي | 🙂 | no |
-| 2 | `6242325881985963760` | thorn crown with dark roses | تاج غامق ورود | 🌟 | no |
+| 2 | `6242325881985963760` | thorn crown with dark roses | تاج كراون ملك غامق ورود | 🌟 | no |
 | 3 | `6242546398491842364` | white angel wings | أبيض ملاك أجنحة | 🪽 | no |
 | 4 | `6242023464748719832` | two swans making heart | بجعات قلب قلوب | 🫁 | no |
 | 5 | `6253703306187642506` | long sword part 1 tip | سيف | ⭐ | yes |
@@ -234,13 +234,13 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `6323489768764086732` | cute white cat pink bow eyes closed | كيوت حلو أبيض قطة بزونة قطط وردي فيونكة شريط عيون مغلق | 😌 | no |
 | 2 | `6323167289734601227` | cute white cat with exclamation | كيوت حلو أبيض قطة بزونة قطط تعجب | 😳 | no |
-| 3 | `6323534049876907991` | cute white cat with hearts | كيوت حلو أبيض قطة بزونة قطط | 🥰 | no |
-| 4 | `6325466566116775709` | cute white cat winking | كيوت حلو أبيض قطة بزونة قطط يغمز | 👋 | no |
+| 3 | `6323534049876907991` | cute white cat with hearts | كيوت حلو أبيض قطة بزونة قطط قلوب قلب | 🥰 | no |
+| 4 | `6325466566116775709` | cute white cat winking | كيوت حلو أبيض قطة بزونة قطط يغمز غمزة | 👋 | no |
 | 5 | `6323287793632023508` | sketch anime girl in sweater | بنت | 🎀 | no |
 | 6 | `6325569808540635815` | pink cocktail glass with bow | وردي عصير كوكتيل زجاج فيونكة شريط | 🍸 | no |
 | 7 | `6325372231455085954` | cute white cat crying | كيوت حلو أبيض قطة بزونة قطط يبكي بكاء يبجي | 🥲 | no |
 | 8 | `6323227878838244709` | yellow face with sparkle eyes | أصفر وجه وجوه لمعة بريق عيون | 🥹 | no |
-| 9 | `6325630191485851552` | yellow shy face with hearts hands | أصفر خجول وجه وجوه يد أيادي | ☺️ | no |
+| 9 | `6325630191485851552` | yellow shy face with hearts hands | أصفر خجول وجه وجوه قلوب قلب يد أيادي | ☺️ | no |
 | 10 | `6323157948180730661` | cute white cat orange bow blushing | كيوت حلو أبيض قطة بزونة قطط برتقالي فيونكة شريط خجلان | 🎀 | no |
 | 11 | `6323069312940643904` | cute white cat with black glasses | كيوت حلو أبيض قطة بزونة قطط أسود نظارة | 🎀 | no |
 | 12 | `6323073032382322936` | cute white cat with big white glasses | كيوت حلو أبيض قطة بزونة قطط نظارة | 🎀 | no |
@@ -259,7 +259,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `6089100402555362227` | empty transparent |  | ▫️ | no |
+| 1 | `6089100402555362227` | empty transparent | فارغ شفاف | ▫️ | no |
 | 2 | `6086760354048645742` | white word Angel | أبيض كلمة ملاك | ▫️ | no |
 | 3 | `6088953695062464256` | woman with dark hair glowing | امرأة غامق شعر مضيء | ▫️ | no |
 | 4 | `6088975423302014138` | silver heart locket | فضي قلب قلوب | 🤍 | no |

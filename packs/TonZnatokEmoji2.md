@@ -51,7 +51,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 6 | `5465221922813943516` | blue square question mark | أزرق مربع سؤال استفهام علامة | ❓ | yes |
 | 7 | `5467719386167023241` | blue square at-sign | أزرق مربع | 🔴 | yes |
 | 8 | `5465184569483372120` | blue square percent | أزرق مربع بالمية نسبة | 🟡 | yes |
-| 9 | `5467866149494496558` | blue square dollar | أزرق مربع دولار | 🔵 | yes |
+| 9 | `5467866149494496558` | blue square dollar | أزرق مربع دولار رصيد | 🔵 | yes |
 | 10 | `5467381702953309344` | blue square ruble | أزرق مربع روبل | 🟤 | yes |
 | 11 | `5467484722038873535` | blue square quotation marks | أزرق مربع | 🔶 | yes |
 | 12 | `5467512072390613748` | blue square dot | أزرق مربع نقطة | 🔵 | yes |
@@ -60,8 +60,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 15 | `5467370381419519863` | blue bookmark | أزرق حفظ علامة | ⭐ | yes |
 | 16 | `5465261870304762910` | blue paper clip | أزرق ورقة | 📎 | yes |
 | 17 | `5465298472016059249` | blue push pin | أزرق دبوس تثبيت | 📌 | yes |
-| 18 | `5465575278363319550` | blue document with clock | أزرق مستند ساعة وقت | 📃 | yes |
-| 19 | `5465665580050717956` | light blue square check mark | فاتح أزرق مربع صح علامة | ✔️ | yes |
+| 18 | `5465575278363319550` | blue document with clock | أزرق مستند قوانين شروط ساعة وقت | 📃 | yes |
+| 19 | `5465665580050717956` | light blue square check mark | فاتح أزرق مربع صح موافق قبول تأكيد علامة | ✔️ | yes |
 | 20 | `5467491473727461699` | blue rocket with orange stars | أزرق صاروخ برتقالي نجوم | 🚀 | yes |
 
 ## TonZnatokEmoji2, picture 3
@@ -76,7 +76,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5240059263048517877` | blue TON icon | أزرق تون أيقونة أيقونات | 😀 | yes |
 | 5 | `5240487046086169983` | blue gift icon | أزرق هدية هدايا أيقونة أيقونات | 😀 | yes |
 | 6 | `5242606681166220600` | blue letter V logo icon | أزرق حرف حروف شعار شعارات أيقونة أيقونات | 😀 | yes |
-| 7 | `5242688495998236770` | blue wallet icon | أزرق محفظة أيقونة أيقونات | 😀 | yes |
+| 7 | `5242688495998236770` | blue wallet icon | أزرق محفظة رصيد أيقونة أيقونات | 😀 | yes |
 | 8 | `5242635865468992939` | green Tether USDT coin | أخضر تيثر عملة | 😀 | yes |
 | 9 | `5242428543102649700` | orange bitcoin coin | برتقالي بيتكوين عملة | 😀 | yes |
 | 10 | `5242542514354814785` | black Tonkeeper diamond icon | أسود ألماسة أيقونة أيقونات | 😀 | yes |
@@ -100,7 +100,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 1 | `5240217429514161358` | blue frog in bow tie with cocktail | أزرق ضفدع ضفادع فيونكة شريط عصير كوكتيل | 🍷 | yes |
 | 2 | `5222124660736431907` | angry blue frog in fire | عصبي غضبان زعلان أزرق ضفدع ضفادع نار | 😡 | yes |
 | 3 | `5224273823716645461` | blue frog throwing pan | أزرق ضفدع ضفادع | 🫠 | yes |
-| 4 | `5224349269112165367` | shocked blue frog with exclamation | مصدوم أزرق ضفدع ضفادع تعجب | 💀 | yes |
+| 4 | `5224349269112165367` | shocked blue frog with exclamation | مصدوم صدمة أزرق ضفدع ضفادع تعجب | 💀 | yes |
 | 5 | `5221995880437029003` | amazed blue frog with sparkles | أزرق ضفدع ضفادع لمعة بريق | 🤩 | yes |
 | 6 | `5210731353745693605` | silly blue frog with propeller hat tongue out | أزرق ضفدع ضفادع قبعة لسان | 🤪 | yes |
 | 7 | `5206542111364647309` | knife in blue pocket | سكين أزرق | 😉 | yes |
@@ -113,7 +113,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5456580397074778248` | crying blue frog in tears pool | يبكي بكاء يبجي أزرق ضفدع ضفادع | 😢 | yes |
 | 15 | `5454212061913454923` | blue frog with gift box | أزرق ضفدع ضفادع هدية هدايا صندوق علبة طلب | 🎁 | yes |
 | 16 | `5456357252048915470` | sleeping blue frog zzz | نايم نوم أزرق ضفدع ضفادع | 💤 | yes |
-| 17 | `5456375582969334963` | blue frog at laptop earning money | أزرق ضفدع ضفادع آت لابتوب فلوس مال | 🤑 | yes |
+| 17 | `5456375582969334963` | blue frog at laptop earning money | أزرق ضفدع ضفادع آت لابتوب فلوس مال أرباح سحب | 🤑 | yes |
 | 18 | `5456648738594393733` | blue frog drinking coffee with red scarf | أزرق ضفدع ضفادع يشرب قهوة أحمر وشاح | ☕️ | yes |
 | 19 | `5456369651619499139` | blue frog under white arch | أزرق ضفدع ضفادع أبيض | 🎉 | yes |
 | 20 | `5278344558575389608` | blue frog with no-entry sign | أزرق ضفدع ضفادع علامة لافتة | 🚯 | yes |
@@ -125,7 +125,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5278697561937446024` | blue ninja frog shooting gun | أزرق نينجا ضفدع ضفادع رمي مسدس سلاح | 🔫 | yes |
-| 2 | `5278358066247535288` | hands counting green money | يد أيادي أخضر فلوس مال | 🤑 | yes |
+| 2 | `5278358066247535288` | hands counting green money | يد أيادي أخضر فلوس مال أرباح سحب | 🤑 | yes |
 | 3 | `5278512195443921402` | two blue frogs side by side | أزرق | 😭 | yes |
 | 4 | `5456493350972589651` | blue frog thinking math | أزرق ضفدع ضفادع يفكر | 📔 | yes |
 | 5 | `5278539197903306320` | blue frog solving math | أزرق ضفدع ضفادع | 🪯 | yes |
@@ -157,20 +157,20 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5278740193782827010` | blue frog in burning room | أزرق ضفدع ضفادع يحترق | 😁 | yes |
 | 5 | `5276006794991275690` | blue frog with golden award statue | أزرق ضفدع ضفادع ذهبي جائزة تمثال | 🤩 | yes |
 | 6 | `5278245439320129160` | blue frog freezing in ice cave | أزرق ضفدع ضفادع ثلج كهف | 😔 | yes |
-| 7 | `5278264508974924562` | black empty square | أسود مربع | 🤯 | yes |
+| 7 | `5278264508974924562` | black empty square | أسود فارغ مربع | 🤯 | yes |
 | 8 | `5278457460380697623` | blue frog driving gold car | أزرق ضفدع ضفادع يسوق ذهبي سيارة سيارات | 😎 | yes |
 | 9 | `5219868462876229629` | black hooded dog sitting Telegram | أسود كلب كلاب كاعد تليجرام تلكرام | ⚫️ | yes |
 | 10 | `5220062737131936367` | black white astronaut flying | أسود أبيض رائد فضاء يطير | 🚀 | yes |
 | 11 | `5220156367418984734` | two open doors | مفتوح | 💀 | yes |
 | 12 | `5276339955604428778` | black hooded dog dreaming in bed | أسود كلب كلاب فراش نوم | 💤 | yes |
 | 13 | `5219791561486796879` | black hooded figure holding Telegram flag | أسود شايل تليجرام تلكرام علم أعلام | 🔥 | yes |
-| 14 | `5217860853428160608` | toy claw machine |  | 🎰 | yes |
+| 14 | `5217860853428160608` | toy claw machine | لعبة مخلب ماكنة آلة | 🎰 | yes |
 | 15 | `5219714741701738397` | black hooded and white frog dinner date | أسود أبيض ضفدع ضفادع | 🩷 | yes |
 | 16 | `5278580975050197052` | black hooded figure with GUILTY sign | أسود علامة لافتة | 🗿 | yes |
 | 17 | `5220097942978854791` | black hooded figure looking at phone | أسود آت تلفون موبايل | 📱 | yes |
 | 18 | `5220222965181875191` | black hooded and dark red frogs hugging | أسود غامق أحمر يحضن | 😂 | yes |
 | 19 | `5278588658746688892` | black hooded dog holding small frog | أسود كلب كلاب شايل ضفدع ضفادع | 🤝 | yes |
-| 20 | `5278488289655949001` | black car REDO trophy | أسود سيارة سيارات كأس جائزة | 🚓 | yes |
+| 20 | `5278488289655949001` | black car REDO trophy | أسود سيارة سيارات كأس جائزة مسابقة بطولة | 🚓 | yes |
 
 ## TonZnatokEmoji2, picture 7
 
@@ -179,10 +179,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5219856776270217697` | white black sports car | أبيض أسود سيارة سيارات | 🏎 | yes |
-| 2 | `5217527426527035867` | hands covering face with money | يد أيادي وجه وجوه فلوس مال | 💸 | yes |
-| 3 | `5217835641970131929` | money stack with star and gold coins | فلوس مال نجمة نجوم ذهبي عملات | 💰 | yes |
+| 2 | `5217527426527035867` | hands covering face with money | يد أيادي وجه وجوه فلوس مال أرباح سحب | 💸 | yes |
+| 3 | `5217835641970131929` | money stack with star and gold coins | فلوس مال أرباح سحب نجمة نجوم ذهبي عملات | 💰 | yes |
 | 4 | `5210667869834090640` | blue and green frogs looking | أزرق أخضر | 🤝 | yes |
-| 5 | `5456434282287369138` | brown leather frog with money | بني ضفدع ضفادع فلوس مال | 💰 | yes |
+| 5 | `5456434282287369138` | brown leather frog with money | بني ضفدع ضفادع فلوس مال أرباح سحب | 💰 | yes |
 | 6 | `5246717201091693652` | grey frog judge with gavel | رمادي ضفدع ضفادع قاضي مطرقة | 🔨 | yes |
 | 7 | `5278398000853453648` | rainbow frog glowing | قوس قزح ضفدع ضفادع مضيء | 👍 | yes |
 | 8 | `5278412032511608449` | red black striped frog cheering | أحمر أسود ضفدع ضفادع | 🔥 | yes |
@@ -247,7 +247,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `5264839046798023559` | nearly invisible grey frog | رمادي ضفدع ضفادع | 🚫 | yes |
 | 14 | `5194952008972407594` | gold gift box with red ribbon | ذهبي هدية هدايا صندوق علبة طلب أحمر | 🎁 | yes |
 | 15 | `5474135470306795316` | grey blue GIFT button | رمادي أزرق هدية هدايا زر | 🎁 | yes |
-| 16 | `5438480588845652367` | slot machine 777 |  | 🎰 | yes |
+| 16 | `5438480588845652367` | slot machine 777 | قمار حظ عجلة الحظ ماكنة آلة | 🎰 | yes |
 | 17 | `5474389564866992299` | blue TON diamond | أزرق تون ألماسة | 💎 | yes |
 | 18 | `5300919220215780911` | blue star diamond | أزرق نجمة نجوم ألماسة | 💎 | yes |
 | 19 | `5301091341030168835` | blue star diamond | أزرق نجمة نجوم ألماسة | 💎 | yes |
@@ -264,7 +264,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 3 | `5339493519797035553` | red clown frog with rainbow hair | أحمر مهرج ضفدع ضفادع قوس قزح شعر | 🤡 | yes |
 | 4 | `5339345102907156839` | red frog holding white heart | أحمر ضفدع ضفادع شايل أبيض قلب قلوب | ❤️ | yes |
 | 5 | `5339522618200463844` | red frog sitting | أحمر ضفدع ضفادع كاعد | 🫡 | yes |
-| 6 | `5339475145926943115` | prisoner frog with duck soldier | ضفدع ضفادع بطة جندي | 😄 | yes |
+| 6 | `5339475145926943115` | prisoner frog with duck soldier | ضفدع ضفادع بطة جندي جيش عسكري | 😄 | yes |
 | 7 | `5339291510305233741` | calico cat | قطة بزونة قطط | 🤩 | no |
 | 8 | `5375077379678970906` | white four point star | أبيض نجمة نجوم | 😀 | no |
 | 9 | `5411282523760142418` | blue diamond gem | أزرق ألماسة جوهرة | 💎 | yes |

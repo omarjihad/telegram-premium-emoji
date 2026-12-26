@@ -93,8 +93,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5327861060437289589` | blue verified badge transparent check | أزرق توثيق موثق شارة صح | ☑️ | yes |
-| 2 | `5327882148726710309` | blue verified badge transparent check | أزرق توثيق موثق شارة صح | ☑️ | yes |
+| 1 | `5327861060437289589` | blue verified badge transparent check | أزرق توثيق موثق شارة شفاف صح موافق قبول تأكيد | ☑️ | yes |
+| 2 | `5327882148726710309` | blue verified badge transparent check | أزرق توثيق موثق شارة شفاف صح موافق قبول تأكيد | ☑️ | yes |
 | 3 | `5327788415360442580` | purple blue gradient verified badge | بنفسجي أزرق توثيق موثق شارة | ✅ | yes |
 | 4 | `5321561275421959192` | thin wavy circle loading | دائرة تحميل انتظار | 👻 | yes |
 | 5 | `5323450803334160303` | dark red down arrow | غامق أحمر جوه أسفل سهم أسهم | 👾 | yes |
@@ -184,9 +184,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5328303381939232930` | sky blue verified badge rounded | سما أزرق توثيق موثق شارة | ☑️ | yes |
 | 9 | `5330040292483537840` | sky blue verified badge rounded | سما أزرق توثيق موثق شارة | ☑️ | yes |
 | 10 | `5330120814530404027` | sky blue verified badge rounded | سما أزرق توثيق موثق شارة | ☑️ | yes |
-| 11 | `5327930789231338804` | blue verified badge rounded transparent check | أزرق توثيق موثق شارة صح | ☑️ | yes |
-| 12 | `5328069435070620080` | black check mark | أسود صح علامة | ☑️ | yes |
-| 13 | `5328252555296251187` | white check mark | أبيض صح علامة | ☑️ | yes |
+| 11 | `5327930789231338804` | blue verified badge rounded transparent check | أزرق توثيق موثق شارة شفاف صح موافق قبول تأكيد | ☑️ | yes |
+| 12 | `5328069435070620080` | black check mark | أسود صح موافق قبول تأكيد علامة | ☑️ | yes |
+| 13 | `5328252555296251187` | white check mark | أبيض صح موافق قبول تأكيد علامة | ☑️ | yes |
 | 14 | `5327927610955537449` | purple blue gradient verified badge | بنفسجي أزرق توثيق موثق شارة | ✅ | yes |
 | 15 | `5318923358048362113` | red gradient star | أحمر نجمة نجوم | ⭐️ | yes |
 | 16 | `5319071650384191628` | orange gradient star | برتقالي نجمة نجوم | ⭐️ | yes |
@@ -264,11 +264,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 7 | `5319187713285433780` | black star | أسود نجمة نجوم | ⭐️ | yes |
 | 8 | `5321353755487117157` | silver gradient star | فضي نجمة نجوم | ⭐️ | yes |
 | 9 | `5327875749225441468` | blue yellow Ukraine star | أزرق أصفر نجمة نجوم | 🇺🇦 | yes |
-| 10 | `5319028808085415529` | purple pink premium star | بنفسجي وردي بريميوم مميز نجمة نجوم | 💜 | yes |
+| 10 | `5319028808085415529` | purple pink premium star | بنفسجي وردي بريميوم مميز اشتراك نجمة نجوم | 💜 | yes |
 | 11 | `5330498591263824200` | sky blue star | سما أزرق نجمة نجوم | ⭐️ | yes |
 | 12 | `5328260647014637699` | sky blue star | سما أزرق نجمة نجوم | ⭐️ | yes |
-| 13 | `5327809228771960710` | purple blue check mark | بنفسجي أزرق صح علامة | ☑️ | yes |
+| 13 | `5327809228771960710` | purple blue check mark | بنفسجي أزرق صح موافق قبول تأكيد علامة | ☑️ | yes |
 | 14 | `5321329506101764577` | white blue star | أبيض أزرق نجمة نجوم | 🤍 | yes |
 | 15 | `5318781894710534689` | white red star | أبيض أحمر نجمة نجوم | 🤍 | yes |
-| 16 | `5327781513347999564` | pink blue premium star | وردي أزرق بريميوم مميز نجمة نجوم | ✅ | yes |
-| 17 | `5330425370661363091` | large pink blue premium star | وردي أزرق بريميوم مميز نجمة نجوم | ✅ | yes |
+| 16 | `5327781513347999564` | pink blue premium star | وردي أزرق بريميوم مميز اشتراك نجمة نجوم | ✅ | yes |
+| 17 | `5330425370661363091` | large pink blue premium star | وردي أزرق بريميوم مميز اشتراك نجمة نجوم | ✅ | yes |

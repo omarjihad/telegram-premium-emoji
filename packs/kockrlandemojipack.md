@@ -18,13 +18,13 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `5825753765541580659` | green frog waving hello | أخضر ضفدع ضفادع يسلم تحية هلو مرحبا | ✋ | yes |
 | 2 | `5832260147073780752` | green frog with fedora hat | أخضر ضفدع ضفادع قبعة | 🎩 | yes |
-| 3 | `5859591738397561346` | empty with small frog corner | ضفدع ضفادع | 🤗 | yes |
+| 3 | `5859591738397561346` | empty with small frog corner | فارغ ضفدع ضفادع | 🤗 | yes |
 | 4 | `5823706865732684874` | green frog raising hand | أخضر ضفدع ضفادع يد | 👋 | yes |
 | 5 | `5990281863728468779` | green frog crying cheering | أخضر ضفدع ضفادع يبكي بكاء يبجي | 👋 | yes |
 | 6 | `5846132869965024622` | green frog drinking coffee | أخضر ضفدع ضفادع يشرب قهوة | ☕️ | yes |
 | 7 | `5843949948541864880` | green frog mouth open with spatula | أخضر ضفدع ضفادع حلك فم مفتوح | 🍻 | yes |
-| 8 | `5823689256366771156` | green frog with money | أخضر ضفدع ضفادع فلوس مال | 💸 | yes |
-| 9 | `5832384984593206481` | green frog raining money | أخضر ضفدع ضفادع فلوس مال | 💰 | yes |
+| 8 | `5823689256366771156` | green frog with money | أخضر ضفدع ضفادع فلوس مال أرباح سحب | 💸 | yes |
+| 9 | `5832384984593206481` | green frog raining money | أخضر ضفدع ضفادع فلوس مال أرباح سحب | 💰 | yes |
 | 10 | `5825534997087391628` | green frog in suit | أخضر ضفدع ضفادع | 🍒 | yes |
 | 11 | `5778476195771323325` | green frog in suit big eyes | أخضر ضفدع ضفادع عيون | 👀 | yes |
 | 12 | `5859555733686717474` | green frog with gas mask and woman | أخضر ضفدع ضفادع قناع امرأة | 🍒 | yes |
@@ -52,7 +52,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 7 | `5846130524912881914` | green frog sad | أخضر ضفدع ضفادع حزين زعلان | 😭 | yes |
 | 8 | `5859484149466794803` | green frog sitting drinking juice | أخضر ضفدع ضفادع كاعد يشرب | 😭 | yes |
 | 9 | `5823187398028168504` | green frog in rain with umbrella | أخضر ضفدع ضفادع مطر مظلة | 💧 | yes |
-| 10 | `5859227881653145513` | coffee cup from above | قهوة كأس | 😔 | yes |
+| 10 | `5859227881653145513` | coffee cup from above | قهوة كأس كوب استكان | 😔 | yes |
 | 11 | `5846197380373810711` | green frog smug sleepy | أخضر ضفدع ضفادع نعسان | 🤔 | yes |
 | 12 | `5832166379347776054` | green frog thinking | أخضر ضفدع ضفادع يفكر | 🤔 | yes |
 | 13 | `5846089035528802815` | green frog big eyes happy | أخضر ضفدع ضفادع عيون فرحان سعيد | 🤔 | yes |
@@ -73,17 +73,17 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 1 | `5832262767003831740` | green frog thumbs up | أخضر ضفدع ضفادع لايك إعجاب فوق | 👍 | yes |
 | 2 | `5832418871885172599` | green frog worried | أخضر ضفدع ضفادع قلق | 🙅‍♂️ | yes |
 | 3 | `5832287978461859247` | green frog staring | أخضر ضفدع ضفادع | 👌 | yes |
-| 4 | `5832302877703409213` | nurse frog with red cross hat | ممرضة ضفدع ضفادع أحمر غلط قبعة | 🏥 | yes |
+| 4 | `5832302877703409213` | nurse frog with red cross hat | ممرضة ضفدع ضفادع أحمر غلط رفض إلغاء ممنوع قبعة | 🏥 | yes |
 | 5 | `5832249220676980347` | green frog holding torch | أخضر ضفدع ضفادع شايل | 🔥 | yes |
 | 6 | `5832498930075569576` | green frog refusing disgusted | أخضر ضفدع ضفادع | 😒 | yes |
 | 7 | `5832199970286996935` | green frog hugging teddy bear | أخضر ضفدع ضفادع يحضن دبدوب دب | 🤗 | yes |
 | 8 | `5832259807771364340` | green frog angry | أخضر ضفدع ضفادع عصبي غضبان زعلان | 🙅‍♂️ | yes |
-| 9 | `5992163643519669293` | green frog surprised | أخضر ضفدع ضفادع متفاجئ | 👍 | yes |
+| 9 | `5992163643519669293` | green frog surprised | أخضر ضفدع ضفادع متفاجئ صدمة تعجب | 👍 | yes |
 | 10 | `5832330099206131916` | green frog turned away drooling | أخضر ضفدع ضفادع | 😢 | yes |
 | 11 | `5832181050956057704` | green frog turned away | أخضر ضفدع ضفادع | 😒 | yes |
 | 12 | `5861931460486761846` | green frog on blue sofa | أخضر ضفدع ضفادع أزرق | 😰 | yes |
 | 13 | `5846212335449935664` | green frog watching anime laptop | أخضر ضفدع ضفادع لابتوب | 👧 | yes |
-| 14 | `5848478235641253452` | green frog reading book | أخضر ضفدع ضفادع يقرا كتاب | 📖 | yes |
+| 14 | `5848478235641253452` | green frog reading book | أخضر ضفدع ضفادع يقرا كتاب قرآن قراءة | 📖 | yes |
 | 15 | `5931374321384557692` | green frog with glasses reading paper | أخضر ضفدع ضفادع نظارة يقرا ورقة | ✏️ | yes |
 | 16 | `5848357242117557630` | two frogs in meeting smoking | يدخن تدخين | 👥 | yes |
 | 17 | `5832168213298809949` | green frog mouth open | أخضر ضفدع ضفادع حلك فم مفتوح | 🙊 | yes |
@@ -125,10 +125,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `5832496894261071430` | small green frog flexing | أخضر ضفدع ضفادع عضلات قوة | 🏆 | yes |
 | 2 | `5832626486309293358` | green frog happy crying | أخضر ضفدع ضفادع فرحان سعيد يبكي بكاء يبجي | 😊 | yes |
-| 3 | `5832533925469098183` | toilet door sign | علامة لافتة | 🚽 | yes |
+| 3 | `5832533925469098183` | toilet door sign | باب علامة لافتة | 🚽 | yes |
 | 4 | `5848315971776811004` | green frog on toilet | أخضر ضفدع ضفادع | 🚽 | yes |
 | 5 | `5832618763958095771` | green frog in yellow raincoat | أخضر ضفدع ضفادع أصفر | 💧 | yes |
-| 6 | `5832225005651365030` | green frog shocked | أخضر ضفدع ضفادع مصدوم | 😱 | yes |
+| 6 | `5832225005651365030` | green frog shocked | أخضر ضفدع ضفادع مصدوم صدمة | 😱 | yes |
 | 7 | `5843730419878464962` | green frog sad front | أخضر ضفدع ضفادع حزين زعلان | 🙁 | yes |
 | 8 | `5931560559756447270` | green frog big wet eyes close | أخضر ضفدع ضفادع عيون | 😐 | yes |
 | 9 | `5832592787995889111` | green frog messy crying | أخضر ضفدع ضفادع يبكي بكاء يبجي | 😣 | yes |
@@ -138,10 +138,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `5847925855602347660` | green frog playing cards | أخضر ضفدع ضفادع يلعب بطاقات أوراق | 🃏 | yes |
 | 14 | `5832702502935465153` | green frog holding pink heart | أخضر ضفدع ضفادع شايل وردي قلب قلوب | ❤️ | yes |
 | 15 | `5886332191897555942` | green frog evil smile | أخضر ضفدع ضفادع | 🤔 | yes |
-| 16 | `5832687303046204624` | green frog laughing pointing belly | أخضر ضفدع ضفادع ضحك يضحك يأشر | 🍔 | yes |
+| 16 | `5832687303046204624` | green frog laughing pointing belly | أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة يأشر | 🍔 | yes |
 | 17 | `5832508842860088429` | green frog fist | أخضر ضفدع ضفادع قبضة | 👊 | yes |
 | 18 | `5834734628056863017` | green frog with small camera gun | أخضر ضفدع ضفادع كاميرا مسدس سلاح | 🔫 | yes |
-| 19 | `5847957479446547693` | soldier frog with rifle | جندي ضفدع ضفادع بندقية سلاح | 🔫 | yes |
+| 19 | `5847957479446547693` | soldier frog with rifle | جندي جيش عسكري ضفدع ضفادع بندقية سلاح | 🔫 | yes |
 | 20 | `5832427444639895002` | green frog walking | أخضر ضفدع ضفادع يمشي | 🏃‍♂️ | yes |
 
 ## kockrlandemojipack, picture 6
@@ -165,11 +165,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `5850475451268469732` | green gamer frog red eyes headset | أخضر ضفدع ضفادع أحمر عيون | 🎮 | yes |
 | 14 | `5929336702999989629` | green frog dirty chocolate mouth | أخضر ضفدع ضفادع شوكولاتة حلك فم | 💩 | yes |
 | 15 | `5850264052978159801` | green frog standing thin | أخضر ضفدع ضفادع واقف | 💃 | yes |
-| 16 | `5848387259643990159` | green frog laughing crying | أخضر ضفدع ضفادع ضحك يضحك يبكي بكاء يبجي | 🤣 | yes |
+| 16 | `5848387259643990159` | green frog laughing crying | أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة يبكي بكاء يبجي | 🤣 | yes |
 | 17 | `5850544050486119759` | red demon frog in fire screaming | أحمر شيطان ضفدع ضفادع نار | 🤬 | yes |
 | 18 | `5850304528749956999` | sad green frog lying down | حزين زعلان أخضر ضفدع ضفادع جوه أسفل | 😓 | yes |
 | 19 | `5850365843703074164` | white square | أبيض مربع | 📸 | yes |
-| 20 | `5949750128507097348` | green frog laughing hand on mouth | أخضر ضفدع ضفادع ضحك يضحك يد حلك فم | 😂 | yes |
+| 20 | `5949750128507097348` | green frog laughing hand on mouth | أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة يد حلك فم | 😂 | yes |
 
 ## kockrlandemojipack, picture 7
 
@@ -179,7 +179,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `5848480726722286913` | green frog grin pointing | أخضر ضفدع ضفادع يأشر | 😆 | yes |
 | 2 | `5850236363324001582` | sleeping green frog with pillow | نايم نوم أخضر ضفدع ضفادع | 💤 | yes |
-| 3 | `5850343127621046732` | happy green frog with money | فرحان سعيد أخضر ضفدع ضفادع فلوس مال | 💸 | yes |
+| 3 | `5850343127621046732` | happy green frog with money | فرحان سعيد أخضر ضفدع ضفادع فلوس مال أرباح سحب | 💸 | yes |
 | 4 | `5859658366225223187` | green frog clapping | أخضر ضفدع ضفادع تصفيق | 🔞 | yes |
 | 5 | `5850710428929232183` | green frog sly | أخضر ضفدع ضفادع | 🤔 | yes |
 | 6 | `5850353912283926295` | nervous green frog eating at table | أخضر ضفدع ضفادع ياكل آت | 😓 | yes |
@@ -191,9 +191,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 12 | `5850699094510538297` | green frog cat ears | أخضر ضفدع ضفادع قطة بزونة قطط | 🐱 | yes |
 | 13 | `5857421087695965811` | green frog washing hair in shower | أخضر ضفدع ضفادع شعر | 🧼 | yes |
 | 14 | `5861877498517654958` | green frog side look | أخضر ضفدع ضفادع | 🔍 | yes |
-| 15 | `5859403554405485775` | START coin slot | عملة | 🔑 | yes |
+| 15 | `5859403554405485775` | START coin slot | عملة قمار حظ عجلة الحظ | 🔑 | yes |
 | 16 | `5859355820138959282` | green frog with sunset sunglasses | أخضر ضفدع ضفادع نظارة شمسية | 🕶 | yes |
-| 17 | `5859481997688180495` | excited green frog fists | أخضر ضفدع ضفادع | 🖕 | yes |
+| 17 | `5859481997688180495` | excited green frog fists | أخضر ضفدع ضفادع قبضات | 🖕 | yes |
 | 18 | `5859424732889222551` | green frog holding NEXT GAME sign | أخضر ضفدع ضفادع شايل لعبة ألعاب علامة لافتة | ➡️ | yes |
 | 19 | `5859533859418279473` | fat blue shirt frog | أزرق تيشيرت ضفدع ضفادع | 🍆 | yes |
 | 20 | `5859416770019856426` | green frog saluting | أخضر ضفدع ضفادع | 🧠 | yes |
@@ -215,7 +215,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `5961026285969871296` | frog hand holding sword left | ضفدع ضفادع يد شايل سيف يسار | ⚔️ | yes |
 | 10 | `5958671557264937651` | angry green frog | عصبي غضبان زعلان أخضر ضفدع ضفادع | 🤢 | yes |
 | 11 | `5771497256167413008` | green frog looking up annoyed | أخضر ضفدع ضفادع فوق | 😠 | yes |
-| 12 | `5773639813487924348` | old photo soldier frog | قديم صورة جندي ضفدع ضفادع | 🪖 | yes |
+| 12 | `5773639813487924348` | old photo soldier frog | قديم صورة جندي جيش عسكري ضفدع ضفادع | 🪖 | yes |
 | 13 | `5774129504184178341` | green frog with beer | أخضر ضفدع ضفادع مشروب | 🍺 | yes |
 | 14 | `5774159302667278129` | rough frog with bandana smoking | ضفدع ضفادع يدخن تدخين | 🐍 | yes |
 | 15 | `5773687277171513662` | green frog eating noodles | أخضر ضفدع ضفادع ياكل نودلز | 🍜 | yes |
@@ -245,7 +245,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 12 | `5773757040325301107` | green frog hugging teddy bear sitting | أخضر ضفدع ضفادع يحضن دبدوب دب كاعد | 😞 | yes |
 | 13 | `5773947324556383889` | green frog holding THANK YOU SO MUCH sign | أخضر ضفدع ضفادع شايل شكرا علامة لافتة | 🙏 | yes |
 | 14 | `5775981249269078163` | red brick wall | أحمر طابوق حايط | 🤨 | yes |
-| 15 | `5774084170804367871` | princess frog with gold crown | أميرة ضفدع ضفادع ذهبي تاج | 👸 | yes |
+| 15 | `5774084170804367871` | princess frog with gold crown | أميرة ضفدع ضفادع ذهبي تاج كراون ملك | 👸 | yes |
 | 16 | `5961004209837970302` | green frog shy hands | أخضر ضفدع ضفادع خجول يد أيادي | 😋 | yes |
 | 17 | `5958768713720140845` | French frog with beret and bread | ضفدع ضفادع خبز | 🇫🇷 | yes |
 | 18 | `5960940356559181365` | pirate frog with hat | قرصان ضفدع ضفادع قبعة | 🏴‍☠️ | yes |
@@ -261,11 +261,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 1 | `5961042379212330511` | blushing frog with bucket hat | خجلان ضفدع ضفادع قبعة | 👒 | yes |
 | 2 | `5960850948224993708` | green frog bored leaning | أخضر ضفدع ضفادع ملل | 🙄 | yes |
 | 3 | `5960973681210430405` | two frogs kissing with heart | بوسة قلب قلوب | 💋 | yes |
-| 4 | `5960645610133527078` | green frog laughing big teeth | أخضر ضفدع ضفادع ضحك يضحك | 😁 | yes |
+| 4 | `5960645610133527078` | green frog laughing big teeth | أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة | 😁 | yes |
 | 5 | `5960827450458904160` | green frog blushing fingers | أخضر ضفدع ضفادع خجلان | 🙈 | yes |
 | 6 | `5960916059929187328` | brown green frog screaming blurry | بني أخضر ضفدع ضفادع | 🤬 | yes |
 | 7 | `5960837938769040272` | green frog giggling | أخضر ضفدع ضفادع | 🤭 | yes |
-| 8 | `5960860100800287659` | two frogs friends laughing | ضحك يضحك | 👥 | yes |
+| 8 | `5960860100800287659` | two frogs friends laughing | ضحك يضحك هههه ضحكة | 👥 | yes |
 | 9 | `5960906662540743354` | grandma frog with grey hair and glasses | ضفدع ضفادع رمادي شعر نظارة | 👵 | yes |
 | 10 | `5971844776012551840` | rich frog in armchair | ضفدع ضفادع | 😑 | yes |
 | 11 | `5775916214874281431` | happy green frog big thumbs up | فرحان سعيد أخضر ضفدع ضفادع لايك إعجاب فوق | 👍 | yes |
@@ -274,7 +274,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5775976335826491389` | fat blue frog waving | أزرق ضفدع ضفادع يسلم تحية | 🕺 | yes |
 | 15 | `5776104497650603182` | fat blue frog with red phone | أزرق ضفدع ضفادع أحمر تلفون موبايل | 📞 | yes |
 | 16 | `5778405887156691085` | two fat blue frogs | أزرق | 🤗 | yes |
-| 17 | `5778437579720367020` | nurse fat frog white red cross | ممرضة ضفدع ضفادع أبيض أحمر غلط | 👨‍⚕️ | yes |
+| 17 | `5778437579720367020` | nurse fat frog white red cross | ممرضة ضفدع ضفادع أبيض أحمر غلط رفض إلغاء ممنوع | 👨‍⚕️ | yes |
 | 18 | `5778449541204285011` | fat blue frog with sunglasses | أزرق ضفدع ضفادع نظارة شمسية | 😎 | yes |
 | 19 | `5776379852298916650` | fat blue frog standing | أزرق ضفدع ضفادع واقف | 😐 | yes |
 | 20 | `5778631634932733803` | fat blue frog looking | أزرق ضفدع ضفادع | 😐 | yes |

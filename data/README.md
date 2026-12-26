@@ -24,6 +24,8 @@ On a button:
 {"text": "Open", "callback_data": "open", "icon_custom_emoji_id": "@@ID@@"}
 ```
 
+The gallery writes this code for you: tap Select, mark the emoji you want, then open [My buttons](@@SITE@@#my). You name each button, choose its color, see how it looks in Telegram and copy the code for aiogram, python-telegram-bot, pyTelegramBotAPI, grammY, Telegraf or plain JSON.
+
 Complete bots to copy: [aiogram](examples/aiogram_bot.py), [python-telegram-bot](examples/ptb_bot.py), [pyTelegramBotAPI](examples/telebot_bot.py), [grammY](examples/grammy_bot.mjs), [Telegraf](examples/telegraf_bot.mjs).
 
 ### Where Telegram allows it
@@ -69,7 +71,7 @@ In other apps, add a remote (HTTP) MCP server with the address `@@API@@mcp`.
 @@API@@packs
 ```
 
-Answers are JSON. The full description is in [openapi.json](@@API@@openapi.json) and the code is in [worker/](worker). The service is free and has a daily limit, so save the IDs in your bot and do not call it for every message.
+Answers are JSON. The full description is in [openapi.json](@@API@@openapi.json) and the code is in [worker/](worker). The service is free and has a daily limit, so save the IDs in your bot and do not call it for every message. [Usage counts](@@API@@stats) are public: they hold the number of requests for each day and nothing about who sent them.
 
 ## Use it in code
 

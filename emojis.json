@@ -315,8 +315,8 @@
      "n": 24,
      "emoji": "✔️",
      "look": "green check mark",
-     "ar": "أخضر صح علامة تأكيد نجاح",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد علامة نجاح",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -327,8 +327,8 @@
      "n": 25,
      "emoji": "❌",
      "look": "red cross mark",
-     "ar": "أحمر غلط علامة إلغاء",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red",
       "orange"
@@ -353,8 +353,8 @@
      "n": 27,
      "emoji": "🔔",
      "look": "golden bell",
-     "ar": "ذهبي جرس تنبيه إشعارات الإشعارات",
-     "tags": "notification alert notifications",
+     "ar": "ذهبي جرس تنبيه إشعارات الإشعارات اشتراك",
+     "tags": "notification alert subscribe notifications",
      "colors": [
       "yellow",
       "orange"
@@ -421,8 +421,8 @@
      "n": 32,
      "emoji": "💵",
      "look": "green dollar sign",
-     "ar": "أخضر دولار علامة لافتة دفع الرصيد شحن",
-     "tags": "money price payment pay balance top up",
+     "ar": "أخضر دولار رصيد علامة لافتة دفع الرصيد شحن",
+     "tags": "money price payment cash pay balance top up",
      "colors": [
       "green"
      ],
@@ -679,8 +679,8 @@
      "n": 52,
      "emoji": "🛡",
      "look": "purple shield with check mark",
-     "ar": "بنفسجي درع صح علامة الأمان",
-     "tags": "security protection confirm yes done success",
+     "ar": "بنفسجي درع صح موافق قبول تأكيد علامة الأمان",
+     "tags": "security protection confirm yes done success accept approve",
      "colors": [
       "blue",
       "green",
@@ -907,7 +907,7 @@
      "n": 70,
      "emoji": "👑",
      "look": "orange crown with pink gem",
-     "ar": "برتقالي تاج وردي جوهرة المشرف",
+     "ar": "برتقالي تاج كراون ملك وردي جوهرة المشرف",
      "tags": "vip premium king admin",
      "colors": [
       "orange",
@@ -1127,7 +1127,7 @@
      "n": 87,
      "emoji": "💧",
      "look": "blue water drop",
-     "ar": "أزرق ماء قطرة",
+     "ar": "أزرق ماء ماي قطرة",
      "tags": "",
      "colors": [
       "blue",
@@ -1141,8 +1141,8 @@
      "n": 88,
      "emoji": "🗓",
      "look": "red calendar",
-     "ar": "أحمر تقويم التقويم",
-     "tags": "date schedule",
+     "ar": "أحمر تقويم يومي موعد التقويم المكافأة اليومية",
+     "tags": "date schedule daily event",
      "colors": [
       "white",
       "orange"
@@ -1168,8 +1168,8 @@
      "n": 90,
      "emoji": "🥇",
      "look": "gold medal number 1",
-     "ar": "ذهبي ميدالية رقم أرقام",
-     "tags": "winner rank",
+     "ar": "ذهبي ميدالية رقم أرقام مسابقة",
+     "tags": "winner rank contest",
      "colors": [
       "yellow",
       "orange",
@@ -1460,8 +1460,8 @@
      "n": 12,
      "emoji": "💵",
      "look": "star frog holding money",
-     "ar": "نجمة نجوم ضفدع ضفادع شايل فلوس مال",
-     "tags": "favorite rating pepe meme cash price payment",
+     "ar": "نجمة نجوم ضفدع ضفادع شايل فلوس مال أرباح سحب",
+     "tags": "favorite rating pepe meme cash price payment withdraw deposit earn salary",
      "colors": [
       "beige",
       "green",
@@ -1528,8 +1528,8 @@
      "n": 17,
      "emoji": "💸",
      "look": "brown leather frog with money",
-     "ar": "بني ضفدع ضفادع فلوس مال",
-     "tags": "pepe meme cash price payment",
+     "ar": "بني ضفدع ضفادع فلوس مال أرباح سحب",
+     "tags": "pepe meme cash price payment withdraw deposit earn salary",
      "colors": [
       "brown",
       "orange"
@@ -1738,7 +1738,7 @@
      "n": 33,
      "emoji": "🔔",
      "look": "kitchen cupboard door",
-     "ar": "",
+     "ar": "مطبخ خزانة كنتور باب",
      "tags": "",
      "colors": [
       "brown",
@@ -1751,7 +1751,7 @@
      "n": 34,
      "emoji": "🏆",
      "look": "smiling man at counter with BUY button",
-     "ar": "مبتسم يبتسم رجل آت شراء اشتري زر",
+     "ar": "مبتسم يبتسم رجل آت عداد شراء اشتري زر",
      "tags": "",
      "colors": [
       "brown",
@@ -1817,7 +1817,7 @@
      "n": 39,
      "emoji": "🐸",
      "look": "red dotted frog hugging heart",
-     "ar": "أحمر ضفدع ضفادع يحضن قلب قلوب",
+     "ar": "أحمر منقط ضفدع ضفادع يحضن قلب قلوب",
      "tags": "pepe meme love like favorite",
      "colors": [
       "red",
@@ -2156,7 +2156,7 @@
      "n": 65,
      "emoji": "🐸",
      "look": "green dotted frog hugging red heart",
-     "ar": "أخضر ضفدع ضفادع يحضن أحمر قلب قلوب",
+     "ar": "أخضر منقط ضفدع ضفادع يحضن أحمر قلب قلوب",
      "tags": "pepe meme love like favorite",
      "colors": [
       "green"
@@ -2615,7 +2615,7 @@
      "n": 14,
      "emoji": "😝",
      "look": "black laughing face tongue out",
-     "ar": "أسود ضحك يضحك وجه وجوه لسان",
+     "ar": "أسود ضحك يضحك هههه ضحكة وجه وجوه لسان",
      "tags": "",
      "colors": [
       "gray",
@@ -2641,8 +2641,8 @@
      "n": 16,
      "emoji": "💲",
      "look": "black dollar sign",
-     "ar": "أسود دولار علامة لافتة الرصيد",
-     "tags": "money price payment balance",
+     "ar": "أسود دولار رصيد علامة لافتة الرصيد",
+     "tags": "money price payment cash balance",
      "colors": [
       "black",
       "white",
@@ -2655,8 +2655,8 @@
      "n": 17,
      "emoji": "💵",
      "look": "black figure holding money fan",
-     "ar": "أسود شايل فلوس مال",
-     "tags": "cash price payment",
+     "ar": "أسود شايل فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "black",
       "gray"
@@ -2668,8 +2668,8 @@
      "n": 18,
      "emoji": "💵",
      "look": "black figure with white hand and money",
-     "ar": "أسود أبيض يد فلوس مال",
-     "tags": "cash price payment",
+     "ar": "أسود أبيض يد فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "black",
       "gray"
@@ -2721,7 +2721,7 @@
      "emoji": "🤝",
      "look": "black handshake",
      "ar": "أسود مصافحة اتفاق دعوة الأصدقاء",
-     "tags": "deal partner referral",
+     "tags": "deal partner invite referral",
      "colors": [
       "black",
       "gray"
@@ -3351,8 +3351,8 @@
      "n": 23,
      "emoji": "👛",
      "look": "blue wallet icon",
-     "ar": "أزرق محفظة أيقونة أيقونات المحفظة",
-     "tags": "balance pay payment",
+     "ar": "أزرق محفظة رصيد أيقونة أيقونات المحفظة",
+     "tags": "balance pay payment deposit withdraw",
      "colors": [
       "blue",
       "white"
@@ -3657,8 +3657,8 @@
      "n": 47,
      "emoji": "✅",
      "look": "green check icon",
-     "ar": "أخضر صح أيقونة أيقونات تأكيد نجاح",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد أيقونة أيقونات نجاح",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -3669,8 +3669,8 @@
      "n": 48,
      "emoji": "❌",
      "look": "red cross icon",
-     "ar": "أحمر غلط أيقونة أيقونات إلغاء",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع أيقونة أيقونات",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red"
      ],
@@ -3733,8 +3733,8 @@
      "n": 53,
      "emoji": "📥",
      "look": "green download icon",
-     "ar": "أخضر تنزيل تحميل أيقونة أيقونات",
-     "tags": "",
+     "ar": "أخضر تنزيل تحميل أيقونة أيقونات إيداع",
+     "tags": "deposit",
      "colors": [
       "green"
      ],
@@ -3850,8 +3850,8 @@
      "n": 62,
      "emoji": "👑",
      "look": "orange crown icon",
-     "ar": "برتقالي تاج أيقونة أيقونات المشرف",
-     "tags": "vip premium king admin",
+     "ar": "برتقالي تاج كراون ملك أيقونة أيقونات المشرف اشتراك",
+     "tags": "vip premium king admin subscribe",
      "colors": [
       "orange",
       "white"
@@ -4293,8 +4293,8 @@
      "n": 97,
      "emoji": "💵",
      "look": "blue USDC dollar icon",
-     "ar": "أزرق دولار أيقونة أيقونات",
-     "tags": "money price payment",
+     "ar": "أزرق دولار رصيد أيقونة أيقونات",
+     "tags": "money price payment cash",
      "colors": [
       "blue",
       "white"
@@ -4319,8 +4319,8 @@
      "n": 99,
      "emoji": "💵",
      "look": "green dollar icon",
-     "ar": "أخضر دولار أيقونة أيقونات دفع الرصيد شحن",
-     "tags": "money price payment pay balance top up",
+     "ar": "أخضر دولار رصيد أيقونة أيقونات دفع الرصيد شحن",
+     "tags": "money price payment cash pay balance top up",
      "colors": [
       "green",
       "white"
@@ -4488,7 +4488,7 @@
      "n": 112,
      "emoji": "♥️",
      "look": "dark red hearts card icon",
-     "ar": "غامق أحمر بطاقة كارت أيقونة أيقونات",
+     "ar": "غامق أحمر قلوب قلب بطاقة كارت أيقونة أيقونات",
      "tags": "payment pay",
      "colors": [
       "pink",
@@ -5152,8 +5152,8 @@
      "n": 23,
      "emoji": "✔️",
      "look": "green check mark",
-     "ar": "أخضر صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -5165,8 +5165,8 @@
      "n": 24,
      "emoji": "❌",
      "look": "red cross mark",
-     "ar": "أحمر غلط علامة",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red",
       "orange"
@@ -5194,7 +5194,7 @@
      "emoji": "🔔",
      "look": "golden bell",
      "ar": "ذهبي جرس تنبيه إشعارات",
-     "tags": "notification alert",
+     "tags": "notification alert subscribe",
      "colors": [
       "yellow",
       "orange"
@@ -5237,8 +5237,8 @@
      "n": 29,
      "emoji": "💵",
      "look": "green dollar sign",
-     "ar": "أخضر دولار علامة لافتة",
-     "tags": "money price payment",
+     "ar": "أخضر دولار رصيد علامة لافتة",
+     "tags": "money price payment cash",
      "colors": [
       "green"
      ],
@@ -5488,8 +5488,8 @@
      "n": 47,
      "emoji": "🛡",
      "look": "purple shield with check mark",
-     "ar": "بنفسجي درع صح علامة",
-     "tags": "security protection confirm yes done success",
+     "ar": "بنفسجي درع صح موافق قبول تأكيد علامة",
+     "tags": "security protection confirm yes done success accept approve",
      "colors": [
       "blue",
       "green"
@@ -5720,7 +5720,7 @@
      "n": 64,
      "emoji": "👑",
      "look": "orange crown with pink gem",
-     "ar": "برتقالي تاج وردي جوهرة",
+     "ar": "برتقالي تاج كراون ملك وردي جوهرة",
      "tags": "vip premium king",
      "colors": [
       "orange",
@@ -5929,7 +5929,7 @@
      "n": 79,
      "emoji": "💧",
      "look": "blue water drop",
-     "ar": "أزرق ماء قطرة",
+     "ar": "أزرق ماء ماي قطرة",
      "tags": "",
      "colors": [
       "blue",
@@ -5944,8 +5944,8 @@
      "n": 80,
      "emoji": "🗓",
      "look": "red calendar",
-     "ar": "أحمر تقويم",
-     "tags": "date schedule",
+     "ar": "أحمر تقويم يومي موعد",
+     "tags": "date schedule daily event",
      "colors": [
       "white",
       "orange"
@@ -6224,8 +6224,8 @@
      "n": 9,
      "emoji": "⭐️",
      "look": "gold ticket CWD",
-     "ar": "ذهبي",
-     "tags": "",
+     "ar": "ذهبي تذكرة مسابقة",
+     "tags": "contest raffle",
      "colors": [
       "beige",
       "brown"
@@ -6570,7 +6570,7 @@
      "n": 37,
      "emoji": "⭐️",
      "look": "gold hexagon crown",
-     "ar": "ذهبي سداسي تاج",
+     "ar": "ذهبي سداسي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "yellow"
@@ -6582,7 +6582,7 @@
      "n": 38,
      "emoji": "⭐️",
      "look": "orange laughing flame skull",
-     "ar": "برتقالي ضحك يضحك لهب جمجمة",
+     "ar": "برتقالي ضحك يضحك هههه ضحكة لهب جمجمة",
      "tags": "",
      "colors": [
       "orange",
@@ -6861,8 +6861,8 @@
      "n": 60,
      "emoji": "⭐️",
      "look": "green check circle",
-     "ar": "أخضر صح دائرة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد دائرة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -7754,7 +7754,7 @@
      "n": 129,
      "emoji": "⭐️",
      "look": "1000 at-sign counter",
-     "ar": "",
+     "ar": "عداد",
      "tags": "",
      "colors": [
       "white",
@@ -8073,7 +8073,7 @@
      "n": 22,
      "emoji": "🧸",
      "look": "toy claw machine",
-     "ar": "",
+     "ar": "لعبة مخلب ماكنة آلة",
      "tags": "",
      "colors": [
       "gray",
@@ -8099,7 +8099,7 @@
      "n": 24,
      "emoji": "🎰",
      "look": "slot machine",
-     "ar": "",
+     "ar": "قمار حظ عجلة الحظ ماكنة آلة",
      "tags": "game casino",
      "colors": [
       "gray",
@@ -8370,7 +8370,7 @@
      "n": 45,
      "emoji": "😉",
      "look": "black empty square",
-     "ar": "أسود مربع",
+     "ar": "أسود فارغ مربع",
      "tags": "",
      "colors": [
       "black"
@@ -8446,8 +8446,8 @@
      "n": 51,
      "emoji": "😎",
      "look": "hands counting green money",
-     "ar": "يد أيادي أخضر فلوس مال",
-     "tags": "cash price payment",
+     "ar": "يد أيادي أخضر فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "green",
       "blue"
@@ -8551,8 +8551,8 @@
      "n": 59,
      "emoji": "💋",
      "look": "cartoon man with trophy on podium",
-     "ar": "كرتون رجل كأس جائزة",
-     "tags": "winner prize",
+     "ar": "كرتون رجل كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "brown",
       "beige",
@@ -8710,8 +8710,8 @@
      "n": 10,
      "emoji": "🤍",
      "look": "green dollar sign",
-     "ar": "أخضر دولار علامة لافتة",
-     "tags": "money price payment",
+     "ar": "أخضر دولار رصيد علامة لافتة",
+     "tags": "money price payment cash",
      "colors": [
       "green"
      ],
@@ -8735,8 +8735,8 @@
      "n": 12,
      "emoji": "✅",
      "look": "green check mark",
-     "ar": "أخضر صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -8748,8 +8748,8 @@
      "n": 13,
      "emoji": "👎",
      "look": "red cross mark",
-     "ar": "أحمر غلط علامة",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red",
       "orange"
@@ -8775,8 +8775,8 @@
      "n": 15,
      "emoji": "🪙",
      "look": "white dollar coin outline",
-     "ar": "أبيض دولار عملة",
-     "tags": "money price payment",
+     "ar": "أبيض دولار رصيد عملة",
+     "tags": "money price payment cash",
      "colors": [
       "white"
      ],
@@ -8787,8 +8787,8 @@
      "n": 16,
      "emoji": "👛",
      "look": "blue wallet",
-     "ar": "أزرق محفظة",
-     "tags": "balance pay payment",
+     "ar": "أزرق محفظة رصيد",
+     "tags": "balance pay payment deposit withdraw",
      "colors": [
       "blue"
      ],
@@ -8851,8 +8851,8 @@
      "n": 21,
      "emoji": "☑️",
      "look": "green check circle",
-     "ar": "أخضر صح دائرة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد دائرة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -8864,8 +8864,8 @@
      "n": 22,
      "emoji": "❌",
      "look": "red cross circle",
-     "ar": "أحمر غلط دائرة",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع دائرة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red"
      ],
@@ -9146,7 +9146,7 @@
      "n": 44,
      "emoji": "👑",
      "look": "gold crown with blue gem",
-     "ar": "ذهبي تاج أزرق جوهرة",
+     "ar": "ذهبي تاج كراون ملك أزرق جوهرة",
      "tags": "vip premium king",
      "colors": [
       "yellow",
@@ -9172,8 +9172,8 @@
      "n": 46,
      "emoji": "💸",
      "look": "Zain Cash logo black",
-     "ar": "زين كاش نقد شعار شعارات أسود",
-     "tags": "payment iraq money",
+     "ar": "زين كاش نقد سحب شعار شعارات أسود",
+     "tags": "payment iraq money withdraw deposit",
      "colors": [
       "black"
      ],
@@ -9299,8 +9299,8 @@
      "n": 56,
      "emoji": "#⃣",
      "look": "green check circle",
-     "ar": "أخضر صح دائرة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد دائرة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -9311,8 +9311,8 @@
      "n": 57,
      "emoji": "#⃣",
      "look": "dark red cross circle",
-     "ar": "غامق أحمر غلط دائرة",
-     "tags": "cancel close no wrong",
+     "ar": "غامق أحمر غلط رفض إلغاء ممنوع دائرة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red",
       "white"
@@ -9351,8 +9351,8 @@
      "n": 60,
      "emoji": "💵",
      "look": "dollar and TON coin exchange",
-     "ar": "دولار تون عملة تحويل تبديل",
-     "tags": "money price payment toncoin crypto",
+     "ar": "دولار رصيد تون عملة تحويل تبديل",
+     "tags": "money price payment cash toncoin crypto",
      "colors": [
       "orange",
       "green",
@@ -9415,8 +9415,8 @@
      "n": 65,
      "emoji": "💳",
      "look": "Trust wallet dark blue shield logo",
-     "ar": "ثقة محفظة غامق أزرق درع شعار شعارات",
-     "tags": "balance pay payment security protection",
+     "ar": "ثقة محفظة رصيد غامق أزرق درع شعار شعارات",
+     "tags": "balance pay payment deposit withdraw security protection",
      "colors": [
       "blue"
      ],
@@ -9504,7 +9504,7 @@
      "emoji": "🛎",
      "look": "yellow bell",
      "ar": "أصفر جرس تنبيه إشعارات",
-     "tags": "notification alert",
+     "tags": "notification alert subscribe",
      "colors": [
       "yellow"
      ],
@@ -9515,7 +9515,7 @@
      "n": 73,
      "emoji": "👑",
      "look": "orange crown with pink gem",
-     "ar": "برتقالي تاج وردي جوهرة",
+     "ar": "برتقالي تاج كراون ملك وردي جوهرة",
      "tags": "vip premium king",
      "colors": [
       "orange",
@@ -9795,8 +9795,8 @@
      "n": 94,
      "emoji": "✅",
      "look": "red check circle timer",
-     "ar": "أحمر صح دائرة مؤقت",
-     "tags": "confirm yes done success",
+     "ar": "أحمر صح موافق قبول تأكيد دائرة مؤقت",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "red"
      ],
@@ -10049,8 +10049,8 @@
      "n": 113,
      "emoji": "🤑",
      "look": "gold dollar sign",
-     "ar": "ذهبي دولار علامة لافتة",
-     "tags": "money price payment",
+     "ar": "ذهبي دولار رصيد علامة لافتة",
+     "tags": "money price payment cash",
      "colors": [
       "yellow",
       "orange"
@@ -10292,7 +10292,7 @@
      "n": 132,
      "emoji": "⚡",
      "look": "gold crown border part 1",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10304,7 +10304,7 @@
      "n": 133,
      "emoji": "⚡",
      "look": "gold crown border part 2",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10316,7 +10316,7 @@
      "n": 134,
      "emoji": "⚡",
      "look": "gold crown border part 3",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10328,7 +10328,7 @@
      "n": 135,
      "emoji": "⚡",
      "look": "gold crown border part 4",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10340,7 +10340,7 @@
      "n": 136,
      "emoji": "⚡",
      "look": "gold crown border part 5",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10352,7 +10352,7 @@
      "n": 137,
      "emoji": "⚡",
      "look": "gold crown border part 6",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10364,7 +10364,7 @@
      "n": 138,
      "emoji": "⚡",
      "look": "gold crown border part 7",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10376,7 +10376,7 @@
      "n": 139,
      "emoji": "⚡",
      "look": "gold crown border part 8",
-     "ar": "ذهبي تاج إطار زخرفة",
+     "ar": "ذهبي تاج كراون ملك إطار زخرفة",
      "tags": "vip premium king",
      "colors": [
       "gold"
@@ -10388,7 +10388,7 @@
      "n": 140,
      "emoji": "💕",
      "look": "two pink hearts",
-     "ar": "وردي",
+     "ar": "وردي قلوب قلب",
      "tags": "",
      "colors": [
       "pink",
@@ -10606,8 +10606,8 @@
      "n": 157,
      "emoji": "🛡",
      "look": "purple shield with check mark",
-     "ar": "بنفسجي درع صح علامة",
-     "tags": "security protection confirm yes done success",
+     "ar": "بنفسجي درع صح موافق قبول تأكيد علامة",
+     "tags": "security protection confirm yes done success accept approve",
      "colors": [
       "blue",
       "green"
@@ -10879,8 +10879,8 @@
      "n": 177,
      "emoji": "🔴",
      "look": "red Vodafone badge with check",
-     "ar": "أحمر فودافون شارة توثيق صح",
-     "tags": "confirm yes done success",
+     "ar": "أحمر فودافون شارة توثيق صح موافق قبول تأكيد",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "red"
      ],
@@ -10985,8 +10985,8 @@
      "n": 185,
      "emoji": "👛",
      "look": "PAYMENT METHODS banner part 1 wallet",
-     "ar": "دفع طرق بانر لافتة محفظة",
-     "tags": "balance pay",
+     "ar": "دفع طرق بانر لافتة محفظة رصيد",
+     "tags": "balance pay deposit withdraw",
      "colors": [
       "black",
       "white",
@@ -11077,8 +11077,8 @@
      "n": 192,
      "emoji": "✔️",
      "look": "pink orange check mark",
-     "ar": "وردي برتقالي صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "وردي برتقالي صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "pink"
      ],
@@ -11452,8 +11452,8 @@
      "n": 3,
      "emoji": "🎟",
      "look": "gold ticket CWD",
-     "ar": "ذهبي",
-     "tags": "",
+     "ar": "ذهبي تذكرة مسابقة",
+     "tags": "contest raffle",
      "colors": [
       "beige",
       "brown"
@@ -12114,8 +12114,8 @@
      "n": 55,
      "emoji": "🌼",
      "look": "green flower with red cross",
-     "ar": "أخضر وردة زهرة أحمر غلط",
-     "tags": "cancel close no wrong",
+     "ar": "أخضر وردة زهرة أحمر غلط رفض إلغاء ممنوع",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "green",
       "red"
@@ -12575,8 +12575,8 @@
      "n": 92,
      "emoji": "🏵",
      "look": "colorful pie wheel",
-     "ar": "ملون",
-     "tags": "",
+     "ar": "ملون عجلة",
+     "tags": "spin luck fortune",
      "colors": [
       "orange",
       "yellow",
@@ -13006,8 +13006,8 @@
      "n": 7,
      "emoji": "💰",
      "look": "green Bitcoin Cash coin",
-     "ar": "أخضر بيتكوين كاش نقد عملة",
-     "tags": "btc crypto money payment",
+     "ar": "أخضر بيتكوين كاش نقد سحب عملة",
+     "tags": "btc crypto money payment withdraw deposit",
      "colors": [
       "green"
      ],
@@ -13367,8 +13367,8 @@
      "n": 36,
      "emoji": "💳",
      "look": "white blue shield Trust Wallet logo",
-     "ar": "أبيض أزرق درع ثقة محفظة شعار شعارات",
-     "tags": "security protection balance pay payment",
+     "ar": "أبيض أزرق درع ثقة محفظة رصيد شعار شعارات",
+     "tags": "security protection balance pay payment deposit withdraw",
      "colors": [
       "white",
       "blue"
@@ -13380,8 +13380,8 @@
      "n": 37,
      "emoji": "💳",
      "look": "blue layers wallet logo",
-     "ar": "أزرق محفظة شعار شعارات",
-     "tags": "balance pay payment",
+     "ar": "أزرق محفظة رصيد شعار شعارات",
+     "tags": "balance pay payment deposit withdraw",
      "colors": [
       "blue"
      ],
@@ -13441,8 +13441,8 @@
      "n": 42,
      "emoji": "💳",
      "look": "green Cash App dollar logo",
-     "ar": "أخضر كاش نقد تطبيق دولار شعار شعارات",
-     "tags": "money payment price",
+     "ar": "أخضر كاش نقد سحب تطبيق دولار رصيد شعار شعارات",
+     "tags": "money payment withdraw deposit price",
      "colors": [
       "green"
      ],
@@ -13726,8 +13726,8 @@
      "n": 65,
      "emoji": "⭐️",
      "look": "pink blue premium star",
-     "ar": "وردي أزرق بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "وردي أزرق بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "blue",
       "purple",
@@ -13764,7 +13764,7 @@
      "n": 68,
      "emoji": "👑",
      "look": "orange crown",
-     "ar": "برتقالي تاج",
+     "ar": "برتقالي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "orange"
@@ -14380,8 +14380,8 @@
      "n": 43,
      "emoji": "🏆",
      "look": "black trophy cup",
-     "ar": "أسود كأس جائزة",
-     "tags": "winner prize",
+     "ar": "أسود كأس جائزة مسابقة بطولة كوب استكان",
+     "tags": "winner prize contest competition",
      "colors": [
       "black"
      ],
@@ -14476,8 +14476,8 @@
      "n": 51,
      "emoji": "🏆",
      "look": "golden World Cup trophy",
-     "ar": "ذهبي كأس جائزة",
-     "tags": "winner prize",
+     "ar": "ذهبي كأس كوب استكان جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "orange",
       "brown"
@@ -15058,8 +15058,8 @@
      "n": 29,
      "emoji": "🔵",
      "look": "blue square dollar",
-     "ar": "أزرق مربع دولار",
-     "tags": "money price payment",
+     "ar": "أزرق مربع دولار رصيد",
+     "tags": "money price payment cash",
      "colors": [
       "blue"
      ],
@@ -15166,8 +15166,8 @@
      "n": 38,
      "emoji": "📃",
      "look": "blue document with clock",
-     "ar": "أزرق مستند ساعة وقت",
-     "tags": "file time schedule",
+     "ar": "أزرق مستند قوانين شروط ساعة وقت",
+     "tags": "file rules terms time schedule",
      "colors": [
       "blue"
      ],
@@ -15178,8 +15178,8 @@
      "n": 39,
      "emoji": "✔️",
      "look": "light blue square check mark",
-     "ar": "فاتح أزرق مربع صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "فاتح أزرق مربع صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "blue"
      ],
@@ -15274,8 +15274,8 @@
      "n": 47,
      "emoji": "😀",
      "look": "blue wallet icon",
-     "ar": "أزرق محفظة أيقونة أيقونات",
-     "tags": "balance pay payment",
+     "ar": "أزرق محفظة رصيد أيقونة أيقونات",
+     "tags": "balance pay payment deposit withdraw",
      "colors": [
       "blue",
       "white"
@@ -15488,7 +15488,7 @@
      "n": 64,
      "emoji": "💀",
      "look": "shocked blue frog with exclamation",
-     "ar": "مصدوم أزرق ضفدع ضفادع تعجب",
+     "ar": "مصدوم صدمة أزرق ضفدع ضفادع تعجب",
      "tags": "pepe meme important alert",
      "colors": [
       "blue",
@@ -15651,8 +15651,8 @@
      "n": 77,
      "emoji": "🤑",
      "look": "blue frog at laptop earning money",
-     "ar": "أزرق ضفدع ضفادع آت لابتوب فلوس مال",
-     "tags": "pepe meme cash price payment",
+     "ar": "أزرق ضفدع ضفادع آت لابتوب فلوس مال أرباح سحب",
+     "tags": "pepe meme cash price payment withdraw deposit earn salary",
      "colors": [
       "blue",
       "gray",
@@ -15718,8 +15718,8 @@
      "n": 82,
      "emoji": "🤑",
      "look": "hands counting green money",
-     "ar": "يد أيادي أخضر فلوس مال",
-     "tags": "cash price payment",
+     "ar": "يد أيادي أخضر فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "green",
       "blue"
@@ -16062,7 +16062,7 @@
      "n": 107,
      "emoji": "🤯",
      "look": "black empty square",
-     "ar": "أسود مربع",
+     "ar": "أسود فارغ مربع",
      "tags": "",
      "colors": [
       "black"
@@ -16156,7 +16156,7 @@
      "n": 114,
      "emoji": "🎰",
      "look": "toy claw machine",
-     "ar": "",
+     "ar": "لعبة مخلب ماكنة آلة",
      "tags": "",
      "colors": [
       "gray",
@@ -16240,8 +16240,8 @@
      "n": 120,
      "emoji": "🚓",
      "look": "black car REDO trophy",
-     "ar": "أسود سيارة سيارات كأس جائزة",
-     "tags": "winner prize",
+     "ar": "أسود سيارة سيارات كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "black",
       "gray"
@@ -16266,8 +16266,8 @@
      "n": 122,
      "emoji": "💸",
      "look": "hands covering face with money",
-     "ar": "يد أيادي وجه وجوه فلوس مال",
-     "tags": "cash price payment",
+     "ar": "يد أيادي وجه وجوه فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "beige",
       "gray"
@@ -16279,8 +16279,8 @@
      "n": 123,
      "emoji": "💰",
      "look": "money stack with star and gold coins",
-     "ar": "فلوس مال نجمة نجوم ذهبي عملات",
-     "tags": "cash price payment favorite rating",
+     "ar": "فلوس مال أرباح سحب نجمة نجوم ذهبي عملات",
+     "tags": "cash price payment withdraw deposit earn salary favorite rating",
      "colors": [
       "cyan",
       "orange"
@@ -16306,8 +16306,8 @@
      "n": 125,
      "emoji": "💰",
      "look": "brown leather frog with money",
-     "ar": "بني ضفدع ضفادع فلوس مال",
-     "tags": "pepe meme cash price payment",
+     "ar": "بني ضفدع ضفادع فلوس مال أرباح سحب",
+     "tags": "pepe meme cash price payment withdraw deposit earn salary",
      "colors": [
       "brown",
       "orange"
@@ -16997,7 +16997,7 @@
      "n": 176,
      "emoji": "🎰",
      "look": "slot machine 777",
-     "ar": "",
+     "ar": "قمار حظ عجلة الحظ ماكنة آلة",
      "tags": "game casino",
      "colors": [
       "gray"
@@ -17122,7 +17122,7 @@
      "n": 186,
      "emoji": "😄",
      "look": "prisoner frog with duck soldier",
-     "ar": "ضفدع ضفادع بطة جندي",
+     "ar": "ضفدع ضفادع بطة جندي جيش عسكري",
      "tags": "pepe meme",
      "colors": [
       "gray",
@@ -17211,7 +17211,7 @@
      "n": 3,
      "emoji": "🤗",
      "look": "empty with small frog corner",
-     "ar": "ضفدع ضفادع",
+     "ar": "فارغ ضفدع ضفادع",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -17277,8 +17277,8 @@
      "n": 8,
      "emoji": "💸",
      "look": "green frog with money",
-     "ar": "أخضر ضفدع ضفادع فلوس مال",
-     "tags": "pepe meme cash price payment",
+     "ar": "أخضر ضفدع ضفادع فلوس مال أرباح سحب",
+     "tags": "pepe meme cash price payment withdraw deposit earn salary",
      "colors": [
       "green"
      ],
@@ -17289,8 +17289,8 @@
      "n": 9,
      "emoji": "💰",
      "look": "green frog raining money",
-     "ar": "أخضر ضفدع ضفادع فلوس مال",
-     "tags": "pepe meme cash price payment",
+     "ar": "أخضر ضفدع ضفادع فلوس مال أرباح سحب",
+     "tags": "pepe meme cash price payment withdraw deposit earn salary",
      "colors": [
       "green"
      ],
@@ -17563,7 +17563,7 @@
      "n": 30,
      "emoji": "😔",
      "look": "coffee cup from above",
-     "ar": "قهوة كأس",
+     "ar": "قهوة كأس كوب استكان",
      "tags": "",
      "colors": [
       "red",
@@ -17739,8 +17739,8 @@
      "n": 44,
      "emoji": "🏥",
      "look": "nurse frog with red cross hat",
-     "ar": "ممرضة ضفدع ضفادع أحمر غلط قبعة",
-     "tags": "pepe meme cancel close no wrong",
+     "ar": "ممرضة ضفدع ضفادع أحمر غلط رفض إلغاء ممنوع قبعة",
+     "tags": "pepe meme cancel close no wrong reject deny",
      "colors": [
       "green",
       "white"
@@ -17805,7 +17805,7 @@
      "n": 49,
      "emoji": "👍",
      "look": "green frog surprised",
-     "ar": "أخضر ضفدع ضفادع متفاجئ",
+     "ar": "أخضر ضفدع ضفادع متفاجئ صدمة تعجب",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -17871,7 +17871,7 @@
      "n": 54,
      "emoji": "📖",
      "look": "green frog reading book",
-     "ar": "أخضر ضفدع ضفادع يقرا كتاب",
+     "ar": "أخضر ضفدع ضفادع يقرا كتاب قرآن قراءة",
      "tags": "pepe meme",
      "colors": [
       "gray",
@@ -18238,7 +18238,7 @@
      "n": 83,
      "emoji": "🚽",
      "look": "toilet door sign",
-     "ar": "علامة لافتة",
+     "ar": "باب علامة لافتة",
      "tags": "",
      "colors": [
       "gray"
@@ -18278,7 +18278,7 @@
      "n": 86,
      "emoji": "😱",
      "look": "green frog shocked",
-     "ar": "أخضر ضفدع ضفادع مصدوم",
+     "ar": "أخضر ضفدع ضفادع مصدوم صدمة",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -18406,7 +18406,7 @@
      "n": 96,
      "emoji": "🍔",
      "look": "green frog laughing pointing belly",
-     "ar": "أخضر ضفدع ضفادع ضحك يضحك يأشر",
+     "ar": "أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة يأشر",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -18444,7 +18444,7 @@
      "n": 99,
      "emoji": "🔫",
      "look": "soldier frog with rifle",
-     "ar": "جندي ضفدع ضفادع بندقية سلاح",
+     "ar": "جندي جيش عسكري ضفدع ضفادع بندقية سلاح",
      "tags": "pepe meme",
      "colors": [
       "beige",
@@ -18666,7 +18666,7 @@
      "n": 116,
      "emoji": "🤣",
      "look": "green frog laughing crying",
-     "ar": "أخضر ضفدع ضفادع ضحك يضحك يبكي بكاء يبجي",
+     "ar": "أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة يبكي بكاء يبجي",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -18717,7 +18717,7 @@
      "n": 120,
      "emoji": "😂",
      "look": "green frog laughing hand on mouth",
-     "ar": "أخضر ضفدع ضفادع ضحك يضحك يد حلك فم",
+     "ar": "أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة يد حلك فم",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -18756,8 +18756,8 @@
      "n": 123,
      "emoji": "💸",
      "look": "happy green frog with money",
-     "ar": "فرحان سعيد أخضر ضفدع ضفادع فلوس مال",
-     "tags": "pepe meme cash price payment",
+     "ar": "فرحان سعيد أخضر ضفدع ضفادع فلوس مال أرباح سحب",
+     "tags": "pepe meme cash price payment withdraw deposit earn salary",
      "colors": [
       "green"
      ],
@@ -18912,7 +18912,7 @@
      "n": 135,
      "emoji": "🔑",
      "look": "START coin slot",
-     "ar": "عملة",
+     "ar": "عملة قمار حظ عجلة الحظ",
      "tags": "money game casino",
      "colors": [
       "gray",
@@ -18938,7 +18938,7 @@
      "n": 137,
      "emoji": "🖕",
      "look": "excited green frog fists",
-     "ar": "أخضر ضفدع ضفادع",
+     "ar": "أخضر ضفدع ضفادع قبضات",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -19135,7 +19135,7 @@
      "n": 152,
      "emoji": "🪖",
      "look": "old photo soldier frog",
-     "ar": "قديم صورة جندي ضفدع ضفادع",
+     "ar": "قديم صورة جندي جيش عسكري ضفدع ضفادع",
      "tags": "pepe meme",
      "colors": [
       "gray",
@@ -19430,7 +19430,7 @@
      "n": 175,
      "emoji": "👸",
      "look": "princess frog with gold crown",
-     "ar": "أميرة ضفدع ضفادع ذهبي تاج",
+     "ar": "أميرة ضفدع ضفادع ذهبي تاج كراون ملك",
      "tags": "pepe meme vip premium king",
      "colors": [
       "green",
@@ -19549,7 +19549,7 @@
      "n": 184,
      "emoji": "😁",
      "look": "green frog laughing big teeth",
-     "ar": "أخضر ضفدع ضفادع ضحك يضحك",
+     "ar": "أخضر ضفدع ضفادع ضحك يضحك هههه ضحكة",
      "tags": "pepe meme",
      "colors": [
       "green",
@@ -19601,7 +19601,7 @@
      "n": 188,
      "emoji": "👥",
      "look": "two frogs friends laughing",
-     "ar": "ضحك يضحك",
+     "ar": "ضحك يضحك هههه ضحكة",
      "tags": "",
      "colors": [
       "green",
@@ -19721,8 +19721,8 @@
      "n": 197,
      "emoji": "👨‍⚕️",
      "look": "nurse fat frog white red cross",
-     "ar": "ممرضة ضفدع ضفادع أبيض أحمر غلط",
-     "tags": "pepe meme cancel close no wrong",
+     "ar": "ممرضة ضفدع ضفادع أبيض أحمر غلط رفض إلغاء ممنوع",
+     "tags": "pepe meme cancel close no wrong reject deny",
      "colors": [
       "white"
      ],
@@ -22754,8 +22754,8 @@
      "n": 30,
      "emoji": "💲",
      "look": "purple dollar coin",
-     "ar": "بنفسجي دولار عملة",
-     "tags": "money price payment",
+     "ar": "بنفسجي دولار رصيد عملة",
+     "tags": "money price payment cash",
      "colors": [
       "purple"
      ],
@@ -22766,8 +22766,8 @@
      "n": 31,
      "emoji": "💱",
      "look": "dollar and TON exchange arrows",
-     "ar": "دولار تون تحويل تبديل",
-     "tags": "money price payment toncoin crypto",
+     "ar": "دولار رصيد تون تحويل تبديل",
+     "tags": "money price payment cash toncoin crypto",
      "colors": [
       "green",
       "blue",
@@ -22906,7 +22906,7 @@
      "n": 5,
      "emoji": "💞",
      "look": "two red hearts",
-     "ar": "أحمر",
+     "ar": "أحمر قلوب قلب",
      "tags": "",
      "colors": [
       "red"
@@ -22958,7 +22958,7 @@
      "n": 9,
      "emoji": "💞",
      "look": "two red hearts tilted",
-     "ar": "أحمر",
+     "ar": "أحمر قلوب قلب",
      "tags": "",
      "colors": [
       "red"
@@ -23226,8 +23226,8 @@
      "n": 30,
      "emoji": "☑️",
      "look": "purple blue verified badge black check",
-     "ar": "بنفسجي أزرق توثيق موثق شارة أسود صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "بنفسجي أزرق توثيق موثق شارة أسود صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "purple",
       "pink"
@@ -23239,8 +23239,8 @@
      "n": 31,
      "emoji": "☑️",
      "look": "orange pink verified badge black check",
-     "ar": "برتقالي وردي توثيق موثق شارة أسود صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "برتقالي وردي توثيق موثق شارة أسود صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "red",
       "orange"
@@ -23252,8 +23252,8 @@
      "n": 32,
      "emoji": "☑️",
      "look": "green red verified badge black check",
-     "ar": "أخضر أحمر توثيق موثق شارة أسود صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "أخضر أحمر توثيق موثق شارة أسود صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "green",
       "gold",
@@ -23266,8 +23266,8 @@
      "n": 33,
      "emoji": "☑️",
      "look": "dark purple verified badge black check",
-     "ar": "غامق بنفسجي توثيق موثق شارة أسود صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "غامق بنفسجي توثيق موثق شارة أسود صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "pink"
      ],
@@ -23278,8 +23278,8 @@
      "n": 34,
      "emoji": "☑️",
      "look": "dark red verified badge black check",
-     "ar": "غامق أحمر توثيق موثق شارة أسود صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "غامق أحمر توثيق موثق شارة أسود صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "red"
      ],
@@ -23290,7 +23290,7 @@
      "n": 35,
      "emoji": "⚡️",
      "look": "many laughing emoji faces",
-     "ar": "ضحك يضحك إيموجي",
+     "ar": "ضحك يضحك هههه ضحكة إيموجي",
      "tags": "",
      "colors": [
       "yellow",
@@ -23303,7 +23303,7 @@
      "n": 36,
      "emoji": "⚡️",
      "look": "many laughing emoji faces small",
-     "ar": "ضحك يضحك إيموجي",
+     "ar": "ضحك يضحك هههه ضحكة إيموجي",
      "tags": "",
      "colors": [
       "yellow",
@@ -23766,7 +23766,7 @@
      "n": 71,
      "emoji": "🫱‍🫲",
      "look": "grey cat holding head shocked",
-     "ar": "رمادي قطة بزونة قطط شايل راس مصدوم",
+     "ar": "رمادي قطة بزونة قطط شايل راس مصدوم صدمة",
      "tags": "",
      "colors": [
       "gray"
@@ -24180,7 +24180,7 @@
      "n": 104,
      "emoji": "🦦",
      "look": "brown otter in water",
-     "ar": "بني ماء",
+     "ar": "بني ماء ماي",
      "tags": "",
      "colors": [
       "brown",
@@ -24249,7 +24249,7 @@
      "n": 109,
      "emoji": "🔫",
      "look": "soldier aiming rifle",
-     "ar": "جندي بندقية سلاح",
+     "ar": "جندي جيش عسكري بندقية سلاح",
      "tags": "",
      "colors": [
       "black",
@@ -24262,7 +24262,7 @@
      "n": 110,
      "emoji": "🔫",
      "look": "soldier with backpack from behind",
-     "ar": "جندي",
+     "ar": "جندي جيش عسكري",
      "tags": "",
      "colors": [
       "gray",
@@ -24340,7 +24340,7 @@
      "n": 116,
      "emoji": "🧪",
      "look": "green chemical elements Br Ba",
-     "ar": "أخضر",
+     "ar": "أخضر كيمياء كيميائي",
      "tags": "",
      "colors": [
       "green",
@@ -24353,7 +24353,7 @@
      "n": 117,
      "emoji": "🧪",
      "look": "chemical molecule structure",
-     "ar": "",
+     "ar": "كيمياء كيميائي جزيء ذرة",
      "tags": "",
      "colors": [],
      "animated": true
@@ -24612,7 +24612,7 @@
      "n": 137,
      "emoji": "🤴",
      "look": "purple gold royal crown",
-     "ar": "بنفسجي ذهبي ملكي تاج",
+     "ar": "بنفسجي ذهبي ملكي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "gold",
@@ -24625,7 +24625,7 @@
      "n": 138,
      "emoji": "🤴",
      "look": "red white royal crown",
-     "ar": "أحمر أبيض ملكي تاج",
+     "ar": "أحمر أبيض ملكي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "yellow",
@@ -24639,7 +24639,7 @@
      "n": 139,
      "emoji": "🤴",
      "look": "red gold royal crown",
-     "ar": "أحمر ذهبي ملكي تاج",
+     "ar": "أحمر ذهبي ملكي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "gold",
@@ -24652,7 +24652,7 @@
      "n": 140,
      "emoji": "💀",
      "look": "skull with gold crown",
-     "ar": "جمجمة ذهبي تاج",
+     "ar": "جمجمة ذهبي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "brown",
@@ -24665,7 +24665,7 @@
      "n": 141,
      "emoji": "👑",
      "look": "ornate red silver royal crown",
-     "ar": "أحمر فضي ملكي تاج",
+     "ar": "أحمر فضي ملكي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "red",
@@ -24691,7 +24691,7 @@
      "n": 143,
      "emoji": "🐸",
      "look": "king frog with gold crown",
-     "ar": "ملك ملوك ضفدع ضفادع ذهبي تاج",
+     "ar": "ملك ملوك ضفدع ضفادع ذهبي تاج كراون",
      "tags": "pepe meme vip premium",
      "colors": [
       "green",
@@ -24815,7 +24815,7 @@
      "n": 153,
      "emoji": "👨‍🦳",
      "look": "man in tuxedo with red rose",
-     "ar": "رجل أحمر وردة",
+     "ar": "رجل أحمر وردة جوري",
      "tags": "",
      "colors": [
       "black"
@@ -24972,7 +24972,7 @@
      "n": 165,
      "emoji": "🐸",
      "look": "king frog with crown and robe",
-     "ar": "ملك ملوك ضفدع ضفادع تاج",
+     "ar": "ملك ملوك ضفدع ضفادع تاج كراون",
      "tags": "pepe meme vip premium",
      "colors": [
       "green",
@@ -25103,7 +25103,7 @@
      "n": 175,
      "emoji": "💕",
      "look": "two pink hearts",
-     "ar": "وردي",
+     "ar": "وردي قلوب قلب",
      "tags": "",
      "colors": [
       "pink",
@@ -25131,7 +25131,7 @@
      "n": 177,
      "emoji": "❤️",
      "look": "pink dotted heart",
-     "ar": "وردي قلب قلوب",
+     "ar": "وردي منقط قلب قلوب",
      "tags": "love like favorite",
      "colors": [
       "pink"
@@ -25143,7 +25143,7 @@
      "n": 178,
      "emoji": "💕",
      "look": "two dotted hearts",
-     "ar": "",
+     "ar": "منقط قلوب قلب",
      "tags": "",
      "colors": [
       "red",
@@ -25156,7 +25156,7 @@
      "n": 179,
      "emoji": "💔",
      "look": "broken dotted heart",
-     "ar": "مكسور قلب قلوب",
+     "ar": "مكسور منقط قلب قلوب",
      "tags": "love like favorite",
      "colors": [
       "pink",
@@ -25325,7 +25325,7 @@
      "n": 192,
      "emoji": "🌺",
      "look": "dark rose in glass dome with spider web",
-     "ar": "غامق وردة زجاج عنكبوت",
+     "ar": "غامق وردة جوري زجاج عنكبوت",
      "tags": "",
      "colors": [
       "red",
@@ -25339,7 +25339,7 @@
      "n": 193,
      "emoji": "🌺",
      "look": "golden rose in glass dome",
-     "ar": "ذهبي وردة زجاج",
+     "ar": "ذهبي وردة جوري زجاج",
      "tags": "",
      "colors": [
       "orange",
@@ -25353,7 +25353,7 @@
      "n": 194,
      "emoji": "🌺",
      "look": "dark gold rose in glass dome",
-     "ar": "غامق ذهبي وردة زجاج",
+     "ar": "غامق ذهبي وردة جوري زجاج",
      "tags": "",
      "colors": [
       "brown",
@@ -25366,7 +25366,7 @@
      "n": 195,
      "emoji": "🌺",
      "look": "fire rose in glass dome",
-     "ar": "نار وردة زجاج",
+     "ar": "نار وردة جوري زجاج",
      "tags": "hot trending",
      "colors": [
       "orange",
@@ -25380,7 +25380,7 @@
      "n": 196,
      "emoji": "🌺",
      "look": "dark gold rose in glass dome",
-     "ar": "غامق ذهبي وردة زجاج",
+     "ar": "غامق ذهبي وردة جوري زجاج",
      "tags": "",
      "colors": [
       "black",
@@ -25394,7 +25394,7 @@
      "n": 197,
      "emoji": "🌺",
      "look": "dark red rose in glass dome",
-     "ar": "غامق أحمر وردة زجاج",
+     "ar": "غامق أحمر وردة جوري زجاج",
      "tags": "",
      "colors": [
       "blue",
@@ -25407,7 +25407,7 @@
      "n": 198,
      "emoji": "🌺",
      "look": "gold rose in chained glass dome",
-     "ar": "ذهبي وردة زجاج",
+     "ar": "ذهبي وردة جوري زجاج",
      "tags": "",
      "colors": [
       "yellow",
@@ -25421,7 +25421,7 @@
      "n": 199,
      "emoji": "🌺",
      "look": "neon rose in glass dome Telegram",
-     "ar": "نيون وردة زجاج تليجرام تلكرام",
+     "ar": "نيون وردة جوري زجاج تليجرام تلكرام",
      "tags": "",
      "colors": [
       "green",
@@ -26229,7 +26229,7 @@
      "n": 65,
      "emoji": "☕️",
      "look": "coffee cup with orange tea",
-     "ar": "قهوة كأس برتقالي شاي",
+     "ar": "قهوة كأس كوب استكان برتقالي شاي جاي",
      "tags": "",
      "colors": [
       "orange",
@@ -26500,8 +26500,8 @@
      "n": 87,
      "emoji": "✅",
      "look": "red check circle timer",
-     "ar": "أحمر صح دائرة مؤقت",
-     "tags": "confirm yes done success",
+     "ar": "أحمر صح موافق قبول تأكيد دائرة مؤقت",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "red"
      ],
@@ -26513,7 +26513,7 @@
      "n": 88,
      "emoji": "⏲",
      "look": "white dotted ring loading",
-     "ar": "أبيض خاتم حلقة تحميل انتظار",
+     "ar": "أبيض منقط خاتم حلقة تحميل انتظار",
      "tags": "wait spinner",
      "colors": [
       "white"
@@ -26599,7 +26599,7 @@
      "n": 95,
      "emoji": "✈️",
      "look": "airplane with dotted path",
-     "ar": "طيارة",
+     "ar": "طيارة منقط",
      "tags": "",
      "colors": [
       "black"
@@ -26919,7 +26919,7 @@
      "n": 11,
      "emoji": "💿",
      "look": "CD disc",
-     "ar": "",
+     "ar": "سيدي قرص اسطوانة",
      "tags": "",
      "colors": [
       "gray",
@@ -27521,8 +27521,8 @@
      "n": 57,
      "emoji": "💵",
      "look": "dollar bills bundle",
-     "ar": "دولار",
-     "tags": "money price payment",
+     "ar": "دولار رصيد",
+     "tags": "money price payment cash",
      "colors": [
       "gray",
       "beige"
@@ -27573,8 +27573,8 @@
      "n": 61,
      "emoji": "💲",
      "look": "green cash money bundle",
-     "ar": "أخضر كاش نقد فلوس مال",
-     "tags": "payment price",
+     "ar": "أخضر كاش نقد سحب فلوس مال أرباح",
+     "tags": "payment withdraw deposit price earn salary",
      "colors": [
       "green",
       "gray"
@@ -27586,8 +27586,8 @@
      "n": 62,
      "emoji": "💲",
      "look": "gold 3D dollar sign",
-     "ar": "ذهبي دولار علامة لافتة",
-     "tags": "money price payment",
+     "ar": "ذهبي دولار رصيد علامة لافتة",
+     "tags": "money price payment cash",
      "colors": [
       "yellow",
       "brown",
@@ -27600,8 +27600,8 @@
      "n": 63,
      "emoji": "💲",
      "look": "green 3D dollar sign",
-     "ar": "أخضر دولار علامة لافتة",
-     "tags": "money price payment",
+     "ar": "أخضر دولار رصيد علامة لافتة",
+     "tags": "money price payment cash",
      "colors": [
       "green",
       "white"
@@ -27613,8 +27613,8 @@
      "n": 64,
      "emoji": "💰",
      "look": "yellow money bag outline",
-     "ar": "أصفر فلوس مال كيس حقيبة شحن الرصيد",
-     "tags": "cash price payment top up",
+     "ar": "أصفر فلوس مال أرباح سحب كيس حقيبة شحن الرصيد",
+     "tags": "cash price payment withdraw deposit earn salary top up",
      "colors": [
       "yellow",
       "green"
@@ -27626,8 +27626,8 @@
      "n": 65,
      "emoji": "💵",
      "look": "gold pixel dollar coin",
-     "ar": "ذهبي بكسل دولار عملة",
-     "tags": "money price payment",
+     "ar": "ذهبي بكسل دولار رصيد عملة",
+     "tags": "money price payment cash",
      "colors": [
       "brown",
       "yellow",
@@ -28128,8 +28128,8 @@
      "n": 105,
      "emoji": "✅",
      "look": "green check mark black outline",
-     "ar": "أخضر صح علامة أسود",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد علامة أسود",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green",
       "black"
@@ -28141,8 +28141,8 @@
      "n": 106,
      "emoji": "✅",
      "look": "pink circle check mark",
-     "ar": "وردي دائرة صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "وردي دائرة صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "pink"
      ],
@@ -28153,8 +28153,8 @@
      "n": 107,
      "emoji": "✅",
      "look": "light pink circle check mark",
-     "ar": "فاتح وردي دائرة صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "فاتح وردي دائرة صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "pink"
      ],
@@ -28165,8 +28165,8 @@
      "n": 108,
      "emoji": "✅",
      "look": "red circle check mark",
-     "ar": "أحمر دائرة صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "أحمر دائرة صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "red"
      ],
@@ -28191,8 +28191,8 @@
      "n": 110,
      "emoji": "✅",
      "look": "green circle white check mark",
-     "ar": "أخضر دائرة أبيض صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر دائرة أبيض صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green",
       "white"
@@ -28229,8 +28229,8 @@
      "n": 113,
      "emoji": "❌",
      "look": "grey square cross mark",
-     "ar": "رمادي مربع غلط علامة",
-     "tags": "cancel close no wrong",
+     "ar": "رمادي مربع غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "gray"
      ],
@@ -28241,8 +28241,8 @@
      "n": 114,
      "emoji": "❌",
      "look": "red circle cross mark",
-     "ar": "أحمر دائرة غلط علامة",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر دائرة غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red"
      ],
@@ -28265,8 +28265,8 @@
      "n": 116,
      "emoji": "❌",
      "look": "red scratched cross mark",
-     "ar": "أحمر غلط علامة",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red"
      ],
@@ -28289,8 +28289,8 @@
      "n": 118,
      "emoji": "❌",
      "look": "red scratched cross mark",
-     "ar": "أحمر غلط علامة",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red"
      ],
@@ -29229,7 +29229,7 @@
      "emoji": "🔔",
      "look": "orange bell",
      "ar": "برتقالي جرس تنبيه إشعارات الإشعارات",
-     "tags": "notification alert notifications",
+     "tags": "notification alert subscribe notifications",
      "colors": [
       "orange"
      ],
@@ -29364,8 +29364,8 @@
      "n": 1,
      "emoji": "🤑",
      "look": "black figure green eyes holding money",
-     "ar": "أسود أخضر عيون شايل فلوس مال",
-     "tags": "cash price payment",
+     "ar": "أسود أخضر عيون شايل فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "black",
       "green"
@@ -29530,7 +29530,7 @@
      "emoji": "🤝",
      "look": "black hand and blue hand handshake",
      "ar": "أسود يد أزرق مصافحة اتفاق",
-     "tags": "deal partner",
+     "tags": "deal partner invite referral",
      "colors": [
       "black",
       "blue"
@@ -29926,8 +29926,8 @@
      "n": 29,
      "emoji": "💵",
      "look": "hand holding money bag",
-     "ar": "يد شايل فلوس مال كيس حقيبة شحن الرصيد",
-     "tags": "cash price payment top up",
+     "ar": "يد شايل فلوس مال أرباح سحب كيس حقيبة شحن الرصيد إيداع",
+     "tags": "cash price payment withdraw deposit earn salary top up",
      "colors": [
       "beige",
       "black",
@@ -29966,8 +29966,8 @@
      "n": 32,
      "emoji": "❎",
      "look": "red circle cross mark",
-     "ar": "أحمر دائرة غلط علامة إلغاء خطأ",
-     "tags": "cancel close no wrong error",
+     "ar": "أحمر دائرة غلط رفض إلغاء ممنوع علامة خطأ",
+     "tags": "cancel close no wrong reject deny error",
      "colors": [
       "red"
      ],
@@ -29978,8 +29978,8 @@
      "n": 33,
      "emoji": "✔️",
      "look": "green check mark outline",
-     "ar": "أخضر صح علامة تأكيد نجاح",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد علامة نجاح",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green",
       "black"
@@ -29991,8 +29991,8 @@
      "n": 34,
      "emoji": "✔️",
      "look": "green circle check mark",
-     "ar": "أخضر دائرة صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر دائرة صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -30084,8 +30084,8 @@
      "n": 41,
      "emoji": "💳",
      "look": "hand with bank cards",
-     "ar": "يد بنك مصرف بطاقات أوراق دفع",
-     "tags": "pay",
+     "ar": "يد بنك مصرف بطاقات أوراق دفع سحب",
+     "tags": "pay withdraw",
      "colors": [
       "blue",
       "beige"
@@ -30162,8 +30162,8 @@
      "n": 47,
      "emoji": "🖋",
      "look": "clipboard checklist with pencil",
-     "ar": "قائمة مهام قلم نسخ الطلبات",
-     "tags": "list tasks edit write copy order",
+     "ar": "قائمة مهام قوانين قلم نسخ الطلبات",
+     "tags": "list tasks rules terms edit write copy order",
      "colors": [
       "white",
       "orange"
@@ -30335,8 +30335,8 @@
      "n": 60,
      "emoji": "🖊",
      "look": "checklist with pencil circle",
-     "ar": "قائمة مهام قلم دائرة",
-     "tags": "edit write",
+     "ar": "قائمة مهام قوانين قلم دائرة",
+     "tags": "rules terms edit write",
      "colors": [
       "cyan"
      ],
@@ -30376,7 +30376,7 @@
      "emoji": "🤝",
      "look": "handshake",
      "ar": "مصافحة اتفاق دعوة الأصدقاء",
-     "tags": "deal partner referral",
+     "tags": "deal partner invite referral",
      "colors": [
       "beige",
       "orange",
@@ -30495,8 +30495,8 @@
      "n": 72,
      "emoji": "🗓",
      "look": "calendar with clock",
-     "ar": "تقويم ساعة وقت التقويم",
-     "tags": "date schedule time",
+     "ar": "تقويم يومي موعد ساعة وقت التقويم",
+     "tags": "date schedule daily event time",
      "colors": [
       "white",
       "blue",
@@ -30535,8 +30535,8 @@
      "n": 75,
      "emoji": "🔔",
      "look": "yellow bell ringing",
-     "ar": "أصفر جرس تنبيه إشعارات الإشعارات",
-     "tags": "notification alert notifications",
+     "ar": "أصفر جرس تنبيه إشعارات الإشعارات اشتراك",
+     "tags": "notification alert subscribe notifications",
      "colors": [
       "yellow",
       "orange"
@@ -30602,7 +30602,7 @@
      "emoji": "🤝",
      "look": "business team handshake",
      "ar": "أعمال فريق مصافحة اتفاق",
-     "tags": "deal partner",
+     "tags": "deal partner invite referral",
      "colors": [
       "beige",
       "cyan",
@@ -30615,8 +30615,8 @@
      "n": 81,
      "emoji": "📈",
      "look": "growth chart with dollar and finger",
-     "ar": "نمو أرباح مخطط إحصائيات دولار إصبع",
-     "tags": "statistics stats analytics money price payment",
+     "ar": "نمو أرباح مخطط إحصائيات دولار رصيد إصبع",
+     "tags": "statistics stats analytics money price payment cash",
      "colors": [
       "black",
       "beige"
@@ -30641,8 +30641,8 @@
      "n": 83,
      "emoji": "💵",
      "look": "money coins and calculator",
-     "ar": "فلوس مال عملات حاسبة الرصيد",
-     "tags": "cash price payment balance",
+     "ar": "فلوس مال أرباح سحب عملات حاسبة الرصيد",
+     "tags": "cash price payment withdraw deposit earn salary balance",
      "colors": [
       "cyan",
       "orange",
@@ -30667,8 +30667,8 @@
      "n": 85,
      "emoji": "📈",
      "look": "presentation board with money chart",
-     "ar": "لوحة فلوس مال مخطط إحصائيات",
-     "tags": "cash price payment statistics stats analytics",
+     "ar": "لوحة فلوس مال أرباح سحب مخطط إحصائيات",
+     "tags": "cash price payment withdraw deposit earn salary statistics stats analytics",
      "colors": [
       "blue",
       "yellow"
@@ -30708,8 +30708,8 @@
      "n": 88,
      "emoji": "💵",
      "look": "hand holding money bag circle",
-     "ar": "يد شايل فلوس مال كيس حقيبة دائرة",
-     "tags": "cash price payment",
+     "ar": "يد شايل فلوس مال أرباح سحب كيس حقيبة دائرة",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "blue",
       "orange"
@@ -30734,7 +30734,7 @@
      "n": 90,
      "emoji": "📔",
      "look": "red open book",
-     "ar": "أحمر مفتوح كتاب",
+     "ar": "أحمر مفتوح كتاب قرآن قراءة",
      "tags": "",
      "colors": [
       "red",
@@ -30989,7 +30989,7 @@
      "n": 109,
      "emoji": "💅",
      "look": "nail polish bottles",
-     "ar": "",
+     "ar": "أظافر مناكير صبغ",
      "tags": "",
      "colors": [
       "blue",
@@ -31015,7 +31015,7 @@
      "n": 111,
      "emoji": "💅",
      "look": "manicure nail on purple circle",
-     "ar": "بنفسجي دائرة",
+     "ar": "أظافر بنفسجي دائرة",
      "tags": "",
      "colors": [
       "purple"
@@ -31039,8 +31039,8 @@
      "n": 113,
      "emoji": "✉️",
      "look": "DOCS document file",
-     "ar": "مستند ملف",
-     "tags": "",
+     "ar": "مستند قوانين شروط ملف القوانين",
+     "tags": "rules terms",
      "colors": [
       "white",
       "blue"
@@ -31119,8 +31119,8 @@
      "n": 119,
      "emoji": "👨‍⚕️",
      "look": "male nurse doctor with checklist",
-     "ar": "ممرضة دكتور قائمة مهام",
-     "tags": "",
+     "ar": "ممرضة دكتور قائمة مهام قوانين",
+     "tags": "rules terms",
      "colors": [
       "blue",
       "red",
@@ -31330,8 +31330,8 @@
      "n": 135,
      "emoji": "💵",
      "look": "orange wallet with cards",
-     "ar": "برتقالي محفظة بطاقات أوراق المحفظة",
-     "tags": "balance pay payment",
+     "ar": "برتقالي محفظة رصيد بطاقات أوراق المحفظة",
+     "tags": "balance pay payment deposit withdraw",
      "colors": [
       "orange",
       "blue",
@@ -31383,7 +31383,7 @@
      "n": 139,
      "emoji": "👕",
      "look": "clothes and hat shopping",
-     "ar": "ملابس قبعة تسوق",
+     "ar": "ملابس هدوم قبعة تسوق",
      "tags": "",
      "colors": [
       "orange",
@@ -31396,7 +31396,7 @@
      "n": 140,
      "emoji": "👕",
      "look": "clothes rack",
-     "ar": "ملابس",
+     "ar": "ملابس هدوم",
      "tags": "",
      "colors": [
       "cyan",
@@ -31448,8 +31448,8 @@
      "n": 144,
      "emoji": "🛍",
      "look": "online shopping monitor bag check",
-     "ar": "متصل أونلاين تسوق كيس حقيبة صح",
-     "tags": "confirm yes done success",
+     "ar": "متصل أونلاين تسوق كيس حقيبة صح موافق قبول تأكيد",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "cyan",
       "blue",
@@ -31488,8 +31488,8 @@
      "n": 147,
      "emoji": "🎉",
      "look": "ONLY TODAY calendar",
-     "ar": "فقط اليوم تقويم",
-     "tags": "date schedule",
+     "ar": "فقط اليوم تقويم يومي موعد المكافأة اليومية",
+     "tags": "date schedule daily event",
      "colors": [
       "white",
       "purple",
@@ -31860,7 +31860,7 @@
      "n": 24,
      "emoji": "🌹",
      "look": "yellow hand holding red rose",
-     "ar": "أصفر يد شايل أحمر وردة",
+     "ar": "أصفر يد شايل أحمر وردة جوري",
      "tags": "",
      "colors": [
       "red",
@@ -31888,8 +31888,8 @@
      "n": 26,
      "emoji": "💰",
      "look": "green money bag with gold bow",
-     "ar": "أخضر فلوس مال كيس حقيبة ذهبي فيونكة شريط",
-     "tags": "cash price payment",
+     "ar": "أخضر فلوس مال أرباح سحب كيس حقيبة ذهبي فيونكة شريط",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "green",
       "yellow"
@@ -31915,7 +31915,7 @@
      "n": 28,
      "emoji": "👑",
      "look": "gold crown with pink gem",
-     "ar": "ذهبي تاج وردي جوهرة",
+     "ar": "ذهبي تاج كراون ملك وردي جوهرة",
      "tags": "vip premium king",
      "colors": [
       "orange",
@@ -32063,7 +32063,7 @@
      "n": 39,
      "emoji": "🍬",
      "look": "candies and lollipops",
-     "ar": "",
+     "ar": "حلويات مصاصات",
      "tags": "",
      "colors": [
       "pink",
@@ -32077,7 +32077,7 @@
      "n": 40,
      "emoji": "💋",
      "look": "red lipstick kisses",
-     "ar": "أحمر",
+     "ar": "أحمر مكياج حمرة",
      "tags": "",
      "colors": [
       "red"
@@ -32153,7 +32153,7 @@
      "n": 46,
      "emoji": "💖",
      "look": "red hearts with sparkles",
-     "ar": "أحمر لمعة بريق",
+     "ar": "أحمر قلوب قلب لمعة بريق",
      "tags": "new magic",
      "colors": [
       "red",
@@ -32261,7 +32261,7 @@
      "n": 54,
      "emoji": "💌",
      "look": "love letter envelope with hearts",
-     "ar": "حب حرف حروف ظرف رسالة",
+     "ar": "حب حرف حروف ظرف رسالة قلوب قلب",
      "tags": "mail message inbox",
      "colors": [
       "white",
@@ -32275,8 +32275,8 @@
      "n": 55,
      "emoji": "🗓",
      "look": "B-DAY calendar",
-     "ar": "تقويم",
-     "tags": "date schedule",
+     "ar": "تقويم يومي موعد",
+     "tags": "date schedule daily event",
      "colors": [
       "white",
       "purple",
@@ -33673,7 +33673,7 @@
      "n": 103,
      "emoji": "🥳",
      "look": "three red hearts bubbles",
-     "ar": "أحمر",
+     "ar": "أحمر قلوب قلب",
      "tags": "",
      "colors": [
       "red",
@@ -33892,7 +33892,7 @@
      "n": 120,
      "emoji": "😈",
      "look": "yellow smiling king mascot with crown",
-     "ar": "أصفر مبتسم يبتسم ملك ملوك تاج",
+     "ar": "أصفر مبتسم يبتسم ملك ملوك تاج كراون",
      "tags": "vip premium",
      "colors": [
       "yellow",
@@ -33920,7 +33920,7 @@
      "n": 122,
      "emoji": "😈",
      "look": "red crown",
-     "ar": "أحمر تاج",
+     "ar": "أحمر تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "red"
@@ -33944,7 +33944,7 @@
      "n": 124,
      "emoji": "😈",
      "look": "yellow black sketched crown",
-     "ar": "أصفر أسود تاج",
+     "ar": "أصفر أسود تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "black",
@@ -33970,7 +33970,7 @@
      "n": 126,
      "emoji": "😈",
      "look": "cyan neon word KING with crown",
-     "ar": "سمائي نيون كلمة ملك ملوك تاج",
+     "ar": "سمائي نيون كلمة ملك ملوك تاج كراون",
      "tags": "vip premium",
      "colors": [
       "cyan",
@@ -33995,7 +33995,7 @@
      "n": 128,
      "emoji": "😈",
      "look": "lion king with crown",
-     "ar": "أسد ملك ملوك تاج",
+     "ar": "أسد ملك ملوك تاج كراون",
      "tags": "vip premium",
      "colors": [
       "brown",
@@ -34008,7 +34008,7 @@
      "n": 129,
      "emoji": "😈",
      "look": "golden royal crown",
-     "ar": "ذهبي ملكي تاج",
+     "ar": "ذهبي ملكي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "orange",
@@ -34057,8 +34057,8 @@
      "n": 2,
      "emoji": "💵",
      "look": "blue Zain Cash logo",
-     "ar": "أزرق زين كاش نقد شعار شعارات",
-     "tags": "payment iraq money",
+     "ar": "أزرق زين كاش نقد سحب شعار شعارات",
+     "tags": "payment iraq money withdraw deposit",
      "colors": [
       "blue"
      ],
@@ -34485,7 +34485,7 @@
      "n": 18,
      "emoji": "⭐️",
      "look": "gold hexagon crown",
-     "ar": "ذهبي سداسي تاج",
+     "ar": "ذهبي سداسي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "yellow"
@@ -34498,7 +34498,7 @@
      "n": 19,
      "emoji": "⭐️",
      "look": "orange laughing flame skull",
-     "ar": "برتقالي ضحك يضحك لهب جمجمة",
+     "ar": "برتقالي ضحك يضحك هههه ضحكة لهب جمجمة",
      "tags": "",
      "colors": [
       "orange",
@@ -34759,7 +34759,7 @@
      "n": 38,
      "emoji": "👑",
      "look": "gold VIP sign with crown",
-     "ar": "ذهبي في آي بي علامة لافتة تاج",
+     "ar": "ذهبي في آي بي علامة لافتة تاج كراون ملك",
      "tags": "premium king",
      "colors": [
       "yellow"
@@ -34771,7 +34771,7 @@
      "n": 39,
      "emoji": "👑",
      "look": "gold BOSS sign with crown",
-     "ar": "ذهبي بوس مدير علامة لافتة تاج",
+     "ar": "ذهبي بوس مدير علامة لافتة تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "yellow",
@@ -34784,8 +34784,8 @@
      "n": 40,
      "emoji": "🏆",
      "look": "golden trophy cup with star",
-     "ar": "ذهبي كأس جائزة نجمة نجوم الأفضل",
-     "tags": "winner prize favorite rating top",
+     "ar": "ذهبي كأس جائزة مسابقة بطولة كوب استكان نجمة نجوم الأفضل",
+     "tags": "winner prize contest competition favorite rating top",
      "colors": [
       "yellow",
       "orange"
@@ -34892,8 +34892,8 @@
      "n": 48,
      "emoji": "😉",
      "look": "orange hair girl holding money",
-     "ar": "برتقالي شعر بنت شايل فلوس مال",
-     "tags": "cash price payment",
+     "ar": "برتقالي شعر بنت شايل فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "beige",
       "orange",
@@ -34906,8 +34906,8 @@
      "n": 49,
      "emoji": "😍",
      "look": "orange hair girl with money eyes",
-     "ar": "برتقالي شعر بنت فلوس مال عيون",
-     "tags": "cash price payment",
+     "ar": "برتقالي شعر بنت فلوس مال أرباح سحب عيون",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "brown",
       "black",
@@ -35052,8 +35052,8 @@
      "n": 60,
      "emoji": "💸",
      "look": "BLOX FRUITS 2x Money badge",
-     "ar": "روبلوكس فلوس مال شارة توثيق",
-     "tags": "cash price payment",
+     "ar": "روبلوكس فلوس مال أرباح سحب شارة توثيق",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "green",
       "orange"
@@ -35532,8 +35532,8 @@
      "n": 97,
      "emoji": "❤️",
      "look": "green check mark in circle",
-     "ar": "أخضر صح علامة دائرة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد علامة دائرة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green",
       "white"
@@ -35594,8 +35594,8 @@
      "n": 102,
      "emoji": "💵",
      "look": "black Zain Cash logo",
-     "ar": "أسود زين كاش نقد شعار شعارات",
-     "tags": "payment iraq money",
+     "ar": "أسود زين كاش نقد سحب شعار شعارات",
+     "tags": "payment iraq money withdraw deposit",
      "colors": [
       "black",
       "gray"
@@ -35658,8 +35658,8 @@
      "n": 107,
      "emoji": "💰",
      "look": "green dripping dollar with crown",
-     "ar": "أخضر دولار تاج",
-     "tags": "money price payment vip premium king",
+     "ar": "أخضر دولار رصيد تاج كراون ملك",
+     "tags": "money price payment cash vip premium king",
      "colors": [
       "green",
       "gray",
@@ -36809,8 +36809,8 @@
      "n": 193,
      "emoji": "💵",
      "look": "fire dollar sign",
-     "ar": "نار دولار علامة لافتة",
-     "tags": "hot trending money price payment",
+     "ar": "نار دولار رصيد علامة لافتة",
+     "tags": "hot trending money price payment cash",
      "colors": [
       "orange",
       "yellow",
@@ -36885,7 +36885,7 @@
      "n": 2,
      "emoji": "😽",
      "look": "black horned cat with pink hearts",
-     "ar": "أسود بقرون قطة بزونة قطط وردي",
+     "ar": "أسود بقرون قطة بزونة قطط وردي قلوب قلب",
      "tags": "",
      "colors": [
       "black",
@@ -37713,7 +37713,7 @@
      "n": 51,
      "emoji": "😘",
      "look": "blue cartoon toddler laughing",
-     "ar": "أزرق كرتون ضحك يضحك",
+     "ar": "أزرق كرتون ضحك يضحك هههه ضحكة",
      "tags": "",
      "colors": [
       "blue",
@@ -37972,7 +37972,7 @@
      "n": 71,
      "emoji": "🆙",
      "look": "yellow blushing face with hearts",
-     "ar": "أصفر خجلان وجه وجوه",
+     "ar": "أصفر خجلان وجه وجوه قلوب قلب",
      "tags": "",
      "colors": [
       "yellow",
@@ -38038,7 +38038,7 @@
      "n": 76,
      "emoji": "👏",
      "look": "white hamster with hearts",
-     "ar": "أبيض",
+     "ar": "أبيض قلوب قلب",
      "tags": "",
      "colors": [
       "gray"
@@ -38240,7 +38240,7 @@
      "n": 92,
      "emoji": "🪓",
      "look": "axe",
-     "ar": "",
+     "ar": "فأس بلطة",
      "tags": "",
      "colors": [
       "gray",
@@ -38436,7 +38436,7 @@
      "n": 107,
      "emoji": "🌸",
      "look": "white rose on black",
-     "ar": "أبيض وردة أسود",
+     "ar": "أبيض وردة جوري أسود",
      "tags": "",
      "colors": [
       "black"
@@ -38502,7 +38502,7 @@
      "n": 112,
      "emoji": "🐱",
      "look": "laughing cat Arabic text",
-     "ar": "ضحك يضحك قطة بزونة قطط عربي",
+     "ar": "ضحك يضحك هههه ضحكة قطة بزونة قطط عربي",
      "tags": "",
      "colors": [
       "blue",
@@ -38673,7 +38673,7 @@
      "n": 125,
      "emoji": "📚",
      "look": "yellow face reading book",
-     "ar": "أصفر وجه وجوه يقرا كتاب",
+     "ar": "أصفر وجه وجوه يقرا كتاب قرآن قراءة",
      "tags": "",
      "colors": [
       "yellow",
@@ -38686,7 +38686,7 @@
      "n": 126,
      "emoji": "💞",
      "look": "yellow shy face with pink hearts",
-     "ar": "أصفر خجول وجه وجوه وردي",
+     "ar": "أصفر خجول وجه وجوه وردي قلوب قلب",
      "tags": "",
      "colors": [
       "white",
@@ -38802,7 +38802,7 @@
      "n": 135,
      "emoji": "🌟",
      "look": "black rose cameo pendant",
-     "ar": "أسود وردة",
+     "ar": "أسود وردة جوري",
      "tags": "",
      "colors": [
       "gray",
@@ -38815,7 +38815,7 @@
      "n": 136,
      "emoji": "🌟",
      "look": "dark red rose pendant",
-     "ar": "غامق أحمر وردة",
+     "ar": "غامق أحمر وردة جوري",
      "tags": "",
      "colors": [
       "black",
@@ -38894,7 +38894,7 @@
      "n": 142,
      "emoji": "🌟",
      "look": "thorn crown with dark roses",
-     "ar": "تاج غامق ورود",
+     "ar": "تاج كراون ملك غامق ورود",
      "tags": "vip premium king",
      "colors": [
       "black",
@@ -39160,7 +39160,7 @@
      "n": 163,
      "emoji": "🥰",
      "look": "cute white cat with hearts",
-     "ar": "كيوت حلو أبيض قطة بزونة قطط",
+     "ar": "كيوت حلو أبيض قطة بزونة قطط قلوب قلب",
      "tags": "",
      "colors": [
       "white",
@@ -39173,8 +39173,8 @@
      "n": 164,
      "emoji": "👋",
      "look": "cute white cat winking",
-     "ar": "كيوت حلو أبيض قطة بزونة قطط يغمز",
-     "tags": "",
+     "ar": "كيوت حلو أبيض قطة بزونة قطط يغمز غمزة",
+     "tags": "wink",
      "colors": [
       "white",
       "gray"
@@ -39239,7 +39239,7 @@
      "n": 169,
      "emoji": "☺️",
      "look": "yellow shy face with hearts hands",
-     "ar": "أصفر خجول وجه وجوه يد أيادي",
+     "ar": "أصفر خجول وجه وجوه قلوب قلب يد أيادي",
      "tags": "",
      "colors": [
       "yellow",
@@ -39392,7 +39392,7 @@
      "n": 181,
      "emoji": "▫️",
      "look": "empty transparent",
-     "ar": "",
+     "ar": "فارغ شفاف",
      "tags": "",
      "colors": [],
      "animated": false
@@ -40393,8 +40393,8 @@
      "n": 61,
      "emoji": "☑️",
      "look": "blue verified badge transparent check",
-     "ar": "أزرق توثيق موثق شارة صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "أزرق توثيق موثق شارة شفاف صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "blue"
      ],
@@ -40405,8 +40405,8 @@
      "n": 62,
      "emoji": "☑️",
      "look": "blue verified badge transparent check",
-     "ar": "أزرق توثيق موثق شارة صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "أزرق توثيق موثق شارة شفاف صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "blue"
      ],
@@ -41253,8 +41253,8 @@
      "n": 131,
      "emoji": "☑️",
      "look": "blue verified badge rounded transparent check",
-     "ar": "أزرق توثيق موثق شارة صح",
-     "tags": "trusted official confirm yes done success",
+     "ar": "أزرق توثيق موثق شارة شفاف صح موافق قبول تأكيد",
+     "tags": "trusted official confirm yes done success accept approve",
      "colors": [
       "blue"
      ],
@@ -41265,8 +41265,8 @@
      "n": 132,
      "emoji": "☑️",
      "look": "black check mark",
-     "ar": "أسود صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "أسود صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "black"
      ],
@@ -41277,8 +41277,8 @@
      "n": 133,
      "emoji": "☑️",
      "look": "white check mark",
-     "ar": "أبيض صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "أبيض صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "white"
      ],
@@ -41975,8 +41975,8 @@
      "n": 190,
      "emoji": "💜",
      "look": "purple pink premium star",
-     "ar": "بنفسجي وردي بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "بنفسجي وردي بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "purple",
       "blue",
@@ -42015,8 +42015,8 @@
      "n": 193,
      "emoji": "☑️",
      "look": "purple blue check mark",
-     "ar": "بنفسجي أزرق صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "بنفسجي أزرق صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "blue",
       "purple",
@@ -42055,8 +42055,8 @@
      "n": 196,
      "emoji": "✅",
      "look": "pink blue premium star",
-     "ar": "وردي أزرق بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "وردي أزرق بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "purple",
       "pink",
@@ -42069,8 +42069,8 @@
      "n": 197,
      "emoji": "✅",
      "look": "large pink blue premium star",
-     "ar": "وردي أزرق بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "وردي أزرق بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "purple",
       "pink",
@@ -42093,7 +42093,7 @@
      "n": 1,
      "emoji": "🎁",
      "look": "soldier teddy bear with rifle",
-     "ar": "جندي دبدوب دب بندقية سلاح",
+     "ar": "جندي جيش عسكري دبدوب دب بندقية سلاح",
      "tags": "",
      "colors": [
       "brown",
@@ -42212,7 +42212,7 @@
      "n": 10,
      "emoji": "🎁",
      "look": "brown toy horse",
-     "ar": "بني حصان",
+     "ar": "بني لعبة حصان",
      "tags": "",
      "colors": [
       "orange",
@@ -42345,7 +42345,7 @@
      "n": 20,
      "emoji": "🎁",
      "look": "brown gold star book",
-     "ar": "بني ذهبي نجمة نجوم كتاب",
+     "ar": "بني ذهبي نجمة نجوم كتاب قرآن قراءة",
      "tags": "favorite rating",
      "colors": [
       "red"
@@ -42487,8 +42487,8 @@
      "n": 31,
      "emoji": "🎁",
      "look": "blue classic car trophy",
-     "ar": "أزرق كلاسيك سيارة سيارات كأس جائزة",
-     "tags": "winner prize",
+     "ar": "أزرق كلاسيك سيارة سيارات كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "blue",
       "cyan"
@@ -42593,7 +42593,7 @@
      "n": 39,
      "emoji": "🎁",
      "look": "coffee ice cream cup Telegram",
-     "ar": "قهوة ثلج كأس تليجرام تلكرام",
+     "ar": "قهوة ثلج كأس كوب استكان تليجرام تلكرام",
      "tags": "",
      "colors": [
       "beige",
@@ -42728,7 +42728,7 @@
      "n": 49,
      "emoji": "🎁",
      "look": "toy rocket white pink",
-     "ar": "صاروخ أبيض وردي",
+     "ar": "لعبة صاروخ أبيض وردي",
      "tags": "launch fast boost",
      "colors": [
       "blue",
@@ -42769,7 +42769,7 @@
      "n": 52,
      "emoji": "🎁",
      "look": "toy monkey with cymbals",
-     "ar": "قرد",
+     "ar": "لعبة قرد",
      "tags": "",
      "colors": [
       "beige"
@@ -42808,7 +42808,7 @@
      "n": 55,
      "emoji": "🎁",
      "look": "gold crescent moon with mosque",
-     "ar": "ذهبي هلال قمر مسجد",
+     "ar": "ذهبي هلال قمر مسجد جامع إسلام رمضان",
      "tags": "",
      "colors": [
       "orange",
@@ -42925,8 +42925,8 @@
      "n": 64,
      "emoji": "🎁",
      "look": "money bouquet with yellow bow",
-     "ar": "فلوس مال باقة ورد أصفر فيونكة شريط",
-     "tags": "cash price payment",
+     "ar": "فلوس مال أرباح سحب باقة ورد أصفر فيونكة شريط",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "gray",
       "yellow",
@@ -42953,8 +42953,8 @@
      "n": 66,
      "emoji": "🎁",
      "look": "gold muscle arm trophy",
-     "ar": "ذهبي كأس جائزة",
-     "tags": "winner prize",
+     "ar": "ذهبي كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "brown",
       "black"
@@ -43097,7 +43097,7 @@
      "n": 77,
      "emoji": "🎁",
      "look": "gold nail bracelet",
-     "ar": "ذهبي سوار",
+     "ar": "ذهبي أظافر سوار",
      "tags": "",
      "colors": [
       "orange",
@@ -43175,7 +43175,7 @@
      "n": 83,
      "emoji": "🎁",
      "look": "jar of red hearts Telegram",
-     "ar": "أحمر تليجرام تلكرام",
+     "ar": "أحمر قلوب قلب تليجرام تلكرام",
      "tags": "",
      "colors": [
       "pink",
@@ -43293,7 +43293,7 @@
      "n": 92,
      "emoji": "🎁",
      "look": "red virtual pet toy",
-     "ar": "أحمر",
+     "ar": "أحمر لعبة",
      "tags": "",
      "colors": [
       "red",
@@ -43347,7 +43347,7 @@
      "n": 96,
      "emoji": "🎁",
      "look": "sparkler",
-     "ar": "",
+     "ar": "شرارة ألعاب نارية",
      "tags": "",
      "colors": [
       "yellow"
@@ -43452,7 +43452,7 @@
      "emoji": "🎁",
      "look": "gold jingle bell with red bow",
      "ar": "ذهبي جرس تنبيه إشعارات أحمر فيونكة شريط",
-     "tags": "notification alert",
+     "tags": "notification alert subscribe",
      "colors": [
       "red",
       "brown",
@@ -43681,7 +43681,7 @@
      "n": 121,
      "emoji": "🎁",
      "look": "red rose in glass dome",
-     "ar": "أحمر وردة زجاج",
+     "ar": "أحمر وردة جوري زجاج",
      "tags": "",
      "colors": [
       "pink",
@@ -43775,7 +43775,7 @@
      "n": 128,
      "emoji": "🐸",
      "look": "green toad with red kiss",
-     "ar": "أخضر أحمر بوسة",
+     "ar": "أخضر أحمر بوسة بوسه",
      "tags": "",
      "colors": [
       "green"
@@ -43814,7 +43814,7 @@
      "n": 131,
      "emoji": "👁",
      "look": "eyeball",
-     "ar": "",
+     "ar": "عين",
      "tags": "",
      "colors": [
       "white",
@@ -44062,7 +44062,7 @@
      "n": 150,
      "emoji": "🌹",
      "look": "red rose",
-     "ar": "أحمر وردة",
+     "ar": "أحمر وردة جوري",
      "tags": "",
      "colors": [
       "red",
@@ -44117,8 +44117,8 @@
      "n": 154,
      "emoji": "🏆",
      "look": "golden trophy cup",
-     "ar": "ذهبي كأس جائزة",
-     "tags": "winner prize",
+     "ar": "ذهبي كأس جائزة مسابقة بطولة كوب استكان",
+     "tags": "winner prize contest competition",
      "colors": [
       "orange",
       "brown",
@@ -44172,8 +44172,8 @@
      "n": 158,
      "emoji": "🗓",
      "look": "B-DAY calendar",
-     "ar": "تقويم",
-     "tags": "date schedule",
+     "ar": "تقويم يومي موعد",
+     "tags": "date schedule daily event",
      "colors": [
       "white",
       "purple",
@@ -44201,8 +44201,8 @@
      "n": 160,
      "emoji": "🎁",
      "look": "blue crystal trophy cup",
-     "ar": "أزرق كريستال كأس جائزة",
-     "tags": "winner prize",
+     "ar": "أزرق كريستال كأس جائزة مسابقة بطولة كوب استكان",
+     "tags": "winner prize contest competition",
      "colors": [
       "blue",
       "cyan"
@@ -44251,7 +44251,7 @@
      "n": 1,
      "emoji": "🐶",
      "look": "galaxy dark blue hooded dog toy",
-     "ar": "مجرة غامق أزرق كلب كلاب",
+     "ar": "مجرة غامق أزرق كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "blue"
@@ -44263,7 +44263,7 @@
      "n": 2,
      "emoji": "🐶",
      "look": "purple orange hooded dog toy",
-     "ar": "بنفسجي برتقالي كلب كلاب",
+     "ar": "بنفسجي برتقالي كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "pink",
@@ -44276,7 +44276,7 @@
      "n": 3,
      "emoji": "🐶",
      "look": "black white hooded dog toy",
-     "ar": "أسود أبيض كلب كلاب",
+     "ar": "أسود أبيض كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "gray",
@@ -44289,7 +44289,7 @@
      "n": 4,
      "emoji": "🐶",
      "look": "red hooded dog toy",
-     "ar": "أحمر كلب كلاب",
+     "ar": "أحمر كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "red",
@@ -44302,7 +44302,7 @@
      "n": 5,
      "emoji": "🐶",
      "look": "Arab scarf hooded dog toy",
-     "ar": "وشاح كلب كلاب",
+     "ar": "وشاح كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "black"
@@ -44314,7 +44314,7 @@
      "n": 6,
      "emoji": "🧸",
      "look": "black hooded dog toy red scarf",
-     "ar": "أسود كلب كلاب أحمر وشاح",
+     "ar": "أسود كلب كلاب لعبة أحمر وشاح",
      "tags": "",
      "colors": [
       "black",
@@ -44339,7 +44339,7 @@
      "n": 8,
      "emoji": "🐶",
      "look": "light purple blue hooded dog toy",
-     "ar": "فاتح بنفسجي أزرق كلب كلاب",
+     "ar": "فاتح بنفسجي أزرق كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "blue",
@@ -44352,7 +44352,7 @@
      "n": 9,
      "emoji": "🐶",
      "look": "pink cat costume hooded dog toy",
-     "ar": "وردي قطة بزونة قطط كلب كلاب",
+     "ar": "وردي قطة بزونة قطط كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "pink",
@@ -44378,7 +44378,7 @@
      "n": 11,
      "emoji": "🎁",
      "look": "silver book with star",
-     "ar": "فضي كتاب نجمة نجوم",
+     "ar": "فضي كتاب قرآن قراءة نجمة نجوم",
      "tags": "favorite rating",
      "colors": [
       "gray"
@@ -44509,8 +44509,8 @@
      "n": 21,
      "emoji": "🗓",
      "look": "black calendar 2 FEB",
-     "ar": "أسود تقويم",
-     "tags": "date schedule",
+     "ar": "أسود تقويم يومي موعد",
+     "tags": "date schedule daily event",
      "colors": [
       "black",
       "gray",
@@ -44523,7 +44523,7 @@
      "n": 22,
      "emoji": "💀",
      "look": "black MOON SPELLS book",
-     "ar": "أسود قمر كتاب",
+     "ar": "أسود قمر كتاب قرآن قراءة",
      "tags": "",
      "colors": [
       "black",
@@ -44702,7 +44702,7 @@
      "n": 36,
      "emoji": "🌹",
      "look": "galaxy purple rose",
-     "ar": "مجرة بنفسجي وردة",
+     "ar": "مجرة بنفسجي وردة جوري",
      "tags": "",
      "colors": [
       "purple",
@@ -44756,8 +44756,8 @@
      "n": 40,
      "emoji": "🎁",
      "look": "purple classic car trophy",
-     "ar": "بنفسجي كلاسيك سيارة سيارات كأس جائزة",
-     "tags": "winner prize",
+     "ar": "بنفسجي كلاسيك سيارة سيارات كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "purple",
       "pink",
@@ -44834,7 +44834,7 @@
      "n": 46,
      "emoji": "🐶",
      "look": "golden hooded dog toy",
-     "ar": "ذهبي كلب كلاب",
+     "ar": "ذهبي كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "yellow",
@@ -44902,8 +44902,8 @@
      "n": 51,
      "emoji": "🎁",
      "look": "teal classic car trophy",
-     "ar": "تركوازي كلاسيك سيارة سيارات كأس جائزة",
-     "tags": "winner prize",
+     "ar": "تركوازي كلاسيك سيارة سيارات كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "cyan",
       "black"
@@ -44971,8 +44971,8 @@
      "n": 56,
      "emoji": "🎁",
      "look": "gold classic car trophy",
-     "ar": "ذهبي كلاسيك سيارة سيارات كأس جائزة",
-     "tags": "winner prize",
+     "ar": "ذهبي كلاسيك سيارة سيارات كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "orange",
       "yellow",
@@ -44985,8 +44985,8 @@
      "n": 57,
      "emoji": "🎁",
      "look": "gold tricycle trophy",
-     "ar": "ذهبي كأس جائزة",
-     "tags": "winner prize",
+     "ar": "ذهبي كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "beige",
       "brown",
@@ -44999,8 +44999,8 @@
      "n": 58,
      "emoji": "🎁",
      "look": "gold airplane trophy",
-     "ar": "ذهبي طيارة كأس جائزة",
-     "tags": "winner prize",
+     "ar": "ذهبي طيارة كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "beige",
       "brown",
@@ -45093,8 +45093,8 @@
      "n": 65,
      "emoji": "🎁",
      "look": "gold muscle arm trophy",
-     "ar": "ذهبي كأس جائزة",
-     "tags": "winner prize",
+     "ar": "ذهبي كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "brown",
       "black"
@@ -45107,7 +45107,7 @@
      "n": 66,
      "emoji": "🖤",
      "look": "gold lion with crown",
-     "ar": "ذهبي أسد تاج",
+     "ar": "ذهبي أسد تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "brown",
@@ -45211,7 +45211,7 @@
      "n": 74,
      "emoji": "👁",
      "look": "green eyeball",
-     "ar": "أخضر",
+     "ar": "أخضر عين",
      "tags": "",
      "colors": [
       "white",
@@ -45316,7 +45316,7 @@
      "n": 82,
      "emoji": "🌹",
      "look": "dark red metal rose",
-     "ar": "غامق أحمر وردة",
+     "ar": "غامق أحمر وردة جوري",
      "tags": "",
      "colors": [
       "red"
@@ -45340,7 +45340,7 @@
      "n": 84,
      "emoji": "🤩",
      "look": "red lips kiss mark",
-     "ar": "أحمر شفايف بوسة علامة",
+     "ar": "أحمر شفايف بوسة بوسه علامة",
      "tags": "",
      "colors": [
       "white",
@@ -45570,7 +45570,7 @@
      "n": 101,
      "emoji": "💩",
      "look": "child face close kiss lips",
-     "ar": "طفل وجه وجوه بوسة شفايف",
+     "ar": "طفل وجه وجوه بوسة بوسه شفايف",
      "tags": "",
      "colors": [
       "brown",
@@ -45935,7 +45935,7 @@
      "n": 2,
      "emoji": "😂",
      "look": "laughing face pointing finger",
-     "ar": "ضحك يضحك وجه وجوه يأشر إصبع",
+     "ar": "ضحك يضحك هههه ضحكة وجه وجوه يأشر إصبع",
      "tags": "",
      "colors": [
       "yellow",
@@ -45948,7 +45948,7 @@
      "n": 3,
      "emoji": "😂",
      "look": "laughing crying face pointing",
-     "ar": "ضحك يضحك يبكي بكاء يبجي وجه وجوه يأشر",
+     "ar": "ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه يأشر",
      "tags": "",
      "colors": [
       "yellow",
@@ -45961,8 +45961,8 @@
      "n": 4,
      "emoji": "🤣",
      "look": "laughing face winking pointing",
-     "ar": "ضحك يضحك وجه وجوه يغمز يأشر",
-     "tags": "",
+     "ar": "ضحك يضحك هههه ضحكة وجه وجوه يغمز غمزة يأشر",
+     "tags": "wink",
      "colors": [
       "yellow",
       "orange"
@@ -45987,7 +45987,7 @@
      "n": 6,
      "emoji": "😂",
      "look": "laughing crying face with gun",
-     "ar": "ضحك يضحك يبكي بكاء يبجي وجه وجوه مسدس سلاح",
+     "ar": "ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه مسدس سلاح",
      "tags": "",
      "colors": [
       "orange",
@@ -46040,7 +46040,7 @@
      "n": 10,
      "emoji": "😹",
      "look": "laughing cat face pointing",
-     "ar": "ضحك يضحك قطة بزونة قطط وجه وجوه يأشر",
+     "ar": "ضحك يضحك هههه ضحكة قطة بزونة قطط وجه وجوه يأشر",
      "tags": "",
      "colors": [
       "orange",
@@ -46053,7 +46053,7 @@
      "n": 11,
      "emoji": "😭",
      "look": "laughing face hand on forehead",
-     "ar": "ضحك يضحك وجه وجوه يد",
+     "ar": "ضحك يضحك هههه ضحكة وجه وجوه يد",
      "tags": "",
      "colors": [
       "orange",
@@ -46093,7 +46093,7 @@
      "n": 14,
      "emoji": "😍",
      "look": "heart eyes face with flower crown",
-     "ar": "قلب قلوب عيون وجه وجوه وردة زهرة تاج المشرف",
+     "ar": "قلب قلوب عيون وجه وجوه وردة زهرة تاج كراون ملك المشرف",
      "tags": "love like favorite vip premium king admin",
      "colors": [
       "orange",
@@ -46107,7 +46107,7 @@
      "n": 15,
      "emoji": "😊",
      "look": "happy face with hearts crown and finger heart",
-     "ar": "فرحان سعيد وجه وجوه تاج إصبع قلب قلوب",
+     "ar": "فرحان سعيد وجه وجوه قلوب قلب تاج كراون ملك إصبع",
      "tags": "vip premium king love like favorite",
      "colors": [
       "yellow",
@@ -46174,7 +46174,7 @@
      "n": 21,
      "emoji": "🤚",
      "look": "two fists bump",
-     "ar": "",
+     "ar": "قبضات ضربة تحية",
      "tags": "",
      "colors": [
       "yellow",
@@ -46200,7 +46200,7 @@
      "n": 23,
      "emoji": "😙",
      "look": "chef kiss face",
-     "ar": "بوسة وجه وجوه",
+     "ar": "بوسة بوسه وجه وجوه",
      "tags": "",
      "colors": [
       "yellow",
@@ -46279,7 +46279,7 @@
      "n": 29,
      "emoji": "😳",
      "look": "shocked blushing face",
-     "ar": "مصدوم خجلان وجه وجوه",
+     "ar": "مصدوم صدمة خجلان وجه وجوه",
      "tags": "",
      "colors": [
       "yellow",
@@ -46367,7 +46367,7 @@
      "n": 36,
      "emoji": "😂",
      "look": "many laughing emoji faces",
-     "ar": "ضحك يضحك إيموجي",
+     "ar": "ضحك يضحك هههه ضحكة إيموجي",
      "tags": "",
      "colors": [
       "yellow",
@@ -46420,7 +46420,7 @@
      "n": 40,
      "emoji": "🍆",
      "look": "hand holding purple eggplant",
-     "ar": "يد شايل بنفسجي",
+     "ar": "يد شايل بنفسجي باذنجان",
      "tags": "",
      "colors": [
       "pink",
@@ -46435,7 +46435,7 @@
      "n": 41,
      "emoji": "🍑",
      "look": "peach with eggplant",
-     "ar": "",
+     "ar": "خوخ باذنجان",
      "tags": "",
      "colors": [
       "orange",
@@ -46464,7 +46464,7 @@
      "n": 43,
      "emoji": "😂",
      "look": "laughing crying puffed cheeks face",
-     "ar": "ضحك يضحك يبكي بكاء يبجي وجه وجوه",
+     "ar": "ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه",
      "tags": "",
      "colors": [
       "yellow",
@@ -46477,7 +46477,7 @@
      "n": 44,
      "emoji": "😭",
      "look": "crying laughing face covering mouth",
-     "ar": "يبكي بكاء يبجي ضحك يضحك وجه وجوه حلك فم",
+     "ar": "يبكي بكاء يبجي ضحك يضحك هههه ضحكة وجه وجوه حلك فم",
      "tags": "",
      "colors": [
       "yellow",
@@ -46896,7 +46896,7 @@
      "n": 7,
      "emoji": "😂",
      "look": "blue laughing crying face",
-     "ar": "أزرق ضحك يضحك يبكي بكاء يبجي وجه وجوه",
+     "ar": "أزرق ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه",
      "tags": "",
      "colors": [
       "blue",
@@ -47087,8 +47087,8 @@
      "n": 22,
      "emoji": "✅",
      "look": "blue check mark",
-     "ar": "أزرق صح علامة تأكيد نجاح",
-     "tags": "confirm yes done success",
+     "ar": "أزرق صح موافق قبول تأكيد علامة نجاح",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "blue",
       "cyan"
@@ -47100,8 +47100,8 @@
      "n": 23,
      "emoji": "❌",
      "look": "blue cross mark",
-     "ar": "أزرق غلط علامة إلغاء",
-     "tags": "cancel close no wrong",
+     "ar": "أزرق غلط رفض إلغاء ممنوع علامة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "blue",
       "cyan"
@@ -47631,8 +47631,8 @@
      "n": 19,
      "emoji": "🏆",
      "look": "blue 1 MILLION trophy",
-     "ar": "أزرق كأس جائزة",
-     "tags": "winner prize",
+     "ar": "أزرق كأس جائزة مسابقة بطولة",
+     "tags": "winner prize contest competition",
      "colors": [
       "blue",
       "cyan"
@@ -47881,8 +47881,8 @@
      "n": 38,
      "emoji": "🤑",
      "look": "black yellow money printer",
-     "ar": "أسود أصفر فلوس مال",
-     "tags": "cash price payment",
+     "ar": "أسود أصفر فلوس مال أرباح سحب",
+     "tags": "cash price payment withdraw deposit earn salary",
      "colors": [
       "black",
       "yellow",
@@ -48035,8 +48035,8 @@
      "n": 50,
      "emoji": "⚖️",
      "look": "scale with man and dollar",
-     "ar": "ميزان رجل دولار",
-     "tags": "money price payment",
+     "ar": "ميزان رجل دولار رصيد",
+     "tags": "money price payment cash",
      "colors": [
       "cyan",
       "orange"
@@ -48048,7 +48048,7 @@
      "n": 51,
      "emoji": "🐶",
      "look": "purple orange hooded dog toy",
-     "ar": "بنفسجي برتقالي كلب كلاب",
+     "ar": "بنفسجي برتقالي كلب كلاب لعبة",
      "tags": "",
      "colors": [
       "pink",
@@ -48265,7 +48265,7 @@
      "n": 67,
      "emoji": "🏆",
      "look": "yellow frog shocked on red",
-     "ar": "أصفر ضفدع ضفادع مصدوم أحمر",
+     "ar": "أصفر ضفدع ضفادع مصدوم صدمة أحمر",
      "tags": "pepe meme",
      "colors": [
       "red"
@@ -49075,8 +49075,8 @@
      "n": 54,
      "emoji": "💲",
      "look": "paper dollar sign green",
-     "ar": "ورقة دولار علامة لافتة أخضر",
-     "tags": "money price payment",
+     "ar": "ورقة دولار رصيد علامة لافتة أخضر",
+     "tags": "money price payment cash",
      "colors": [
       "green",
       "gray"
@@ -49645,8 +49645,8 @@
      "n": 17,
      "emoji": "⭐️",
      "look": "purple blue premium star",
-     "ar": "بنفسجي أزرق بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "بنفسجي أزرق بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "blue",
       "purple"
@@ -49941,8 +49941,8 @@
      "n": 41,
      "emoji": "🛡",
      "look": "grey shield check mark",
-     "ar": "رمادي درع صح علامة",
-     "tags": "security protection confirm yes done success",
+     "ar": "رمادي درع صح موافق قبول تأكيد علامة",
+     "tags": "security protection confirm yes done success accept approve",
      "colors": [
       "gray"
      ],
@@ -49980,7 +49980,7 @@
      "n": 44,
      "emoji": "🔋",
      "look": "red battery empty",
-     "ar": "أحمر بطارية شحن",
+     "ar": "أحمر بطارية شحن فارغ",
      "tags": "",
      "colors": [
       "black",
@@ -50161,7 +50161,7 @@
      "n": 58,
      "emoji": "☕️",
      "look": "coffee cup with orange tea",
-     "ar": "قهوة كأس برتقالي شاي",
+     "ar": "قهوة كأس كوب استكان برتقالي شاي جاي",
      "tags": "",
      "colors": [
       "orange",
@@ -50506,8 +50506,8 @@
      "n": 84,
      "emoji": "☑️",
      "look": "purple blue check mark",
-     "ar": "بنفسجي أزرق صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "بنفسجي أزرق صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "blue",
       "purple",
@@ -50549,8 +50549,8 @@
      "n": 87,
      "emoji": "🤍",
      "look": "pink blue premium star",
-     "ar": "وردي أزرق بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "وردي أزرق بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "purple",
       "pink",
@@ -50564,8 +50564,8 @@
      "n": 88,
      "emoji": "🤍",
      "look": "large pink blue premium star",
-     "ar": "وردي أزرق بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "وردي أزرق بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "purple",
       "pink",
@@ -50865,7 +50865,7 @@
      "n": 111,
      "emoji": "👑",
      "look": "gold hexagon crown",
-     "ar": "ذهبي سداسي تاج",
+     "ar": "ذهبي سداسي تاج كراون ملك",
      "tags": "vip premium king",
      "colors": [
       "yellow"
@@ -51204,8 +51204,8 @@
      "n": 136,
      "emoji": "😄",
      "look": "green check circle",
-     "ar": "أخضر صح دائرة",
-     "tags": "confirm yes done success",
+     "ar": "أخضر صح موافق قبول تأكيد دائرة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "green"
      ],
@@ -51217,8 +51217,8 @@
      "n": 137,
      "emoji": "❌",
      "look": "red cross circle",
-     "ar": "أحمر غلط دائرة",
-     "tags": "cancel close no wrong",
+     "ar": "أحمر غلط رفض إلغاء ممنوع دائرة",
+     "tags": "cancel close no wrong reject deny",
      "colors": [
       "red"
      ],
@@ -51935,8 +51935,8 @@
      "n": 41,
      "emoji": "💲",
      "look": "gold balloon dollar sign",
-     "ar": "ذهبي بالون نفاخة دولار علامة لافتة",
-     "tags": "money price payment",
+     "ar": "ذهبي بالون نفاخة دولار رصيد علامة لافتة",
+     "tags": "money price payment cash",
      "colors": [
       "yellow",
       "orange"
@@ -52121,8 +52121,8 @@
      "n": 55,
      "emoji": "✔️",
      "look": "gold balloon check mark",
-     "ar": "ذهبي بالون نفاخة صح علامة",
-     "tags": "confirm yes done success",
+     "ar": "ذهبي بالون نفاخة صح موافق قبول تأكيد علامة",
+     "tags": "confirm yes done success accept approve",
      "colors": [
       "yellow",
       "orange"
@@ -52222,8 +52222,8 @@
      "n": 2,
      "emoji": "⭐️",
      "look": "blue line premium star solid",
-     "ar": "أزرق خط بريميوم مميز نجمة نجوم",
-     "tags": "favorite rating",
+     "ar": "أزرق خط بريميوم مميز اشتراك نجمة نجوم",
+     "tags": "subscribe subscription vip favorite rating",
      "colors": [
       "blue"
      ],
@@ -52510,8 +52510,8 @@
      "n": 26,
      "emoji": "📁",
      "look": "blue line file document",
-     "ar": "أزرق خط ملف مستند",
-     "tags": "",
+     "ar": "أزرق خط ملف مستند قوانين شروط القوانين",
+     "tags": "rules terms",
      "colors": [
       "blue"
      ],
@@ -52763,8 +52763,8 @@
      "n": 47,
      "emoji": "⬇️",
      "look": "blue line download arrow",
-     "ar": "أزرق خط تنزيل تحميل سهم أسهم",
-     "tags": "",
+     "ar": "أزرق خط تنزيل تحميل سهم أسهم إيداع",
+     "tags": "deposit",
      "colors": [
       "blue"
      ],
@@ -53003,8 +53003,8 @@
      "n": 67,
      "emoji": "🔈",
      "look": "blue line speaker off cross",
-     "ar": "أزرق خط سماعة صوت غلط",
-     "tags": "sound audio cancel close no wrong",
+     "ar": "أزرق خط سماعة صوت غلط رفض إلغاء ممنوع",
+     "tags": "sound audio cancel close no wrong reject deny",
      "colors": [
       "blue"
      ],
@@ -53256,7 +53256,7 @@
      "emoji": "🔔",
      "look": "blue line bell notification",
      "ar": "أزرق خط جرس تنبيه إشعارات إشعار الإشعارات",
-     "tags": "alert notifications",
+     "tags": "alert subscribe notifications",
      "colors": [
       "blue"
      ],
@@ -53268,7 +53268,7 @@
      "emoji": "🔕",
      "look": "blue line bell off muted",
      "ar": "أزرق خط جرس تنبيه إشعارات كتم صامت",
-     "tags": "notification alert",
+     "tags": "notification alert subscribe",
      "colors": [
       "blue"
      ],
@@ -53280,7 +53280,7 @@
      "emoji": "🔕",
      "look": "blue line bell snooze zzz",
      "ar": "أزرق خط جرس تنبيه إشعارات نوم",
-     "tags": "notification alert",
+     "tags": "notification alert subscribe",
      "colors": [
       "blue"
      ],
@@ -53423,7 +53423,7 @@
      "n": 102,
      "emoji": "😄",
      "look": "blue line laughing face",
-     "ar": "أزرق خط ضحك يضحك وجه وجوه",
+     "ar": "أزرق خط ضحك يضحك هههه ضحكة وجه وجوه",
      "tags": "",
      "colors": [
       "blue"
@@ -53447,7 +53447,7 @@
      "n": 104,
      "emoji": "😝",
      "look": "blue line laughing tongue face",
-     "ar": "أزرق خط ضحك يضحك لسان وجه وجوه",
+     "ar": "أزرق خط ضحك يضحك هههه ضحكة لسان وجه وجوه",
      "tags": "",
      "colors": [
       "blue"
@@ -53903,7 +53903,7 @@
      "n": 142,
      "emoji": "💧",
      "look": "blue line water drop",
-     "ar": "أزرق خط ماء قطرة",
+     "ar": "أزرق خط ماء ماي قطرة",
      "tags": "",
      "colors": [
       "blue"
@@ -54023,8 +54023,8 @@
      "n": 152,
      "emoji": "🛡",
      "look": "blue line shield check security",
-     "ar": "أزرق خط درع صح حماية أمان الأمان",
-     "tags": "protection confirm yes done success",
+     "ar": "أزرق خط درع صح موافق قبول تأكيد حماية أمان الأمان",
+     "tags": "protection confirm yes done success accept approve",
      "colors": [
       "blue"
      ],
@@ -54492,8 +54492,8 @@
      "n": 191,
      "emoji": "🗓",
      "look": "blue line calendar",
-     "ar": "أزرق خط تقويم التقويم",
-     "tags": "date schedule",
+     "ar": "أزرق خط تقويم يومي موعد التقويم المكافأة اليومية",
+     "tags": "date schedule daily event",
      "colors": [
       "blue"
      ],
@@ -54504,8 +54504,8 @@
      "n": 192,
      "emoji": "🗓",
      "look": "blue line search calendar",
-     "ar": "أزرق خط بحث تقويم",
-     "tags": "find date schedule",
+     "ar": "أزرق خط بحث تقويم يومي موعد",
+     "tags": "find date schedule daily event",
      "colors": [
       "blue"
      ],

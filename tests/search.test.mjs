@@ -33,6 +33,9 @@ test("helpers", () => {
   assert.equal(button(e, "Top", { callback_data: "top" }).icon_custom_emoji_id, e.id);
   const s = pickSet(["back", "home", "pay", "settings"]);
   assert.ok(s.items.every(i => i.emoji));
+  const only = pickSet(["back", "axe", "wallet"], "NewsEmoji"); // a named pack is never left
+  assert.ok(only.items.every(i => !i.emoji || i.emoji.pack === "NewsEmoji")); assert.equal(only.items[1].emoji, null);
+  assert.deepEqual(search("xyzzy"), []); assert.ok(search("شاي", { limit: 50 }).length < 5);
 });
 
 globalThis.fetch = async u => new Response(read(String(u).split("/main/")[1]));
@@ -66,4 +69,18 @@ test("MCP", async () => {
   const [, d] = await post({ jsonrpc: "2.0", id: 7, method: "server/discover", params: {} });
   assert.ok(d.result.supportedVersions.includes("2026-07-28"));
   assert.equal((await get_("/mcp")).status, 405);
+});
+
+test("counts hold only the day and the kind", async () => {
+  const rows = new Map(), late = [], run = a => { const k = a[0] + " " + a[1]; rows.set(k, (rows.get(k) || 0) + a[2]); };
+  const STATS = { prepare: q => ({ bind: (...a) => a, all: async () => ({ results: [...rows].map(([k, n]) => ({ day: k.split(" ")[0], kind: k.split(" ")[1], n })) }) }), batch: async l => l.forEach(run) };
+  const e = { ...env, STATS, STATS_WAIT: 10 }, ctx = { waitUntil: p => late.push(p) }, go = (p, o = {}) => worker.fetch(new Request("https://x.test" + p, o), e, ctx);
+  const rpc = m => go("/mcp", { method: "POST", body: JSON.stringify({ jsonrpc: "2.0", id: 1, ...m }) });
+  await go("/search?q=crown"); await go("/search?q=fire"); await go("/emoji/1"); await go("/search?q=fire", { headers: { "user-agent": "telegram-premium-emoji check" } });
+  await rpc({ method: "initialize", params: { clientInfo: { name: "claude-code" } } }); await rpc({ method: "tools/call", params: { name: "search_emoji", arguments: { query: "crown" } } });
+  await go("/hit?k=copy", { method: "POST", headers: { origin: "https://omarjihad.github.io" } }); await go("/hit?k=copy", { method: "POST", headers: { origin: "https://bad.test" } }); await go("/hit?k=x", { method: "POST", headers: { origin: "https://omarjihad.github.io" } });
+  await Promise.all(late);
+  const s = await (await go("/stats")).json();
+  assert.deepEqual(s.total, { search: 2, mcp_search_emoji: 1, site_copy: 1 }); assert.deepEqual(s.mcp_connections_by_app, { "claude-code": 1 });
+  assert.equal((await go("/set?roles=back&pack=nope")).status, 400);
 });

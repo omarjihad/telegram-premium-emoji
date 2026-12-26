@@ -3,9 +3,10 @@
 import assert from "node:assert/strict";
 
 const API = process.env.API || "https://telegram-emoji.omerjihad230.workers.dev";
-const get = async p => { const r = await fetch(API + p); assert.equal(r.status, 200, p); return r.json(); };
+const AGENT = "telegram-premium-emoji check"; // left out of the public counts
+const get = async p => { const r = await fetch(API + p, { headers: { "user-agent": AGENT } }); assert.equal(r.status, 200, p); return r.json(); };
 const mcp = async (method, params, id = 1) => {
-  const r = await fetch(API + "/mcp", { method: "POST", headers: { "content-type": "application/json", accept: "application/json, text/event-stream" }, body: JSON.stringify({ jsonrpc: "2.0", ...(id ? { id } : {}), method, params }) });
+  const r = await fetch(API + "/mcp", { method: "POST", headers: { "user-agent": AGENT, "content-type": "application/json", accept: "application/json, text/event-stream" }, body: JSON.stringify({ jsonrpc: "2.0", ...(id ? { id } : {}), method, params }) });
   return r.status === 202 ? null : r.json();
 };
 

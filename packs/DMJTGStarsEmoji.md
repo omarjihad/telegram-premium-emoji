@@ -52,8 +52,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 7 | `5952066863931331270` | gold coin with star | ذهبي عملة نجمة نجوم | ⭐️ | yes |
 | 8 | `5951892127481860949` | golden star medal with blue ribbon | ذهبي نجمة نجوم ميدالية أزرق | ⭐️ | yes |
 | 9 | `6005661956931850799` | golden star with sparkles | ذهبي نجمة نجوم لمعة بريق | ⭐️ | yes |
-| 10 | `5985379274524202415` | purple dollar coin | بنفسجي دولار عملة | 💲 | yes |
-| 11 | `6014655953457123498` | dollar and TON exchange arrows | دولار تون تحويل تبديل | 💱 | yes |
+| 10 | `5985379274524202415` | purple dollar coin | بنفسجي دولار رصيد عملة | 💲 | yes |
+| 11 | `6014655953457123498` | dollar and TON exchange arrows | دولار رصيد تون تحويل تبديل | 💱 | yes |
 | 12 | `5765140653029724793` | gold padlock with star | ذهبي قفل نجمة نجوم | 🔒 | yes |
 | 13 | `6050773179557745617` | gold star thumb | ذهبي نجمة نجوم | 🫡 | yes |
 | 14 | `6037514847443227774` | hand holding golden star | يد شايل ذهبي نجمة نجوم | ⭐️ | yes |

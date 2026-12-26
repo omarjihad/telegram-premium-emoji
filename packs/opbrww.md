@@ -153,7 +153,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `5183861763463971600` | Razer Gold logo circle | ذهبي شعار شعارات دائرة | 🥳 | no |
 | 2 | `5181930063267890152` | 2024 i5 Arabic bot game picture | عربي بوت لعبة ألعاب صورة | 🥳 | no |
-| 3 | `5181424567091987343` | three red hearts bubbles | أحمر | 🥳 | no |
+| 3 | `5181424567091987343` | three red hearts bubbles | أحمر قلوب قلب | 🥳 | no |
 | 4 | `5181454545963713748` | blue verified badge | أزرق توثيق موثق شارة | 🥳 | no |
 | 5 | `5181533869714703525` | gold Arabic word تعويض compensation | ذهبي عربي كلمة تعويض | 🥳 | no |
 | 6 | `5181488815507768164` | gold Arabic words قيم ثقة trust | ذهبي عربي ثقة | 🥳 | no |
@@ -170,7 +170,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 17 | `5183838824043644349` | red portrait of old king in uniform | أحمر صورة شخص قديم ملك ملوك | 🥳 | no |
 | 18 | `5184118383464940384` | gold black lion head | ذهبي أسود أسد راس | 😈 | no |
 | 19 | `5183780992309003507` | gold black roaring lion head | ذهبي أسود أسد راس | 😈 | no |
-| 20 | `5183776912090072230` | yellow smiling king mascot with crown | أصفر مبتسم يبتسم ملك ملوك تاج | 😈 | no |
+| 20 | `5183776912090072230` | yellow smiling king mascot with crown | أصفر مبتسم يبتسم ملك ملوك تاج كراون | 😈 | no |
 
 ## opbrww, picture 7
 
@@ -179,12 +179,12 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5183656326588269607` | cartoon portrait of man with mustache | كرتون صورة شخص رجل | 😈 | no |
-| 2 | `5184060805133370236` | red crown | أحمر تاج | 😈 | no |
+| 2 | `5184060805133370236` | red crown | أحمر تاج كراون ملك | 😈 | no |
 | 3 | `5184195229019800702` | gold lion mane silhouette | ذهبي أسد | 😈 | no |
-| 4 | `5183722451904758805` | yellow black sketched crown | أصفر أسود تاج | 😈 | no |
+| 4 | `5183722451904758805` | yellow black sketched crown | أصفر أسود تاج كراون ملك | 😈 | no |
 | 5 | `5184034996674888696` | colorful word KING speech bubble | ملون كلمة ملك ملوك كلام فقاعة | 😈 | no |
-| 6 | `5184200546189313355` | cyan neon word KING with crown | سمائي نيون كلمة ملك ملوك تاج | 😈 | no |
+| 6 | `5184200546189313355` | cyan neon word KING with crown | سمائي نيون كلمة ملك ملوك تاج كراون | 😈 | no |
 | 7 | `5181490675228607415` | gold lion head line art | ذهبي أسد راس خط رسم فن | 😈 | no |
-| 8 | `5183698198224438293` | lion king with crown | أسد ملك ملوك تاج | 😈 | no |
-| 9 | `5183865130718331913` | golden royal crown | ذهبي ملكي تاج | 😈 | no |
+| 8 | `5183698198224438293` | lion king with crown | أسد ملك ملوك تاج كراون | 😈 | no |
+| 9 | `5183865130718331913` | golden royal crown | ذهبي ملكي تاج كراون ملك | 😈 | no |
 | 10 | `5184191153095836823` | 2024 i5 Arabic bot game picture | عربي بوت لعبة ألعاب صورة | 😈 | no |

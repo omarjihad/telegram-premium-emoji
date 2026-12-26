@@ -2196,5 +2196,171 @@
     "animated": true
    }
   ]
+ },
+ "subscribe": {
+  "ar": "اشتراك",
+  "picks": [
+   {
+    "id": "5972187557352443077",
+    "emoji": "⭐️",
+    "look": "blue line premium star solid",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5411258570727517292",
+    "emoji": "👑",
+    "look": "orange crown icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5458603043203327669",
+    "emoji": "🔔",
+    "look": "golden bell",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5318844304880313356",
+    "emoji": "🔔",
+    "look": "yellow bell ringing",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "withdraw": {
+  "ar": "سحب",
+  "picks": [
+   {
+    "id": "5319304699604639112",
+    "emoji": "💳",
+    "look": "hand with bank cards",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   },
+   {
+    "id": "5357296782009193673",
+    "emoji": "💵",
+    "look": "black Zain Cash logo",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": false
+   },
+   {
+    "id": "5215706742645599766",
+    "emoji": "💲",
+    "look": "green cash money bundle",
+    "style": "decorations: arrows, neon signs, social icons",
+    "pack": "DecorationEmojiPack",
+    "animated": true
+   }
+  ]
+ },
+ "deposit": {
+  "ar": "إيداع",
+  "picks": [
+   {
+    "id": "5974141780357025338",
+    "emoji": "⬇️",
+    "look": "blue line download arrow",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5461114091537989303",
+    "emoji": "📥",
+    "look": "green download icon",
+    "style": "white on colored tile",
+    "pack": "GiftNews_icons",
+    "animated": true
+   },
+   {
+    "id": "5321132006325623745",
+    "emoji": "💵",
+    "look": "hand holding money bag",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "rules": {
+  "ar": "القوانين",
+  "picks": [
+   {
+    "id": "5974308936189218317",
+    "emoji": "📁",
+    "look": "blue line file document",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5321094300807732771",
+    "emoji": "✉️",
+    "look": "DOCS document file",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "daily": {
+  "ar": "المكافأة اليومية",
+  "picks": [
+   {
+    "id": "5974092143419985273",
+    "emoji": "🗓",
+    "look": "blue line calendar",
+    "style": "blue outline",
+    "pack": "IconsInTg",
+    "animated": false
+   },
+   {
+    "id": "5413879192267805083",
+    "emoji": "🗓",
+    "look": "red calendar",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5321316131573604809",
+    "emoji": "🎉",
+    "look": "ONLY TODAY calendar",
+    "style": "flat illustration",
+    "pack": "business_emojis",
+    "animated": false
+   }
+  ]
+ },
+ "contest": {
+  "ar": "مسابقة",
+  "picks": [
+   {
+    "id": "5440539497383087970",
+    "emoji": "🥇",
+    "look": "gold medal number 1",
+    "style": "glossy colorful",
+    "pack": "NewsEmoji",
+    "animated": true
+   },
+   {
+    "id": "5393230552876750097",
+    "emoji": "🏆",
+    "look": "golden trophy cup with star",
+    "style": "mixed set: coins, app icons, fruits, fire letters",
+    "pack": "AlaaFadel",
+    "animated": true
+   }
+  ]
  }
 }

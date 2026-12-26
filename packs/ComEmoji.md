@@ -22,7 +22,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `6035156541030534150` | orange Monero coin | برتقالي عملة | 💰 | no |
 | 5 | `6035152649790164056` | yellow BNB coin | أصفر عملة | 💰 | no |
 | 6 | `5863980370340351884` | blue TON coin | أزرق تون عملة | 💰 | no |
-| 7 | `6035240503346203902` | green Bitcoin Cash coin | أخضر بيتكوين كاش نقد عملة | 💰 | no |
+| 7 | `6035240503346203902` | green Bitcoin Cash coin | أخضر بيتكوين كاش نقد سحب عملة | 💰 | no |
 | 8 | `6034974692115221805` | black Solana coin | أسود سولانا عملة | 💰 | no |
 | 9 | `6032579285775027452` | red Tron TRX logo | أحمر ترون شعار شعارات | 💰 | no |
 | 10 | `6035077024006015974` | purple Polygon logo | بنفسجي شعار شعارات | 💰 | no |
@@ -58,8 +58,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `6033047780807675250` | green swirl logo Tornado | أخضر شعار شعارات | 💰 | no |
 | 14 | `6034841075682643167` | nearly invisible grey frog | رمادي ضفدع ضفادع | 😶 | no |
 | 15 | `6032802228937428564` | purple blue Exodus logo | بنفسجي أزرق شعار شعارات | 💳 | no |
-| 16 | `6034874116866051424` | white blue shield Trust Wallet logo | أبيض أزرق درع ثقة محفظة شعار شعارات | 💳 | no |
-| 17 | `6035015240901463150` | blue layers wallet logo | أزرق محفظة شعار شعارات | 💳 | no |
+| 16 | `6034874116866051424` | white blue shield Trust Wallet logo | أبيض أزرق درع ثقة محفظة رصيد شعار شعارات | 💳 | no |
+| 17 | `6035015240901463150` | blue layers wallet logo | أزرق محفظة رصيد شعار شعارات | 💳 | no |
 | 18 | `6034859771675282090` | blue Electrum atom bitcoin logo | أزرق بيتكوين شعار شعارات | 💳 | no |
 | 19 | `5949675507745295677` | black Tonkeeper diamond logo | أسود ألماسة شعار شعارات | 💳 | no |
 | 20 | `6046303600366325042` | blue PayPal logo | أزرق بايبال شعار شعارات | 💳 | no |
@@ -71,7 +71,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5863997013338623426` | purple Stripe S logo | بنفسجي شعار شعارات | 💰 | no |
-| 2 | `6046543654678433005` | green Cash App dollar logo | أخضر كاش نقد تطبيق دولار شعار شعارات | 💳 | no |
+| 2 | `6046543654678433005` | green Cash App dollar logo | أخضر كاش نقد سحب تطبيق دولار رصيد شعار شعارات | 💳 | no |
 | 3 | `6046594726134549223` | blue Venmo V logo | أزرق شعار شعارات | 💳 | no |
 | 4 | `5798578837444889990` | purple Zelle logo | بنفسجي شعار شعارات | 💳 | no |
 | 5 | `6032939667890899982` | nearly invisible grey frog | رمادي ضفدع ضفادع | 😶 | no |
@@ -101,10 +101,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5920487305138671465` | light blue verified badge | فاتح أزرق توثيق موثق شارة | ☑️ | no |
 | 3 | `5873083038128147877` | cyan verified circle | سمائي توثيق موثق دائرة | ☑️ | no |
 | 4 | `5834729405376630911` | purple blue verified badge | بنفسجي أزرق توثيق موثق شارة | ☑️ | no |
-| 5 | `6046186309104438312` | pink blue premium star | وردي أزرق بريميوم مميز نجمة نجوم | ⭐️ | no |
+| 5 | `6046186309104438312` | pink blue premium star | وردي أزرق بريميوم مميز اشتراك نجمة نجوم | ⭐️ | no |
 | 6 | `6035080507224493325` | purple OG circle | بنفسجي دائرة | 💯 | no |
 | 7 | `5906903152510112560` | purple OG circle small | بنفسجي دائرة | 💸 | no |
-| 8 | `5834549347462679823` | orange crown | برتقالي تاج | 👑 | no |
+| 8 | `5834549347462679823` | orange crown | برتقالي تاج كراون ملك | 👑 | no |
 | 9 | `5857094107540753851` | white Telegram paper plane | أبيض تليجرام تلكرام ورقة طيارة | ✈️ | no |
 | 10 | `5857240471436266815` | blue Telegram paper plane | أزرق تليجرام تلكرام ورقة طيارة | ✈️ | no |
 | 11 | `5897519808609522197` | silver star | فضي نجمة نجوم | ⭐️ | no |

@@ -68,5 +68,11 @@
 "admin": {"ar": "المشرف", "find": ["shield star admin", "crown icon", "crown"]},
 "idea": {"ar": "فكرة", "find": ["light bulb"]},
 "celebrate": {"ar": "احتفال", "find": ["party popper"]},
-"fast": {"ar": "سريع", "find": ["lightning", "rocket"]}
+"fast": {"ar": "سريع", "find": ["lightning", "rocket"]},
+"subscribe": {"ar": "اشتراك", "find": ["premium star", "bell notification", "golden bell", "yellow bell", "crown"]},
+"withdraw": {"ar": "سحب", "find": ["hand with bank cards", "banknotes", "cash", "money bag"]},
+"deposit": {"ar": "إيداع", "find": ["hand holding money bag", "download arrow", "download icon", "wallet"]},
+"rules": {"ar": "القوانين", "find": ["document file", "file document", "document", "checklist", "open book"]},
+"daily": {"ar": "المكافأة اليومية", "find": ["ONLY TODAY calendar", "calendar"]},
+"contest": {"ar": "مسابقة", "find": ["trophy", "medal number 1", "gold ticket"]}
 }

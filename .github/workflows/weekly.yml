@@ -24,7 +24,7 @@ jobs:
           import { Client } from "@modelcontextprotocol/sdk/client/index.js";
           import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
           const c = new Client({ name: "check", version: "1.0.0" });
-          await c.connect(new StreamableHTTPClientTransport(new URL("https://telegram-emoji.omerjihad230.workers.dev/mcp")));
+          await c.connect(new StreamableHTTPClientTransport(new URL("https://telegram-emoji.omerjihad230.workers.dev/mcp"), { requestInit: { headers: { "user-agent": "telegram-premium-emoji check" } } }));
           console.log((await c.listTools()).tools.map(t => t.name).join(", "));
           console.log((await c.callTool({ name: "pick_set", arguments: { buttons: ["back", "home", "pay"] } })).content[0].text.slice(0, 300));
           await c.close();'

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "telegram-premium-emoji"
-version = "1.0.0"
+version = "1.1.0"
 description = "Find Telegram premium (custom) emoji IDs by meaning, in English or Arabic. Works offline."
 readme = "README.md"
 requires-python = ">=3.9"

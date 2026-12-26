@@ -25,11 +25,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 11 | `5989901514309638787` | black percent sign | أسود بالمية نسبة علامة لافتة خصم | 💯 | yes |
 | 12 | `5989957486323440834` | black double exclamation marks | أسود مزدوج تعجب | ‼️ | yes |
 | 13 | `5990243896217574083` | black exclamation mark | أسود تعجب علامة | ❗️ | yes |
-| 14 | `5990267733286067220` | black laughing face tongue out | أسود ضحك يضحك وجه وجوه لسان | 😝 | yes |
+| 14 | `5990267733286067220` | black laughing face tongue out | أسود ضحك يضحك هههه ضحكة وجه وجوه لسان | 😝 | yes |
 | 15 | `5987569093664841953` | black heart with question mark | أسود قلب قلوب سؤال استفهام علامة | ❓ | yes |
-| 16 | `5990185656461040204` | black dollar sign | أسود دولار علامة لافتة الرصيد | 💲 | yes |
-| 17 | `5990051327063890003` | black figure holding money fan | أسود شايل فلوس مال | 💵 | yes |
-| 18 | `5990005031611407075` | black figure with white hand and money | أسود أبيض يد فلوس مال | 💵 | yes |
+| 16 | `5990185656461040204` | black dollar sign | أسود دولار رصيد علامة لافتة الرصيد | 💲 | yes |
+| 17 | `5990051327063890003` | black figure holding money fan | أسود شايل فلوس مال أرباح سحب | 💵 | yes |
+| 18 | `5990005031611407075` | black figure with white hand and money | أسود أبيض يد فلوس مال أرباح سحب | 💵 | yes |
 | 19 | `5989994624905648835` | black plus sign | أسود زائد إضافة علامة لافتة | ➕ | yes |
 | 20 | `5990103326232942988` | black minus sign | أسود ناقص علامة لافتة | ➖ | yes |
 

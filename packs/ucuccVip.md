@@ -24,7 +24,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 6 | `5289898724976240966` | orange verified badge | برتقالي توثيق موثق شارة | ⭐️ | yes |
 | 7 | `5291929991104179314` | gold eye triangle | ذهبي عين مثلث | ⭐️ | yes |
 | 8 | `5289873693906841494` | gold CWDINFO logo | ذهبي شعار شعارات | ⭐️ | yes |
-| 9 | `5291845148320214624` | gold ticket CWD | ذهبي | ⭐️ | yes |
+| 9 | `5291845148320214624` | gold ticket CWD | ذهبي تذكرة مسابقة | ⭐️ | yes |
 | 10 | `5292054476436285520` | orange label VIP | برتقالي ليبل علامة في آي بي | ⭐️ | yes |
 | 11 | `5289596393638341532` | red label SCAM | أحمر ليبل علامة نصب احتيال | ⭐️ | yes |
 | 12 | `5289776777969806231` | green label TOP in Russian | أخضر ليبل علامة الأفضل أفضل توب روسي | ⭐️ | yes |
@@ -59,8 +59,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5291909169102728531` | red exclamation mark | أحمر تعجب علامة | ⭐️ | yes |
 | 15 | `5289767629689467506` | smartphone with gold wallpaper | ذهبي | ⭐️ | yes |
 | 16 | `5289886235211344606` | two purple blue stars | بنفسجي أزرق نجوم | ⭐️ | yes |
-| 17 | `5292179202286563408` | gold hexagon crown | ذهبي سداسي تاج | ⭐️ | yes |
-| 18 | `5291745088467119634` | orange laughing flame skull | برتقالي ضحك يضحك لهب جمجمة | ⭐️ | yes |
+| 17 | `5292179202286563408` | gold hexagon crown | ذهبي سداسي تاج كراون ملك | ⭐️ | yes |
+| 18 | `5291745088467119634` | orange laughing flame skull | برتقالي ضحك يضحك هههه ضحكة لهب جمجمة | ⭐️ | yes |
 | 19 | `5292288887161366055` | gold winged star badge | ذهبي مجنح نجمة نجوم شارة توثيق | ⭐️ | yes |
 | 20 | `5289558177019341804` | colorful hexagon petals | ملون سداسي | ⭐️ | yes |
 
@@ -89,7 +89,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 17 | `5291736451287886298` | orange angel with halo | برتقالي ملاك | ⭐️ | yes |
 | 18 | `5292079679304378894` | grey ball sphere | رمادي كرة | ⭐️ | yes |
 | 19 | `5291855756889436325` | pink dice cube | وردي زار نرد مكعب | ⭐️ | yes |
-| 20 | `5291747433519262993` | green check circle | أخضر صح دائرة | ⭐️ | yes |
+| 20 | `5291747433519262993` | green check circle | أخضر صح موافق قبول تأكيد دائرة | ⭐️ | yes |
 
 ## ucuccVip, picture 4
 
@@ -186,5 +186,5 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 6 | `5292129896062002227` | chat sorting bubble with icons | دردشة محادثة فقاعة | ⭐️ | yes |
 | 7 | `5292186684119591112` | blue gears settings | أزرق إعدادات تروس اعدادات | ⭐️ | yes |
 | 8 | `5289606877653511635` | orange bitcoin coin | برتقالي بيتكوين عملة | ⭐️ | yes |
-| 9 | `5292252487313533574` | 1000 at-sign counter |  | ⭐️ | yes |
+| 9 | `5292252487313533574` | 1000 at-sign counter | عداد | ⭐️ | yes |
 | 10 | `5292280868457426548` | yellow Snapchat logo | أصفر سناب شعار شعارات | ⭐️ | yes |

@@ -26,7 +26,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5212954622091603940` | pink speech bubble with heart | وردي كلام فقاعة قلب قلوب | ❤️ | yes |
 | 9 | `5215621964286142449` | green metal plumbob gem | أخضر جوهرة | 🧬 | yes |
 | 10 | `5213256614127086482` | pixel cat orange green | بكسل قطة بزونة قطط برتقالي أخضر | 🐈 | yes |
-| 11 | `5215352343419167936` | CD disc |  | 💿 | yes |
+| 11 | `5215352343419167936` | CD disc | سيدي قرص اسطوانة | 💿 | yes |
 | 12 | `5215484976304236801` | green crystal gem | أخضر كريستال جوهرة | 💎 | yes |
 | 13 | `5215286931067251318` | red white target splash | أحمر أبيض هدف | 💟 | yes |
 | 14 | `5212936673423274058` | purple crystal flower | بنفسجي كريستال وردة زهرة | 🧬 | yes |
@@ -86,7 +86,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5215371279929976844` | red CLOSED sign | أحمر مغلق علامة لافتة | ⛔️ | yes |
 | 15 | `5213348870024605308` | neon SALE sign | نيون بيع تخفيضات عرض علامة لافتة عروض | 🛍 | yes |
 | 16 | `5213414681808480994` | pink SALE burst | وردي بيع تخفيضات عرض | 🛍 | yes |
-| 17 | `5215239948420003628` | dollar bills bundle | دولار | 💵 | yes |
+| 17 | `5215239948420003628` | dollar bills bundle | دولار رصيد | 💵 | yes |
 | 18 | `5213403875670765022` | gold bank card Mastercard | ذهبي بنك مصرف بطاقة كارت ماستر كارد | 💳 | yes |
 | 19 | `5215406837964220543` | black bank card | أسود بنك مصرف بطاقة كارت | 💳 | yes |
 | 20 | `5212962322967966165` | purple bank card | بنفسجي بنك مصرف بطاقة كارت | 💳 | yes |
@@ -97,11 +97,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5215706742645599766` | green cash money bundle | أخضر كاش نقد فلوس مال | 💲 | yes |
-| 2 | `5215696838451014017` | gold 3D dollar sign | ذهبي دولار علامة لافتة | 💲 | yes |
-| 3 | `5213170203680060059` | green 3D dollar sign | أخضر دولار علامة لافتة | 💲 | yes |
-| 4 | `5213094908608392768` | yellow money bag outline | أصفر فلوس مال كيس حقيبة شحن الرصيد | 💰 | yes |
-| 5 | `5215725958329282459` | gold pixel dollar coin | ذهبي بكسل دولار عملة | 💵 | yes |
+| 1 | `5215706742645599766` | green cash money bundle | أخضر كاش نقد سحب فلوس مال أرباح | 💲 | yes |
+| 2 | `5215696838451014017` | gold 3D dollar sign | ذهبي دولار رصيد علامة لافتة | 💲 | yes |
+| 3 | `5213170203680060059` | green 3D dollar sign | أخضر دولار رصيد علامة لافتة | 💲 | yes |
+| 4 | `5213094908608392768` | yellow money bag outline | أصفر فلوس مال أرباح سحب كيس حقيبة شحن الرصيد | 💰 | yes |
+| 5 | `5215725958329282459` | gold pixel dollar coin | ذهبي بكسل دولار رصيد عملة | 💵 | yes |
 | 6 | `5213189445133545026` | pixel WELCOME speech bubble | بكسل أهلا مرحبا كلام فقاعة | ⭕️ | yes |
 | 7 | `5213307977640979750` | yellow and green chat bubbles | أصفر أخضر دردشة محادثة | 💬 | yes |
 | 8 | `5215538577496090960` | white paper speech bubble | أبيض ورقة كلام فقاعة | 💬 | yes |
@@ -155,20 +155,20 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5213149184110112319` | red ring | أحمر خاتم حلقة | 🔴 | yes |
 | 3 | `5213406375341731253` | bright green ring | أخضر خاتم حلقة | ✅ | yes |
 | 4 | `5215642288071387368` | dark red ring | غامق أحمر خاتم حلقة | ❌ | yes |
-| 5 | `5215470137192229422` | green check mark black outline | أخضر صح علامة أسود | ✅ | yes |
-| 6 | `5213446125264055603` | pink circle check mark | وردي دائرة صح علامة | ✅ | yes |
-| 7 | `5213292515758713570` | light pink circle check mark | فاتح وردي دائرة صح علامة | ✅ | yes |
-| 8 | `5215326869968136718` | red circle check mark | أحمر دائرة صح علامة | ✅ | yes |
+| 5 | `5215470137192229422` | green check mark black outline | أخضر صح موافق قبول تأكيد علامة أسود | ✅ | yes |
+| 6 | `5213446125264055603` | pink circle check mark | وردي دائرة صح موافق قبول تأكيد علامة | ✅ | yes |
+| 7 | `5213292515758713570` | light pink circle check mark | فاتح وردي دائرة صح موافق قبول تأكيد علامة | ✅ | yes |
+| 8 | `5215326869968136718` | red circle check mark | أحمر دائرة صح موافق قبول تأكيد علامة | ✅ | yes |
 | 9 | `5215192162613866090` | purple square plus sign | بنفسجي مربع زائد إضافة علامة لافتة | ✅ | yes |
-| 10 | `5215492745900077682` | green circle white check mark | أخضر دائرة أبيض صح علامة | ✅ | yes |
+| 10 | `5215492745900077682` | green circle white check mark | أخضر دائرة أبيض صح موافق قبول تأكيد علامة | ✅ | yes |
 | 11 | `5213128847439964513` | green square | أخضر مربع | ✅ | yes |
 | 12 | `5213302802205387293` | green square | أخضر مربع | ✅ | yes |
-| 13 | `5215483816663066751` | grey square cross mark | رمادي مربع غلط علامة | ❌ | yes |
-| 14 | `5213460324425935151` | red circle cross mark | أحمر دائرة غلط علامة | ❌ | yes |
+| 13 | `5215483816663066751` | grey square cross mark | رمادي مربع غلط رفض إلغاء ممنوع علامة | ❌ | yes |
+| 14 | `5213460324425935151` | red circle cross mark | أحمر دائرة غلط رفض إلغاء ممنوع علامة | ❌ | yes |
 | 15 | `5215680783863261658` | red square | أحمر مربع | ❌ | yes |
-| 16 | `5215204871422093648` | red scratched cross mark | أحمر غلط علامة | ❌ | yes |
+| 16 | `5215204871422093648` | red scratched cross mark | أحمر غلط رفض إلغاء ممنوع علامة | ❌ | yes |
 | 17 | `5215539470849288572` | red square tilted | أحمر مربع | ❌ | yes |
-| 18 | `5212992409213872592` | red scratched cross mark | أحمر غلط علامة | ❌ | yes |
+| 18 | `5212992409213872592` | red scratched cross mark | أحمر غلط رفض إلغاء ممنوع علامة | ❌ | yes |
 | 19 | `5213415377593185638` | black STOP circle | أسود توقف قف دائرة | ⛔️ | yes |
 | 20 | `5213134259098761044` | dark striped triangle | غامق مثلث | ⚠️ | yes |
 

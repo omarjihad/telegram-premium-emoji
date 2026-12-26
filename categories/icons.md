@@ -41,7 +41,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `5305611622310519678` | dark blue cube logo icon | غامق أزرق مكعب شعار شعارات أيقونة أيقونات | 👛 | yes |
 | 2 | `5305425293744316636` | blue letter V logo icon | أزرق حرف حروف شعار شعارات أيقونة أيقونات | 👛 | yes |
-| 3 | `5305716715865287983` | blue wallet icon | أزرق محفظة أيقونة أيقونات المحفظة | 👛 | yes |
+| 3 | `5305716715865287983` | blue wallet icon | أزرق محفظة رصيد أيقونة أيقونات المحفظة | 👛 | yes |
 | 4 | `5303391304607115756` | blue rocket icon | أزرق صاروخ أيقونة أيقونات | 🚀 | yes |
 | 5 | `5321217106807663391` | black icon with gold cube | أسود أيقونة أيقونات ذهبي مكعب | 💱 | yes |
 | 6 | `5323519419731716155` | blue polygon logo icon | أزرق شعار شعارات أيقونة أيقونات | 💱 | yes |
@@ -72,13 +72,13 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5325615982247455685` | orange shrimp icon | برتقالي أيقونة أيقونات | 🦐 | yes |
 | 5 | `5305732671668790148` | green chart up arrow icon | أخضر مخطط إحصائيات فوق سهم أسهم أيقونة أيقونات الإحصائيات | 📈 | yes |
 | 6 | `5305405184707436550` | red chart down arrow icon | أحمر مخطط إحصائيات جوه أسفل سهم أسهم أيقونة أيقونات | 📉 | yes |
-| 7 | `5305345952813460799` | green check icon | أخضر صح أيقونة أيقونات تأكيد نجاح | ✅ | yes |
-| 8 | `5305651595571144932` | red cross icon | أحمر غلط أيقونة أيقونات إلغاء | ❌ | yes |
+| 7 | `5305345952813460799` | green check icon | أخضر صح موافق قبول تأكيد أيقونة أيقونات نجاح | ✅ | yes |
+| 8 | `5305651595571144932` | red cross icon | أحمر غلط رفض إلغاء ممنوع أيقونة أيقونات | ❌ | yes |
 | 9 | `5409128576186347318` | green up arrow icon | أخضر فوق سهم أسهم أيقونة أيقونات | ⬆️ | yes |
 | 10 | `5409266942852753355` | red down arrow icon | أحمر جوه أسفل سهم أسهم أيقونة أيقونات | ⬇️ | yes |
 | 11 | `5305367354635495430` | green thumbs up icon | أخضر لايك إعجاب فوق أيقونة أيقونات | 👍 | yes |
 | 12 | `5305778653588662131` | red thumbs down icon | أحمر لايك إعجاب جوه أسفل أيقونة أيقونات | 👎 | yes |
-| 13 | `5461114091537989303` | green download icon | أخضر تنزيل تحميل أيقونة أيقونات | 📥 | yes |
+| 13 | `5461114091537989303` | green download icon | أخضر تنزيل تحميل أيقونة أيقونات إيداع | 📥 | yes |
 | 14 | `5460775738309374982` | red upload icon | أحمر رفع أيقونة أيقونات | 📤 | yes |
 | 15 | `5305612154886465341` | grey anvil hammer icon | رمادي سندان مطرقة أيقونة أيقونات | 🔨 | yes |
 | 16 | `5411180428092533606` | grey auction gavel icon | رمادي مطرقة قاضي أيقونة أيقونات | 🔨 | yes |
@@ -94,7 +94,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5305331135176286109` | orange pin icon | برتقالي دبوس تثبيت أيقونة أيقونات | 📌 | yes |
-| 2 | `5411258570727517292` | orange crown icon | برتقالي تاج أيقونة أيقونات المشرف | 👑 | yes |
+| 2 | `5411258570727517292` | orange crown icon | برتقالي تاج كراون ملك أيقونة أيقونات المشرف اشتراك | 👑 | yes |
 | 3 | `5303166278385575569` | orange chat bubble icon | برتقالي دردشة محادثة فقاعة أيقونة أيقونات | 💬 | yes |
 | 4 | `5409029671679456644` | teal swap icon | تركوازي تبديل أيقونة أيقونات تحديث | 🔄 | yes |
 | 5 | `5303265904446971491` | grey clock icon | رمادي ساعة وقت أيقونة أيقونات الوقت | 🕒 | yes |
@@ -136,9 +136,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5372981066271334855` | red Tron TRX icon | أحمر ترون أيقونة أيقونات | 🔺 | yes |
 | 15 | `5370932637454084263` | purple Solana icon | بنفسجي سولانا أيقونة أيقونات | 💜 | yes |
 | 16 | `5371015538912835062` | blue ethereum icon | أزرق إيثيريوم أيقونة أيقونات | 💎 | yes |
-| 17 | `5370786166184389699` | blue USDC dollar icon | أزرق دولار أيقونة أيقونات | 💵 | yes |
+| 17 | `5370786166184389699` | blue USDC dollar icon | أزرق دولار رصيد أيقونة أيقونات | 💵 | yes |
 | 18 | `5371017853900205896` | blue Litecoin icon | أزرق لايتكوين أيقونة أيقونات | 🪙 | yes |
-| 19 | `5364263511021104021` | green dollar icon | أخضر دولار أيقونة أيقونات دفع الرصيد شحن | 💵 | yes |
+| 19 | `5364263511021104021` | green dollar icon | أخضر دولار رصيد أيقونة أيقونات دفع الرصيد شحن | 💵 | yes |
 | 20 | `5364257253253756113` | red ruble icon | أحمر روبل أيقونة أيقونات | 💰 | yes |
 
 ## GiftNews_icons, picture 6
@@ -158,7 +158,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `5375497371645946405` | green clubs card icon | أخضر أوراق لعب بطاقة كارت أيقونة أيقونات | ♣️ | yes |
 | 10 | `5375222270400699766` | red diamonds card icon | أحمر بطاقة كارت أيقونة أيقونات | ♦️ | yes |
 | 11 | `5375099241062506431` | black spades card icon | أسود سباتي بطاقة كارت أيقونة أيقونات | ♠️ | yes |
-| 12 | `5375578507873132592` | dark red hearts card icon | غامق أحمر بطاقة كارت أيقونة أيقونات | ♥️ | yes |
+| 12 | `5375578507873132592` | dark red hearts card icon | غامق أحمر قلوب قلب بطاقة كارت أيقونة أيقونات | ♥️ | yes |
 | 13 | `5377377966026171484` | grey dice one | رمادي زار نرد ألعاب | 🎲 | yes |
 | 14 | `5375461560208636972` | teal dice two | تركوازي زار نرد | 🎲 | yes |
 | 15 | `5377519785846284662` | green dice three | أخضر زار نرد | 🎲 | yes |
@@ -206,7 +206,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5442756288918346705` | P2P PRIVATE blue banner part 4 | أزرق بانر لافتة | 🇦🇹 | yes |
 | 5 | `5440402530876022438` | P2P PRIVATE blue banner part 5 | أزرق بانر لافتة | 🇨🇳 | yes |
 | 6 | `5440434171900107210` | blue whale with P2P word | أزرق حوت كلمة | 🐳 | yes |
-| 7 | `5440732603407686073` | blue laughing crying face | أزرق ضحك يضحك يبكي بكاء يبجي وجه وجوه | 😂 | yes |
+| 7 | `5440732603407686073` | blue laughing crying face | أزرق ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه | 😂 | yes |
 | 8 | `5440742825429851015` | blue heart eyes face | أزرق قلب قلوب عيون وجه وجوه | 😍 | yes |
 | 9 | `5440491660037345013` | blue cool face with glasses | أزرق كول وجه وجوه نظارة | 😎 | yes |
 | 10 | `5440653906721919894` | blue exploding head face | أزرق راس وجه وجوه | 🤯 | yes |
@@ -228,8 +228,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5440377392432436286` | blue exclamation mark | أزرق تعجب علامة | ❗️ | yes |
-| 2 | `5440547189669516347` | blue check mark | أزرق صح علامة تأكيد نجاح | ✅ | yes |
-| 3 | `5440681540541502133` | blue cross mark | أزرق غلط علامة إلغاء | ❌ | yes |
+| 2 | `5440547189669516347` | blue check mark | أزرق صح موافق قبول تأكيد علامة نجاح | ✅ | yes |
+| 3 | `5440681540541502133` | blue cross mark | أزرق غلط رفض إلغاء ممنوع علامة | ❌ | yes |
 | 4 | `5440455363268728434` | blue no-entry circle | أزرق دائرة خطأ | ⛔️ | yes |
 | 5 | `5440630065358459541` | blue bookmark | أزرق حفظ علامة | ⬜️ | yes |
 | 6 | `5440530555261179472` | blue eyes looking | أزرق عيون | 👀 | yes |
@@ -266,7 +266,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5972282179776940830` | blue line Telegram plane solid | أزرق خط تليجرام تلكرام طيارة | ✈️ | no |
-| 2 | `5972187557352443077` | blue line premium star solid | أزرق خط بريميوم مميز نجمة نجوم | ⭐️ | no |
+| 2 | `5972187557352443077` | blue line premium star solid | أزرق خط بريميوم مميز اشتراك نجمة نجوم | ⭐️ | no |
 | 3 | `5974412071238897156` | blue line gift box with star | أزرق خط هدية هدايا صندوق علبة طلب نجمة نجوم | 🎁 | no |
 | 4 | `5974104203688152439` | blue line gear settings | أزرق خط إعدادات ترس اعدادات الإعدادات | ⚙ | no |
 | 5 | `5974393057418677108` | blue line menu three lines | أزرق خط قائمة خطوط القائمة | 🍔 | no |
@@ -297,7 +297,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 3 | `5976544483846654540` | blue line speed gauge | أزرق خط سرعة | ⏲ | no |
 | 4 | `5783105032350076195` | blue line up and down arrows sort | أزرق خط فوق جوه أسفل | 📶 | no |
 | 5 | `5974534868648856687` | blue line pie chart | أزرق خط مخطط إحصائيات | 📊 | no |
-| 6 | `5974308936189218317` | blue line file document | أزرق خط ملف مستند | 📁 | no |
+| 6 | `5974308936189218317` | blue line file document | أزرق خط ملف مستند قوانين شروط القوانين | 📁 | no |
 | 7 | `5854908488878133029` | blue line HQ file | أزرق خط ملف | 📁 | no |
 | 8 | `5972261808747057065` | blue line paper clip attachment | أزرق خط ورقة | 📎 | no |
 | 9 | `5974492756494519709` | blue line chain link | أزرق خط سلسلة رابط | 🔗 | no |
@@ -325,7 +325,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5974229895906069525` | blue line question circle help | أزرق خط سؤال استفهام دائرة مساعدة الدعم | ❓ | no |
 | 5 | `5974193375799152241` | blue line exclamation circle | أزرق خط تعجب دائرة | ℹ️ | no |
 | 6 | `5974506040828366250` | blue line logout exit | أزرق خط تسجيل خروج | 🚪 | no |
-| 7 | `5974141780357025338` | blue line download arrow | أزرق خط تنزيل تحميل سهم أسهم | ⬇️ | no |
+| 7 | `5974141780357025338` | blue line download arrow | أزرق خط تنزيل تحميل سهم أسهم إيداع | ⬇️ | no |
 | 8 | `5974475701179387553` | blue line globe language | أزرق خط كرة أرضية عالم لغة | 🌐 | no |
 | 9 | `5974518878485615140` | blue line trash bin delete | أزرق خط سلة حذف زبالة | 🗑 | no |
 | 10 | `5972158252790582632` | blue line clipboard paste | أزرق خط الطلبات | 🗒 | no |
@@ -352,7 +352,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `6012499476147604376` | blue line message bubble text | أزرق خط رسالة فقاعة | 💬 | no |
 | 5 | `5976746905655316100` | blue line speaker volume | أزرق خط سماعة صوت | 🔊 | no |
 | 6 | `5974558538213625534` | blue line speaker muted | أزرق خط سماعة صوت كتم صامت | 🔇 | no |
-| 7 | `5974085198457867499` | blue line speaker off cross | أزرق خط سماعة صوت غلط | 🔈 | no |
+| 7 | `5974085198457867499` | blue line speaker off cross | أزرق خط سماعة صوت غلط رفض إلغاء ممنوع | 🔈 | no |
 | 8 | `5974130136700685521` | blue line music note | أزرق خط موسيقى | 🎵 | no |
 | 9 | `5974411134936025665` | blue line music off | أزرق خط موسيقى | 🎵 | no |
 | 10 | `5976393253753195978` | blue line music download | أزرق خط موسيقى تنزيل تحميل | 🎵 | no |
@@ -401,9 +401,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5974309640563854343` | blue line recent emoji face | أزرق خط إيموجي وجه وجوه | 🙂 | no |
-| 2 | `6008076673445007337` | blue line laughing face | أزرق خط ضحك يضحك وجه وجوه | 😄 | no |
+| 2 | `6008076673445007337` | blue line laughing face | أزرق خط ضحك يضحك هههه ضحكة وجه وجوه | 😄 | no |
 | 3 | `6008163182676282906` | blue line thinking face | أزرق خط يفكر وجه وجوه | 🤔 | no |
-| 4 | `6005909072170192607` | blue line laughing tongue face | أزرق خط ضحك يضحك لسان وجه وجوه | 😝 | no |
+| 4 | `6005909072170192607` | blue line laughing tongue face | أزرق خط ضحك يضحك هههه ضحكة لسان وجه وجوه | 😝 | no |
 | 5 | `6006005189243309628` | blue line neutral face | أزرق خط وجه وجوه | 😐 | no |
 | 6 | `6008047819854712233` | blue line sad face | أزرق خط حزين زعلان وجه وجوه | 😔 | no |
 | 7 | `6008146690001867326` | blue line worried face | أزرق خط قلق وجه وجوه | 😦 | no |
@@ -455,7 +455,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5785346021731077712` | blue line gift box | أزرق خط هدية هدايا صندوق علبة طلب | 🎁 | no |
-| 2 | `5974306956209294998` | blue line water drop | أزرق خط ماء قطرة | 💧 | no |
+| 2 | `5974306956209294998` | blue line water drop | أزرق خط ماء ماي قطرة | 💧 | no |
 | 3 | `5974350313904147369` | blue line eye view | أزرق خط عين | 👁 | no |
 | 4 | `5974453749601537448` | blue line house add | أزرق خط بيت إضافة | 🏠 | no |
 | 5 | `5974575468974705730` | blue line bank card | أزرق خط بنك مصرف بطاقة كارت دفع | 💳 | no |
@@ -465,7 +465,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `6019094922416623066` | blue line bluetooth audio | أزرق خط | 🔗 | no |
 | 10 | `5773798959206108871` | blue line key | أزرق خط مفتاح | 🔑 | no |
 | 11 | `5780371577723948313` | blue line shield warning | أزرق خط درع تحذير | ❗️ | no |
-| 12 | `6048537430036844009` | blue line shield check security | أزرق خط درع صح حماية أمان الأمان | 🛡 | no |
+| 12 | `6048537430036844009` | blue line shield check security | أزرق خط درع صح موافق قبول تأكيد حماية أمان الأمان | 🛡 | no |
 | 13 | `5972226216353074147` | blue line shield star admin | أزرق خط درع نجمة نجوم أدمن مشرف المشرف | 🛡 | no |
 | 14 | `5974054936118300076` | blue line add admin shield star | أزرق خط أدمن مشرف درع نجمة نجوم | 🛡 | no |
 | 15 | `5974572969303739894` | blue line paint palette | أزرق خط صبغ رسم | 🎨 | no |
@@ -518,8 +518,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5974585609392492550` | blue line timer gauge | أزرق خط مؤقت الوقت | ⏲ | no |
 | 9 | `5974310710010711597` | blue line growth chart | أزرق خط نمو أرباح مخطط إحصائيات | 📈 | no |
 | 10 | `5976325547888741714` | blue line QR code | أزرق خط باركود | 📷 | no |
-| 11 | `5974092143419985273` | blue line calendar | أزرق خط تقويم التقويم | 🗓 | no |
-| 12 | `6039758482524081695` | blue line search calendar | أزرق خط بحث تقويم | 🗓 | no |
+| 11 | `5974092143419985273` | blue line calendar | أزرق خط تقويم يومي موعد التقويم المكافأة اليومية | 🗓 | no |
+| 12 | `6039758482524081695` | blue line search calendar | أزرق خط بحث تقويم يومي موعد | 🗓 | no |
 | 13 | `5974236991192042347` | blue line record button | أزرق خط تسجيل زر | 📼 | no |
 | 14 | `6021868195684552067` | blue line location pin | أزرق خط موقع مكان دبوس تثبيت الموقع | 📍 | no |
 | 15 | `5972015625516617062` | blue line map | أزرق خط خريطة | 🗺 | no |

@@ -16,7 +16,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `6048852345628926519` | black figure green eyes holding money | أسود أخضر عيون شايل فلوس مال | 🤑 | yes |
+| 1 | `6048852345628926519` | black figure green eyes holding money | أسود أخضر عيون شايل فلوس مال أرباح سحب | 🤑 | yes |
 | 2 | `6048795656355585807` | black figure head green eyes | أسود راس أخضر عيون | ⭐️ | yes |
 | 3 | `6048348782188306965` | black figure green eyes hugging purple star | أسود أخضر عيون يحضن بنفسجي نجمة نجوم | ⚜️ | yes |
 | 4 | `6048745233439529891` | black figure head green eyes | أسود راس أخضر عيون | ⭐️ | yes |

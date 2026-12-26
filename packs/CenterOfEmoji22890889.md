@@ -32,7 +32,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5895654525787705071` | Apple Photos flower logo | أبل تفاحة وردة زهرة شعار شعارات | 🖼️ | yes |
 | 15 | `5895501169685433852` | Safari compass logo | شعار شعارات | 🧭 | yes |
 | 16 | `5895577117592128901` | iPhone settings gear logo | آيفون إعدادات اعدادات ترس شعار شعارات | ⚙️ | yes |
-| 17 | `5895217654599257520` | purple blue premium star | بنفسجي أزرق بريميوم مميز نجمة نجوم | ⭐️ | yes |
+| 17 | `5895217654599257520` | purple blue premium star | بنفسجي أزرق بريميوم مميز اشتراك نجمة نجوم | ⭐️ | yes |
 | 18 | `5895512031657725404` | many falling purple stars | بنفسجي نجوم | ✨ | yes |
 | 19 | `5895666298293063443` | dark star with sparkles | غامق نجمة نجوم لمعة بريق | ⭐️ | yes |
 | 20 | `5895674952652164342` | purple star with sparkles | بنفسجي نجمة نجوم لمعة بريق | ⭐️ | yes |
@@ -70,10 +70,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5895576786879647172` | grey shield check mark | رمادي درع صح علامة | 🛡 | yes |
+| 1 | `5895576786879647172` | grey shield check mark | رمادي درع صح موافق قبول تأكيد علامة | 🛡 | yes |
 | 2 | `5895685239098838464` | blue padlock with shield | أزرق قفل درع | 🔐 | yes |
 | 3 | `5895394134805450291` | white battery charging lightning | أبيض بطارية شحن برق | 🔋 | yes |
-| 4 | `5895284342556462599` | red battery empty | أحمر بطارية شحن | 🔋 | yes |
+| 4 | `5895284342556462599` | red battery empty | أحمر بطارية شحن فارغ | 🔋 | yes |
 | 5 | `5895681313498729745` | orange battery low | برتقالي بطارية شحن | 🔋 | yes |
 | 6 | `5895280133488513531` | yellow battery half | أصفر بطارية شحن | 🔋 | yes |
 | 7 | `5895396247929359598` | green battery almost full | أخضر بطارية شحن | 🔋 | yes |
@@ -87,7 +87,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 15 | `5895664374147715079` | orange circuit network | برتقالي شبكة | 🫥 | yes |
 | 16 | `5895682417305325765` | purple brain line drawing | بنفسجي دماغ خط | 🧠 | yes |
 | 17 | `5895704875689316106` | blue gears settings | أزرق إعدادات تروس اعدادات | ⚙️ | yes |
-| 18 | `5895409390529286271` | coffee cup with orange tea | قهوة كأس برتقالي شاي | ☕️ | yes |
+| 18 | `5895409390529286271` | coffee cup with orange tea | قهوة كأس كوب استكان برتقالي شاي جاي | ☕️ | yes |
 | 19 | `5895425908973506277` | light blue dot loading | فاتح أزرق نقطة تحميل انتظار | 🤔 | yes |
 | 20 | `5895682004988464287` | sky blue dot loading | سما أزرق نقطة تحميل انتظار | 🤔 | yes |
 
@@ -127,11 +127,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 1 | `5895557811714133547` | purple blue gradient verified badge | بنفسجي أزرق توثيق موثق شارة | 🧡 | yes |
 | 2 | `5895465280938709039` | sky blue star | سما أزرق نجمة نجوم | ⭐️ | yes |
 | 3 | `5895565366561606879` | sky blue star | سما أزرق نجمة نجوم | ⭐️ | yes |
-| 4 | `5895229289665662952` | purple blue check mark | بنفسجي أزرق صح علامة | ☑️ | yes |
+| 4 | `5895229289665662952` | purple blue check mark | بنفسجي أزرق صح موافق قبول تأكيد علامة | ☑️ | yes |
 | 5 | `5895627677947138311` | white blue star | أبيض أزرق نجمة نجوم | 🤍 | yes |
 | 6 | `5895362317687723000` | white red star | أبيض أحمر نجمة نجوم | 🤍 | yes |
-| 7 | `5895544351286628104` | pink blue premium star | وردي أزرق بريميوم مميز نجمة نجوم | 🤍 | yes |
-| 8 | `5895591338228846213` | large pink blue premium star | وردي أزرق بريميوم مميز نجمة نجوم | 🤍 | yes |
+| 7 | `5895544351286628104` | pink blue premium star | وردي أزرق بريميوم مميز اشتراك نجمة نجوم | 🤍 | yes |
+| 8 | `5895591338228846213` | large pink blue premium star | وردي أزرق بريميوم مميز اشتراك نجمة نجوم | 🤍 | yes |
 | 9 | `5895284252362149161` | Uzbekistan flag verified badge | أوزبكستان علم أعلام توثيق موثق شارة | ✅ | yes |
 | 10 | `5895325492638125139` | green label SOQQA | أخضر ليبل علامة | 💸 | yes |
 | 11 | `5895717395518984341` | Uzbekistan flag Apple logo | أوزبكستان علم أعلام أبل تفاحة شعار شعارات | 🍎 | yes |
@@ -161,7 +161,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5895593395518181007` | red YouTube logo | أحمر يوتيوب شعار شعارات | ▶️ | yes |
 | 9 | `5895458739703517004` | green square | أخضر مربع | ✅ | yes |
 | 10 | `5895567170447871570` | orange fleur-de-lis | برتقالي | ⚜️ | yes |
-| 11 | `5895592506459950634` | gold hexagon crown | ذهبي سداسي تاج | 👑 | yes |
+| 11 | `5895592506459950634` | gold hexagon crown | ذهبي سداسي تاج كراون ملك | 👑 | yes |
 | 12 | `5895704205674418525` | two purple blue stars | بنفسجي أزرق نجوم | 🤩 | yes |
 | 13 | `5895755491878899321` | Uzbekistan flag star | أوزبكستان علم أعلام نجمة نجوم | 🤩 | yes |
 | 14 | `5895665142946859880` | blue verified badge | أزرق توثيق موثق شارة | ✅ | yes |
@@ -193,8 +193,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `5895578414672252671` | purple star on black circle | بنفسجي نجمة نجوم أسود دائرة | ⭐️ | yes |
 | 14 | `5895347444215975839` | purple gift icon circle with star | بنفسجي هدية هدايا أيقونة أيقونات دائرة نجمة نجوم | 🎁 | yes |
 | 15 | `5895488357797990890` | purple flag with star | بنفسجي علم أعلام نجمة نجوم | ⭐️ | yes |
-| 16 | `5895671830210940904` | green check circle | أخضر صح دائرة | 😄 | yes |
-| 17 | `5895714560840568825` | red cross circle | أحمر غلط دائرة | ❌ | yes |
+| 16 | `5895671830210940904` | green check circle | أخضر صح موافق قبول تأكيد دائرة | 😄 | yes |
+| 17 | `5895714560840568825` | red cross circle | أحمر غلط رفض إلغاء ممنوع دائرة | ❌ | yes |
 | 18 | `5895638385300606573` | blue lightning circle | أزرق برق دائرة | ⚡ | yes |
 | 19 | `5895304150945633173` | blue and green circles overlapping | أزرق أخضر | 🔵 | yes |
 | 20 | `5895651600914975891` | purple sparkly star | بنفسجي نجمة نجوم | ⭐ | yes |

@@ -83,7 +83,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 11 | `5456258523635656833` | paper apostrophe | ورقة | 🔠 | yes |
 | 12 | `5442960776606264391` | paper at-sign | ورقة | 🔠 | yes |
 | 13 | `5449555539975481957` | paper hashtag blue | ورقة هاشتاك أزرق | #️⃣ | yes |
-| 14 | `5445267285713365026` | paper dollar sign green | ورقة دولار علامة لافتة أخضر | 💲 | yes |
+| 14 | `5445267285713365026` | paper dollar sign green | ورقة دولار رصيد علامة لافتة أخضر | 💲 | yes |
 | 15 | `5443032150372788276` | paper euro sign blue | ورقة يورو علامة لافتة أزرق | 💶 | yes |
 | 16 | `5456239157628117178` | paper percent sign | ورقة بالمية نسبة علامة لافتة | 🔣 | yes |
 | 17 | `5449823687668673142` | paper ampersand | ورقة و | 🔠 | yes |

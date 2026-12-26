@@ -68,7 +68,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `5339155540230545379` | Lays chips logo | شعار شعارات | 🌮 | no |
 | 2 | `5346115272740710223` | silver Mercedes logo | فضي مرسيدس شعار شعارات | 🚙 | no |
-| 3 | `5348520836678559554` | black trophy cup | أسود كأس جائزة | 🏆 | no |
+| 3 | `5348520836678559554` | black trophy cup | أسود كأس جائزة مسابقة بطولة كوب استكان | 🏆 | no |
 | 4 | `5363852718874042817` | purple Premier League lion | بنفسجي دوري أسد | ⚽️ | no |
 | 5 | `5361967236821035660` | LaLiga ball logo | كرة شعار شعارات | ⚽️ | no |
 | 6 | `5373068292762116598` | black eagle head tattoo | أسود نسر صقر راس | 🦅 | no |
@@ -76,7 +76,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5372873593304654397` | black lion head | أسود أسد راس | 🦁 | no |
 | 9 | `5373278393972302596` | black crossed swords with Arabic calligraphy | أسود سيوف عربي خط | ⚔ | no |
 | 10 | `5375205030401942345` | orange Nickelodeon logo | برتقالي شعار شعارات | 🧡 | no |
-| 11 | `5388682676431496106` | golden World Cup trophy | ذهبي كأس جائزة | 🏆 | no |
+| 11 | `5388682676431496106` | golden World Cup trophy | ذهبي كأس كوب استكان جائزة مسابقة بطولة | 🏆 | no |
 | 12 | `5416035167066139858` | red Arabic calligraphy | أحمر عربي خط | ❤️ | no |
 | 13 | `5420558807010912272` | Arsenal football club badge | كرة قدم نادي نوادي أندية شارة توثيق | ⚽️ | no |
 | 14 | `5422746839445152215` | Napoli football club badge | كرة قدم نادي نوادي أندية شارة توثيق | 💙 | no |

@@ -17,7 +17,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5972282179776940830` | blue line Telegram plane solid | أزرق خط تليجرام تلكرام طيارة | ✈️ | no |
-| 2 | `5972187557352443077` | blue line premium star solid | أزرق خط بريميوم مميز نجمة نجوم | ⭐️ | no |
+| 2 | `5972187557352443077` | blue line premium star solid | أزرق خط بريميوم مميز اشتراك نجمة نجوم | ⭐️ | no |
 | 3 | `5974412071238897156` | blue line gift box with star | أزرق خط هدية هدايا صندوق علبة طلب نجمة نجوم | 🎁 | no |
 | 4 | `5974104203688152439` | blue line gear settings | أزرق خط إعدادات ترس اعدادات الإعدادات | ⚙ | no |
 | 5 | `5974393057418677108` | blue line menu three lines | أزرق خط قائمة خطوط القائمة | 🍔 | no |
@@ -48,7 +48,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 3 | `5976544483846654540` | blue line speed gauge | أزرق خط سرعة | ⏲ | no |
 | 4 | `5783105032350076195` | blue line up and down arrows sort | أزرق خط فوق جوه أسفل | 📶 | no |
 | 5 | `5974534868648856687` | blue line pie chart | أزرق خط مخطط إحصائيات | 📊 | no |
-| 6 | `5974308936189218317` | blue line file document | أزرق خط ملف مستند | 📁 | no |
+| 6 | `5974308936189218317` | blue line file document | أزرق خط ملف مستند قوانين شروط القوانين | 📁 | no |
 | 7 | `5854908488878133029` | blue line HQ file | أزرق خط ملف | 📁 | no |
 | 8 | `5972261808747057065` | blue line paper clip attachment | أزرق خط ورقة | 📎 | no |
 | 9 | `5974492756494519709` | blue line chain link | أزرق خط سلسلة رابط | 🔗 | no |
@@ -76,7 +76,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5974229895906069525` | blue line question circle help | أزرق خط سؤال استفهام دائرة مساعدة الدعم | ❓ | no |
 | 5 | `5974193375799152241` | blue line exclamation circle | أزرق خط تعجب دائرة | ℹ️ | no |
 | 6 | `5974506040828366250` | blue line logout exit | أزرق خط تسجيل خروج | 🚪 | no |
-| 7 | `5974141780357025338` | blue line download arrow | أزرق خط تنزيل تحميل سهم أسهم | ⬇️ | no |
+| 7 | `5974141780357025338` | blue line download arrow | أزرق خط تنزيل تحميل سهم أسهم إيداع | ⬇️ | no |
 | 8 | `5974475701179387553` | blue line globe language | أزرق خط كرة أرضية عالم لغة | 🌐 | no |
 | 9 | `5974518878485615140` | blue line trash bin delete | أزرق خط سلة حذف زبالة | 🗑 | no |
 | 10 | `5972158252790582632` | blue line clipboard paste | أزرق خط الطلبات | 🗒 | no |
@@ -103,7 +103,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `6012499476147604376` | blue line message bubble text | أزرق خط رسالة فقاعة | 💬 | no |
 | 5 | `5976746905655316100` | blue line speaker volume | أزرق خط سماعة صوت | 🔊 | no |
 | 6 | `5974558538213625534` | blue line speaker muted | أزرق خط سماعة صوت كتم صامت | 🔇 | no |
-| 7 | `5974085198457867499` | blue line speaker off cross | أزرق خط سماعة صوت غلط | 🔈 | no |
+| 7 | `5974085198457867499` | blue line speaker off cross | أزرق خط سماعة صوت غلط رفض إلغاء ممنوع | 🔈 | no |
 | 8 | `5974130136700685521` | blue line music note | أزرق خط موسيقى | 🎵 | no |
 | 9 | `5974411134936025665` | blue line music off | أزرق خط موسيقى | 🎵 | no |
 | 10 | `5976393253753195978` | blue line music download | أزرق خط موسيقى تنزيل تحميل | 🎵 | no |
@@ -152,9 +152,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5974309640563854343` | blue line recent emoji face | أزرق خط إيموجي وجه وجوه | 🙂 | no |
-| 2 | `6008076673445007337` | blue line laughing face | أزرق خط ضحك يضحك وجه وجوه | 😄 | no |
+| 2 | `6008076673445007337` | blue line laughing face | أزرق خط ضحك يضحك هههه ضحكة وجه وجوه | 😄 | no |
 | 3 | `6008163182676282906` | blue line thinking face | أزرق خط يفكر وجه وجوه | 🤔 | no |
-| 4 | `6005909072170192607` | blue line laughing tongue face | أزرق خط ضحك يضحك لسان وجه وجوه | 😝 | no |
+| 4 | `6005909072170192607` | blue line laughing tongue face | أزرق خط ضحك يضحك هههه ضحكة لسان وجه وجوه | 😝 | no |
 | 5 | `6006005189243309628` | blue line neutral face | أزرق خط وجه وجوه | 😐 | no |
 | 6 | `6008047819854712233` | blue line sad face | أزرق خط حزين زعلان وجه وجوه | 😔 | no |
 | 7 | `6008146690001867326` | blue line worried face | أزرق خط قلق وجه وجوه | 😦 | no |
@@ -206,7 +206,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5785346021731077712` | blue line gift box | أزرق خط هدية هدايا صندوق علبة طلب | 🎁 | no |
-| 2 | `5974306956209294998` | blue line water drop | أزرق خط ماء قطرة | 💧 | no |
+| 2 | `5974306956209294998` | blue line water drop | أزرق خط ماء ماي قطرة | 💧 | no |
 | 3 | `5974350313904147369` | blue line eye view | أزرق خط عين | 👁 | no |
 | 4 | `5974453749601537448` | blue line house add | أزرق خط بيت إضافة | 🏠 | no |
 | 5 | `5974575468974705730` | blue line bank card | أزرق خط بنك مصرف بطاقة كارت دفع | 💳 | no |
@@ -216,7 +216,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `6019094922416623066` | blue line bluetooth audio | أزرق خط | 🔗 | no |
 | 10 | `5773798959206108871` | blue line key | أزرق خط مفتاح | 🔑 | no |
 | 11 | `5780371577723948313` | blue line shield warning | أزرق خط درع تحذير | ❗️ | no |
-| 12 | `6048537430036844009` | blue line shield check security | أزرق خط درع صح حماية أمان الأمان | 🛡 | no |
+| 12 | `6048537430036844009` | blue line shield check security | أزرق خط درع صح موافق قبول تأكيد حماية أمان الأمان | 🛡 | no |
 | 13 | `5972226216353074147` | blue line shield star admin | أزرق خط درع نجمة نجوم أدمن مشرف المشرف | 🛡 | no |
 | 14 | `5974054936118300076` | blue line add admin shield star | أزرق خط أدمن مشرف درع نجمة نجوم | 🛡 | no |
 | 15 | `5974572969303739894` | blue line paint palette | أزرق خط صبغ رسم | 🎨 | no |
@@ -269,8 +269,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5974585609392492550` | blue line timer gauge | أزرق خط مؤقت الوقت | ⏲ | no |
 | 9 | `5974310710010711597` | blue line growth chart | أزرق خط نمو أرباح مخطط إحصائيات | 📈 | no |
 | 10 | `5976325547888741714` | blue line QR code | أزرق خط باركود | 📷 | no |
-| 11 | `5974092143419985273` | blue line calendar | أزرق خط تقويم التقويم | 🗓 | no |
-| 12 | `6039758482524081695` | blue line search calendar | أزرق خط بحث تقويم | 🗓 | no |
+| 11 | `5974092143419985273` | blue line calendar | أزرق خط تقويم يومي موعد التقويم المكافأة اليومية | 🗓 | no |
+| 12 | `6039758482524081695` | blue line search calendar | أزرق خط بحث تقويم يومي موعد | 🗓 | no |
 | 13 | `5974236991192042347` | blue line record button | أزرق خط تسجيل زر | 📼 | no |
 | 14 | `6021868195684552067` | blue line location pin | أزرق خط موقع مكان دبوس تثبيت الموقع | 📍 | no |
 | 15 | `5972015625516617062` | blue line map | أزرق خط خريطة | 🗺 | no |

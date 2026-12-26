@@ -44,9 +44,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `6010218921527876367` | two open doors | مفتوح | ☠️ | yes |
-| 2 | `6012498681578658243` | toy claw machine |  | 🧸 | yes |
+| 2 | `6012498681578658243` | toy claw machine | لعبة مخلب ماكنة آلة | 🧸 | yes |
 | 3 | `6012605591904590630` | brown frog with popcorn and 3D glasses | بني ضفدع ضفادع فشار نظارة | 🍿 | yes |
-| 4 | `6010518216323899149` | slot machine |  | 🎰 | yes |
+| 4 | `6010518216323899149` | slot machine | قمار حظ عجلة الحظ ماكنة آلة | 🎰 | yes |
 | 5 | `6012376146161703364` | black white astronaut flying | أسود أبيض رائد فضاء يطير | 🚀 | yes |
 | 6 | `6025991935519365511` | beige frog smoking HAHA CLASSIC | بيج ضفدع ضفادع يدخن تدخين كلاسيك | 🚬 | yes |
 | 7 | `6026363196787399476` | frozen light blue frog | فاتح أزرق ضفدع ضفادع | ❄️ | yes |
@@ -74,13 +74,13 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `6037114792714444258` | blue frog standing | أزرق ضفدع ضفادع واقف | 😐 | yes |
 | 3 | `6037288206313987147` | blue frog jumping through portals | أزرق ضفدع ضفادع | 🫠 | yes |
 | 4 | `5766987244153871994` | blue frog playing gamepad | أزرق ضفدع ضفادع يلعب | ☺️ | yes |
-| 5 | `5764964915852876957` | black empty square | أسود مربع | 😉 | yes |
+| 5 | `5764964915852876957` | black empty square | أسود فارغ مربع | 😉 | yes |
 | 6 | `5800660170006600265` | blue frog on flamingo float | أزرق ضفدع ضفادع فلامنكو | 😌 | yes |
 | 7 | `5798731570776906093` | blue frog dining with wine | أزرق ضفدع ضفادع | 😘 | yes |
 | 8 | `5798861029681142317` | blue frog with top hat and card | أزرق ضفدع ضفادع الأفضل أفضل توب قبعة بطاقة كارت | 👋 | yes |
 | 9 | `5798580289143840722` | blue frog solving math | أزرق ضفدع ضفادع | 🤔 | yes |
 | 10 | `5902264596420368702` | two blue frogs side by side | أزرق | 😭 | yes |
-| 11 | `5904512599482965157` | hands counting green money | يد أيادي أخضر فلوس مال | 😎 | yes |
+| 11 | `5904512599482965157` | hands counting green money | يد أيادي أخضر فلوس مال أرباح سحب | 😎 | yes |
 | 12 | `5904495329419468784` | blue frog with no-entry sign | أزرق ضفدع ضفادع علامة لافتة | 👎 | yes |
 | 13 | `5904662837438979265` | blue frog arms crossed | أزرق ضفدع ضفادع | 😈 | yes |
 | 14 | `5902523720387272528` | knife in blue pocket | سكين أزرق | 😉 | yes |
@@ -88,5 +88,5 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 16 | `5965209201864089349` | shirtless cartoon man looking | كرتون رجل | 👩‍🍳 | yes |
 | 17 | `5963032783021415756` | cartoon man holding cannon | كرتون رجل شايل | ▶️ | yes |
 | 18 | `5965458447406211428` | cartoon man in circle with four arms | كرتون رجل دائرة | 👨‍🦰 | yes |
-| 19 | `5963144306142224370` | cartoon man with trophy on podium | كرتون رجل كأس جائزة | 💋 | yes |
+| 19 | `5963144306142224370` | cartoon man with trophy on podium | كرتون رجل كأس جائزة مسابقة بطولة | 💋 | yes |
 | 20 | `6003527212156853628` | gold demon mask | ذهبي شيطان قناع | 🎭 | yes |

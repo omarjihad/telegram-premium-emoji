@@ -18,7 +18,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 |--|--|--|--|--|--|
 | 1 | `5368696054709493806` | gold CWDINFO logo | ذهبي شعار شعارات | ℹ️ | yes |
 | 2 | `5368580099182435492` | gold eye triangle | ذهبي عين مثلث | 👁 | yes |
-| 3 | `5382327529287720847` | gold ticket CWD | ذهبي | 🎟 | yes |
+| 3 | `5382327529287720847` | gold ticket CWD | ذهبي تذكرة مسابقة | 🎟 | yes |
 | 4 | `5370705803051279512` | gold astronaut circle | ذهبي رائد فضاء دائرة | 🐹 | yes |
 | 5 | `5373321201911340818` | gold planet circle | ذهبي كوكب دائرة | 🐱 | yes |
 | 6 | `5373341542876454985` | gold solar system circle | ذهبي دائرة | 🐺 | yes |
@@ -84,7 +84,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 12 | `5300927148725381422` | yellow square | أصفر مربع | 🟨 | yes |
 | 13 | `5253980970041747038` | green flower with red petal | أخضر وردة زهرة أحمر | 🌼 | yes |
 | 14 | `5255791904347399617` | red flower | أحمر وردة زهرة | 🌼 | yes |
-| 15 | `5253730521908782832` | green flower with red cross | أخضر وردة زهرة أحمر غلط | 🌼 | yes |
+| 15 | `5253730521908782832` | green flower with red cross | أخضر وردة زهرة أحمر غلط رفض إلغاء ممنوع | 🌼 | yes |
 | 16 | `5253593151674786604` | green flower with eye | أخضر وردة زهرة عين | 🌼 | yes |
 | 17 | `5316641691032104151` | grey gears and wings emblem | رمادي إعدادات تروس أجنحة شعار | ⚔️ | yes |
 | 18 | `5321502644823403620` | red round gear emblem | أحمر إعدادات ترس شعار | ▪️ | yes |
@@ -135,7 +135,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `5373280361067322980` | white ball | أبيض كرة | ⏺ | yes |
 | 10 | `5368762553688138206` | red exclamation mark | أحمر تعجب علامة | ❗️ | yes |
 | 11 | `5366326448237848138` | small dark ring | غامق خاتم حلقة | ⭕️ | yes |
-| 12 | `5372978828593340819` | colorful pie wheel | ملون | 🏵 | yes |
+| 12 | `5372978828593340819` | colorful pie wheel | ملون عجلة | 🏵 | yes |
 | 13 | `5379729370426384592` | yellow loading ring | أصفر تحميل انتظار خاتم حلقة | 💫 | yes |
 | 14 | `5382178536872223059` | blue loading dots | أزرق تحميل انتظار نقاط | 💫 | yes |
 | 15 | `5379894627883032944` | yellow right arrow | أصفر يمين سهم أسهم | ➡️ | yes |

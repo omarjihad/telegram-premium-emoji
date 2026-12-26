@@ -13,7 +13,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5372930329822659547` | black horned cat white eyes | أسود بقرون قطة بزونة قطط أبيض عيون | 😽 | yes |
-| 2 | `5373119995578448351` | black horned cat with pink hearts | أسود بقرون قطة بزونة قطط وردي | 😽 | yes |
+| 2 | `5373119995578448351` | black horned cat with pink hearts | أسود بقرون قطة بزونة قطط وردي قلوب قلب | 😽 | yes |
 | 3 | `5373223229412376813` | black horned cat blue eyes | أسود بقرون قطة بزونة قطط أزرق عيون | 😽 | yes |
 | 4 | `5373137055188551739` | black horned cat red flames | أسود بقرون قطة بزونة قطط أحمر لهب | 😽 | yes |
 | 5 | `5375412988423470297` | black horned cat white flames | أسود بقرون قطة بزونة قطط أبيض لهب | 😽 | yes |
@@ -35,7 +35,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `6048852345628926519` | black figure green eyes holding money | أسود أخضر عيون شايل فلوس مال | 🤑 | yes |
+| 1 | `6048852345628926519` | black figure green eyes holding money | أسود أخضر عيون شايل فلوس مال أرباح سحب | 🤑 | yes |
 | 2 | `6048795656355585807` | black figure head green eyes | أسود راس أخضر عيون | ⭐️ | yes |
 | 3 | `6048348782188306965` | black figure green eyes hugging purple star | أسود أخضر عيون يحضن بنفسجي نجمة نجوم | ⚜️ | yes |
 | 4 | `6048745233439529891` | black figure head green eyes | أسود راس أخضر عيون | ⭐️ | yes |

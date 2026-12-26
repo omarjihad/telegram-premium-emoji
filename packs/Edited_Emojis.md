@@ -17,20 +17,20 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `6003609082823448890` | crazy party face with stars and hat | مجنون حفلة وجه وجوه نجوم قبعة | ▪️ | yes |
-| 2 | `5872904208574845128` | laughing face pointing finger | ضحك يضحك وجه وجوه يأشر إصبع | 😂 | yes |
-| 3 | `5841545015964209734` | laughing crying face pointing | ضحك يضحك يبكي بكاء يبجي وجه وجوه يأشر | 😂 | yes |
-| 4 | `5872697861166075790` | laughing face winking pointing | ضحك يضحك وجه وجوه يغمز يأشر | 🤣 | yes |
+| 2 | `5872904208574845128` | laughing face pointing finger | ضحك يضحك هههه ضحكة وجه وجوه يأشر إصبع | 😂 | yes |
+| 3 | `5841545015964209734` | laughing crying face pointing | ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه يأشر | 😂 | yes |
+| 4 | `5872697861166075790` | laughing face winking pointing | ضحك يضحك هههه ضحكة وجه وجوه يغمز غمزة يأشر | 🤣 | yes |
 | 5 | `5920346765218814257` | neutral face with gun | وجه وجوه مسدس سلاح | 😐 | yes |
-| 6 | `5920456553172833628` | laughing crying face with gun | ضحك يضحك يبكي بكاء يبجي وجه وجوه مسدس سلاح | 😂 | yes |
+| 6 | `5920456553172833628` | laughing crying face with gun | ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه مسدس سلاح | 😂 | yes |
 | 7 | `5920248655280871170` | angry face with gun | عصبي غضبان زعلان وجه وجوه مسدس سلاح | 🤬 | yes |
 | 8 | `5920136449260262194` | smirking face with gun | ابتسامة خبيثة وجه وجوه مسدس سلاح | 🥴 | yes |
 | 9 | `5920437801345619401` | smiling face with gun | مبتسم يبتسم وجه وجوه مسدس سلاح | 🙂 | yes |
-| 10 | `5872876007819580320` | laughing cat face pointing | ضحك يضحك قطة بزونة قطط وجه وجوه يأشر | 😹 | yes |
-| 11 | `5944771806144501555` | laughing face hand on forehead | ضحك يضحك وجه وجوه يد | 😭 | yes |
+| 10 | `5872876007819580320` | laughing cat face pointing | ضحك يضحك هههه ضحكة قطة بزونة قطط وجه وجوه يأشر | 😹 | yes |
+| 11 | `5944771806144501555` | laughing face hand on forehead | ضحك يضحك هههه ضحكة وجه وجوه يد | 😭 | yes |
 | 12 | `5922584928511333157` | teacher face with glasses and board | وجه وجوه نظارة لوحة | 😐 | yes |
 | 13 | `5825869240032302120` | shy face hands on mouth | خجول وجه وجوه يد أيادي حلك فم | 😊 | yes |
-| 14 | `5920537225543553922` | heart eyes face with flower crown | قلب قلوب عيون وجه وجوه وردة زهرة تاج المشرف | 😍 | yes |
-| 15 | `5922677661150221332` | happy face with hearts crown and finger heart | فرحان سعيد وجه وجوه تاج إصبع قلب قلوب | 😊 | yes |
+| 14 | `5920537225543553922` | heart eyes face with flower crown | قلب قلوب عيون وجه وجوه وردة زهرة تاج كراون ملك المشرف | 😍 | yes |
+| 15 | `5922677661150221332` | happy face with hearts crown and finger heart | فرحان سعيد وجه وجوه قلوب قلب تاج كراون ملك إصبع | 😊 | yes |
 | 17 | `5828184794340528714` | sad face stop hand with broken heart | حزين زعلان وجه وجوه توقف قف يد مكسور قلب قلوب | ✋ | yes |
 | 18 | `5902194554093705005` | melting pleading face | يترجى وجه وجوه | 🥺 | yes |
 | 19 | `5830155849321944665` | pleading cat face | يترجى قطة بزونة قطط وجه وجوه | 🥺 | yes |
@@ -42,26 +42,26 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `6028257633847218854` | two fists bump |  | 🤚 | yes |
+| 1 | `6028257633847218854` | two fists bump | قبضات ضربة تحية | 🤚 | yes |
 | 2 | `5830144278680048124` | kissing face peace sign | بوسة وجه وجوه سلام علامة لافتة | 😙 | yes |
-| 3 | `5902435866831229544` | chef kiss face | بوسة وجه وجوه | 😙 | yes |
+| 3 | `5902435866831229544` | chef kiss face | بوسة بوسه وجه وجوه | 😙 | yes |
 | 4 | `5953778318204474462` | long nose shushing face | خشم وجه وجوه | 🤫 | yes |
 | 5 | `5825466161646539112` | smirking face | ابتسامة خبيثة وجه وجوه | 😼 | yes |
 | 6 | `5800914109947974970` | grey skull | رمادي جمجمة | 💀 | yes |
 | 7 | `6012439071727555443` | zipper mouth face wide eyes | حلك فم وجه وجوه عيون | 😳 | yes |
 | 8 | `6019402326110900948` | confused worried face | قلق وجه وجوه | 🤨 | yes |
-| 9 | `5953876097429934510` | shocked blushing face | مصدوم خجلان وجه وجوه | 😳 | yes |
+| 9 | `5953876097429934510` | shocked blushing face | مصدوم صدمة خجلان وجه وجوه | 😳 | yes |
 | 10 | `5958806041280910384` | confused face with question marks | وجه وجوه سؤال استفهام | 😐 | yes |
 | 11 | `5837103989715375061` | hungry face with fork and knife | وجه وجوه سكين | 🍽 | yes |
 | 12 | `5810152846594675873` | stone head with fake nose glasses | راس مزيف خشم نظارة | 🗿 | yes |
 | 13 | `5805445970460152583` | golden yellow heart with sparkles | ذهبي أصفر قلب قلوب لمعة بريق | ❤️ | yes |
 | 14 | `5859580369619129541` | broken heart black and red | مكسور قلب قلوب أسود أحمر | 🖤 | yes |
 | 15 | `5861754838546649775` | broken black heart | مكسور أسود قلب قلوب | 💔 | yes |
-| 16 | `5922624760038036666` | many laughing emoji faces | ضحك يضحك إيموجي | 😂 | yes |
+| 16 | `5922624760038036666` | many laughing emoji faces | ضحك يضحك هههه ضحكة إيموجي | 😂 | yes |
 | 17 | `5884315391219471218` | middle finger hand yellow (not for general use) | إصبع يد أصفر | 🖕 | yes |
 | 18 | `5902063158159217691` | black top hat gold band | أسود الأفضل أفضل توب قبعة ذهبي | 🎩 | yes |
 | 19 | `6014912861220901895` | smirking raised eyebrow face | ابتسامة خبيثة وجه وجوه | 😏 | yes |
-| 20 | `5845832497132213372` | hand holding purple eggplant (not for general use) | يد شايل بنفسجي | 🍆 | yes |
+| 20 | `5845832497132213372` | hand holding purple eggplant (not for general use) | يد شايل بنفسجي باذنجان | 🍆 | yes |
 
 ## Edited_Emojis, picture 3
 
@@ -69,10 +69,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5920267493007431392` | peach with eggplant (not for general use) |  | 🍑 | yes |
+| 1 | `5920267493007431392` | peach with eggplant (not for general use) | خوخ باذنجان | 🍑 | yes |
 | 2 | `5857217592145484756` | face with big tongue | وجه وجوه لسان | 😝 | yes |
-| 3 | `5922439891760714278` | laughing crying puffed cheeks face | ضحك يضحك يبكي بكاء يبجي وجه وجوه | 😂 | yes |
-| 4 | `5922641759518593935` | crying laughing face covering mouth | يبكي بكاء يبجي ضحك يضحك وجه وجوه حلك فم | 😭 | yes |
+| 3 | `5922439891760714278` | laughing crying puffed cheeks face | ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه | 😂 | yes |
+| 4 | `5922641759518593935` | crying laughing face covering mouth | يبكي بكاء يبجي ضحك يضحك هههه ضحكة وجه وجوه حلك فم | 😭 | yes |
 | 5 | `5922435845901521987` | yellow goggles face tongue out | أصفر وجه وجوه لسان | 😛 | yes |
 | 6 | `5922526774654145903` | neutral face pointing gun left | وجه وجوه يأشر مسدس سلاح يسار | 😐 | yes |
 | 7 | `5974412775613535850` | crying scream face big eyes | يبكي بكاء يبجي وجه وجوه عيون | 🥹 | yes |

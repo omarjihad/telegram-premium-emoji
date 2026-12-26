@@ -66,7 +66,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5397986086695744321` | gold balloon dollar sign | ذهبي بالون نفاخة دولار علامة لافتة | 💲 | yes |
+| 1 | `5397986086695744321` | gold balloon dollar sign | ذهبي بالون نفاخة دولار رصيد علامة لافتة | 💲 | yes |
 | 2 | `5190517511073836752` | gold balloon euro sign | ذهبي بالون نفاخة يورو علامة لافتة | 💶 | yes |
 | 3 | `5190953888341046662` | gold balloon ruble sign | ذهبي بالون نفاخة روبل علامة لافتة | 💸 | yes |
 | 4 | `5397593333411361633` | gold balloon percent sign | ذهبي بالون نفاخة بالمية نسبة علامة لافتة | 🔣 | yes |
@@ -80,7 +80,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 12 | `5397841719960022238` | gold balloon multiply sign | ذهبي بالون نفاخة علامة لافتة | ✖️ | yes |
 | 13 | `5188530732217152631` | gold balloon double left arrow | ذهبي بالون نفاخة مزدوج يسار سهم أسهم | 🔣 | yes |
 | 14 | `5190696572555374133` | gold balloon double right arrow | ذهبي بالون نفاخة مزدوج يمين سهم أسهم | 🔣 | yes |
-| 15 | `5190782321577441092` | gold balloon check mark | ذهبي بالون نفاخة صح علامة | ✔️ | yes |
+| 15 | `5190782321577441092` | gold balloon check mark | ذهبي بالون نفاخة صح موافق قبول تأكيد علامة | ✔️ | yes |
 | 16 | `5190687346965621183` | gold balloon lightning | ذهبي بالون نفاخة برق | ⚡️ | yes |
 | 17 | `5190576425140235663` | gold balloon star | ذهبي بالون نفاخة نجمة نجوم | ⭐️ | yes |
 | 18 | `5190470073160053985` | gold balloon sun | ذهبي بالون نفاخة شمس | ☀️ | yes |
@@ -160,7 +160,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 11 | `5456258523635656833` | paper apostrophe | ورقة | 🔠 | yes |
 | 12 | `5442960776606264391` | paper at-sign | ورقة | 🔠 | yes |
 | 13 | `5449555539975481957` | paper hashtag blue | ورقة هاشتاك أزرق | #️⃣ | yes |
-| 14 | `5445267285713365026` | paper dollar sign green | ورقة دولار علامة لافتة أخضر | 💲 | yes |
+| 14 | `5445267285713365026` | paper dollar sign green | ورقة دولار رصيد علامة لافتة أخضر | 💲 | yes |
 | 15 | `5443032150372788276` | paper euro sign blue | ورقة يورو علامة لافتة أزرق | 💶 | yes |
 | 16 | `5456239157628117178` | paper percent sign | ورقة بالمية نسبة علامة لافتة | 🔣 | yes |
 | 17 | `5449823687668673142` | paper ampersand | ورقة و | 🔠 | yes |

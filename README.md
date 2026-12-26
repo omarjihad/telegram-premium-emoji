@@ -24,6 +24,8 @@ On a button:
 {"text": "Open", "callback_data": "open", "icon_custom_emoji_id": "5456140674028019486"}
 ```
 
+The gallery writes this code for you: tap Select, mark the emoji you want, then open [My buttons](https://omarjihad.github.io/telegram-premium-emoji/#my). You name each button, choose its color, see how it looks in Telegram and copy the code for aiogram, python-telegram-bot, pyTelegramBotAPI, grammY, Telegraf or plain JSON.
+
 Complete bots to copy: [aiogram](examples/aiogram_bot.py), [python-telegram-bot](examples/ptb_bot.py), [pyTelegramBotAPI](examples/telebot_bot.py), [grammY](examples/grammy_bot.mjs), [Telegraf](examples/telegraf_bot.mjs).
 
 ### Where Telegram allows it
@@ -69,7 +71,7 @@ https://telegram-emoji.omerjihad230.workers.dev/set?roles=back,home,pay,settings
 https://telegram-emoji.omerjihad230.workers.dev/packs
 ```
 
-Answers are JSON. The full description is in [openapi.json](https://telegram-emoji.omerjihad230.workers.dev/openapi.json) and the code is in [worker/](worker). The service is free and has a daily limit, so save the IDs in your bot and do not call it for every message.
+Answers are JSON. The full description is in [openapi.json](https://telegram-emoji.omerjihad230.workers.dev/openapi.json) and the code is in [worker/](worker). The service is free and has a daily limit, so save the IDs in your bot and do not call it for every message. [Usage counts](https://telegram-emoji.omerjihad230.workers.dev/stats) are public: they hold the number of requests for each day and nothing about who sent them.
 
 ## Use it in code
 
@@ -126,7 +128,7 @@ Both work without internet. From a terminal: `python -m telegram_premium_emoji s
 |--|--|
 | [emojis.json](emojis.json) | All packs and emoji. The main file, all others are built from it |
 | [emojis.jsonl](emojis.jsonl), [emojis.csv](emojis.csv) | The same list, one emoji per line |
-| [roles.md](roles.md), [roles.json](roles.json) | IDs for 70 common bot buttons |
+| [roles.md](roles.md), [roles.json](roles.json) | IDs for 76 common bot buttons |
 | [keywords.md](keywords.md) | 1790 words with their IDs |
 | [packs/](packs), [categories/](categories) | Pages with numbered pictures |
 | [llms.txt](llms.txt) | Guide for AI assistants |

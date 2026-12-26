@@ -33,8 +33,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 15 | `5393387825989197435` | green toggle switch on | أخضر تفعيل زر | 🤔 | yes |
 | 16 | `5393504919682591412` | Real Madrid football club badge | ريال مدريد كرة قدم نادي نوادي أندية شارة توثيق | ⚽️ | yes |
 | 17 | `5395829837019519205` | FC Barcelona football club badge | برشلونة كرة قدم نادي نوادي أندية شارة توثيق | ⚽️ | yes |
-| 18 | `5393161494097599216` | gold hexagon crown | ذهبي سداسي تاج | ⭐️ | yes |
-| 19 | `5393182182955065575` | orange laughing flame skull | برتقالي ضحك يضحك لهب جمجمة | ⭐️ | yes |
+| 18 | `5393161494097599216` | gold hexagon crown | ذهبي سداسي تاج كراون ملك | ⭐️ | yes |
+| 19 | `5393182182955065575` | orange laughing flame skull | برتقالي ضحك يضحك هههه ضحكة لهب جمجمة | ⭐️ | yes |
 | 20 | `5393100230684091535` | Iraq flag | العراق عراق علم أعلام | ⭐️ | yes |
 
 ## AlaaFadel, picture 2
@@ -60,9 +60,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 15 | `5395674131570138169` | galaxy frog hugging white heart | مجرة ضفدع ضفادع يحضن أبيض قلب قلوب | 🐸 | yes |
 | 16 | `5393589324379889731` | teal USDT label | تركوازي تيثر ليبل علامة | 🤩 | yes |
 | 17 | `5393355570784803187` | orange label VIP | برتقالي ليبل علامة في آي بي | 👑 | yes |
-| 18 | `5393377058506189500` | gold VIP sign with crown | ذهبي في آي بي علامة لافتة تاج | 👑 | yes |
-| 19 | `5393612160721004137` | gold BOSS sign with crown | ذهبي بوس مدير علامة لافتة تاج | 👑 | yes |
-| 20 | `5393230552876750097` | golden trophy cup with star | ذهبي كأس جائزة نجمة نجوم الأفضل | 🏆 | yes |
+| 18 | `5393377058506189500` | gold VIP sign with crown | ذهبي في آي بي علامة لافتة تاج كراون ملك | 👑 | yes |
+| 19 | `5393612160721004137` | gold BOSS sign with crown | ذهبي بوس مدير علامة لافتة تاج كراون ملك | 👑 | yes |
+| 20 | `5393230552876750097` | golden trophy cup with star | ذهبي كأس جائزة مسابقة بطولة كوب استكان نجمة نجوم الأفضل | 🏆 | yes |
 
 ## AlaaFadel, picture 3
 
@@ -77,8 +77,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 5 | `5395811712257530607` | man with black cap smirking | رجل أسود ابتسامة خبيثة | 😈 | yes |
 | 6 | `5393387856053969279` | green hair boy sleeping bubble | أخضر شعر ولد نايم نوم فقاعة | 😪 | yes |
 | 7 | `5393612981059759816` | grinning straw hat boy | يضحك قبعة ولد | 😁 | yes |
-| 8 | `5393499426419416937` | orange hair girl holding money | برتقالي شعر بنت شايل فلوس مال | 😉 | yes |
-| 9 | `5393083252678370843` | orange hair girl with money eyes | برتقالي شعر بنت فلوس مال عيون | 😍 | yes |
+| 8 | `5393499426419416937` | orange hair girl holding money | برتقالي شعر بنت شايل فلوس مال أرباح سحب | 😉 | yes |
+| 9 | `5393083252678370843` | orange hair girl with money eyes | برتقالي شعر بنت فلوس مال أرباح سحب عيون | 😍 | yes |
 | 10 | `5393225824117757586` | yellow hair boy in love | أصفر شعر ولد حب | 😍 | yes |
 | 11 | `5393416881442954625` | yellow hair boy smoking | أصفر شعر ولد يدخن تدخين | 🚬 | yes |
 | 12 | `5393512560429405087` | black hair woman in love | أسود شعر امرأة حب | 😌 | yes |
@@ -89,7 +89,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 17 | `5357430475751181980` | BLOX FRUITS Fruit Notifier badge | روبلوكس فاكهة شارة توثيق | 🧭 | no |
 | 18 | `5355292904887704101` | BLOX FRUITS Dark Blade badge | روبلوكس غامق شارة توثيق | 🗡️ | no |
 | 19 | `5357478356046596827` | BLOX FRUITS 2x Mastery badge | روبلوكس شارة توثيق | ⚔️ | no |
-| 20 | `5357204624895923292` | BLOX FRUITS 2x Money badge | روبلوكس فلوس مال شارة توثيق | 💸 | no |
+| 20 | `5357204624895923292` | BLOX FRUITS 2x Money badge | روبلوكس فلوس مال أرباح سحب شارة توثيق | 💸 | no |
 
 ## AlaaFadel, picture 4
 
@@ -140,7 +140,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5357148657177088120` | green verified badge star | أخضر توثيق موثق شارة نجمة نجوم | ✅ | no |
 | 15 | `5357053867248869433` | red verified badge star | أحمر توثيق موثق شارة نجمة نجوم | ✅ | no |
 | 16 | `5357364333254823507` | purple verified badge star | بنفسجي توثيق موثق شارة نجمة نجوم | ❤️ | no |
-| 17 | `5357107386836340975` | green check mark in circle | أخضر صح علامة دائرة | ❤️ | no |
+| 17 | `5357107386836340975` | green check mark in circle | أخضر صح موافق قبول تأكيد علامة دائرة | ❤️ | no |
 | 18 | `5357407635115102718` | blue TON coin | أزرق تون عملة | 💰 | no |
 | 19 | `5357523556282420540` | orange bitcoin coin | برتقالي بيتكوين عملة | 💵 | no |
 | 20 | `5357330445962861858` | red Asiacell logo square | أحمر آسياسيل شعار شعارات مربع | 💰 | no |
@@ -152,12 +152,12 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5357533078224918412` | red Vodafone logo square | أحمر فودافون شعار شعارات مربع | 💵 | no |
-| 2 | `5357296782009193673` | black Zain Cash logo | أسود زين كاش نقد شعار شعارات | 💵 | no |
+| 2 | `5357296782009193673` | black Zain Cash logo | أسود زين كاش نقد سحب شعار شعارات | 💵 | no |
 | 3 | `5357254841653547939` | blue PayPal logo | أزرق بايبال شعار شعارات | 💰 | no |
 | 4 | `5357567025646424400` | black yellow Binance logo | أسود أصفر بايننس شعار شعارات | 💵 | no |
 | 5 | `5357515198276064593` | blue Al Rajhi Bank logo | أزرق الراجحي راجحي بنك مصرف شعار شعارات | 💸 | no |
 | 6 | `5357577595560939067` | purple letters iu logo | بنفسجي شعار شعارات | 💶 | no |
-| 7 | `5357289849931976059` | green dripping dollar with crown | أخضر دولار تاج | 💰 | no |
+| 7 | `5357289849931976059` | green dripping dollar with crown | أخضر دولار رصيد تاج كراون ملك | 💰 | no |
 | 8 | `5357247918166265448` | blue spirit fox cube fruit | أزرق روح مكعب فاكهة | 🍎 | no |
 | 9 | `5357260867492663006` | green horned dragon cube fruit | أخضر بقرون تنين مكعب فاكهة | 🍌 | no |
 | 10 | `5357464882734191002` | yellow leopard cube fruit | أصفر نمر مكعب فاكهة | 🍇 | no |
@@ -271,7 +271,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 10 | `5332331275283896917` | fire heart | نار قلب قلوب | 🤎 | yes |
 | 11 | `5330240742902242088` | fire skull and bones | نار جمجمة | ☠️ | yes |
 | 12 | `5332281105770911541` | fire devil face | نار شيطان وجه وجوه | 😈 | yes |
-| 13 | `5330420689147041356` | fire dollar sign | نار دولار علامة لافتة | 💵 | yes |
+| 13 | `5330420689147041356` | fire dollar sign | نار دولار رصيد علامة لافتة | 💵 | yes |
 | 14 | `5332457830790239877` | fire word NO | نار كلمة لا | 🔤 | yes |
 | 15 | `5332694878625239369` | fire question mark | نار سؤال استفهام علامة | ❓ | yes |
 | 16 | `5332385366102018703` | fire hashtag | نار هاشتاك | 🔤 | yes |

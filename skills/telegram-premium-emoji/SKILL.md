@@ -11,7 +11,7 @@ license: MIT
 ## Steps
 
 1. List the buttons and messages that need an icon.
-2. For common buttons (back, home, pay, cart, settings, support and 70 in all), open https://omarjihad.github.io/telegram-premium-emoji/roles.md and take every ID from one style.
+2. For common buttons (back, home, pay, cart, settings, support and 76 in all), open https://omarjihad.github.io/telegram-premium-emoji/roles.md and take every ID from one style.
 3. For anything else, search: `curl "https://telegram-emoji.omerjihad230.workers.dev/search?q=gold+crown&color=yellow&animated=true&limit=5"`. The query can be Arabic. If the MCP server https://telegram-emoji.omerjihad230.workers.dev/mcp is connected, use its tools instead.
 4. Compare the `look` text with what the user wants. If you can view images, open the `sheet` picture and find the `number`.
 5. Put the ID in the code as a string, with its `emoji` value as the fallback.

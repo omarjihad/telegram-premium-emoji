@@ -34,7 +34,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 16 | `5895646833501279501` | pink gold heart brooch | وردي ذهبي قلب قلوب | 💖 | yes |
 | 17 | `5900273638560503862` | red ice cream cone | أحمر ثلج | 🍦 | yes |
 | 18 | `5906766555370232803` | red ice cream in gold bowl | أحمر ثلج ذهبي | 🍧 | yes |
-| 19 | `5913268573215660720` | blue 1 MILLION trophy | أزرق كأس جائزة | 🏆 | yes |
+| 19 | `5913268573215660720` | blue 1 MILLION trophy | أزرق كأس جائزة مسابقة بطولة | 🏆 | yes |
 | 20 | `5922356217207854950` | gold pendant necklace face | ذهبي قلادة وجه وجوه | 🥇 | yes |
 
 ## Tyler_Emojis, picture 2
@@ -60,7 +60,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 15 | `6048380874183942064` | black diamond with yellow star | أسود ألماسة أصفر نجمة نجوم | ✨ | yes |
 | 16 | `6050732862699740110` | black MRKT logo | أسود شعار شعارات | 🏆 | yes |
 | 17 | `6048779966840054384` | dark grey MRKT button | غامق رمادي زر | 🕺 | yes |
-| 18 | `6048426379362443459` | black yellow money printer | أسود أصفر فلوس مال | 🤑 | yes |
+| 18 | `6048426379362443459` | black yellow money printer | أسود أصفر فلوس مال أرباح سحب | 🤑 | yes |
 | 19 | `6048652706959072146` | black MRKT brick | أسود طابوق | 🧱 | yes |
 | 20 | `6037237190692445535` | three men in car | سيارة سيارات | 🕺 | yes |
 
@@ -79,8 +79,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 7 | `5773739735902068288` | green MRKT brick | أخضر طابوق | 🧼 | yes |
 | 8 | `5776006271748545679` | yellow MRKT hanging banner | أصفر بانر لافتة | 💛 | yes |
 | 9 | `5917951444777967212` | scale with frog and bitcoin | ميزان ضفدع ضفادع بيتكوين | ⚖️ | yes |
-| 10 | `5918027976800213150` | scale with man and dollar | ميزان رجل دولار | ⚖️ | yes |
-| 11 | `5922287162723672188` | purple orange hooded dog toy | بنفسجي برتقالي كلب كلاب | 🐶 | yes |
+| 10 | `5918027976800213150` | scale with man and dollar | ميزان رجل دولار رصيد | ⚖️ | yes |
+| 11 | `5922287162723672188` | purple orange hooded dog toy | بنفسجي برتقالي كلب كلاب لعبة | 🐶 | yes |
 | 12 | `6014614949404351746` | shiny purple candy | لامع بنفسجي حلويات | 🍬 | yes |
 | 13 | `6019617667181190094` | astronaut in space bowl | رائد فضاء | 🧘 | yes |
 | 14 | `6026205051796593823` | gold silver wristwatch | ذهبي فضي ساعة يد | 👩‍🚀 | yes |
@@ -103,7 +103,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `6048463019728445543` | yellow frog in battery | أصفر ضفدع ضفادع بطارية شحن | 👑 | yes |
 | 5 | `6048655159385400290` | yellow frog on red heart | أصفر ضفدع ضفادع أحمر قلب قلوب | 🤑 | yes |
 | 6 | `6048559235585810900` | yellow frog riding MRKT rocket | أصفر ضفدع ضفادع صاروخ | 🕺 | yes |
-| 7 | `6048572176322273549` | yellow frog shocked on red | أصفر ضفدع ضفادع مصدوم أحمر | 🏆 | yes |
+| 7 | `6048572176322273549` | yellow frog shocked on red | أصفر ضفدع ضفادع مصدوم صدمة أحمر | 🏆 | yes |
 | 8 | `6048816912148734412` | yellow MRKT truck car | أصفر شاحنة توصيل سيارة سيارات التوصيل | 👑 | yes |
 | 9 | `6051137105021639978` | yellow birthday frog with cake | أصفر عيد ميلاد ضفدع ضفادع كيك | 🎂 | yes |
 | 10 | `5902292131455705435` | black diamond with sparkle | أسود ألماسة لمعة بريق | 💎 | yes |

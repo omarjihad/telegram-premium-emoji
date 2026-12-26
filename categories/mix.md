@@ -16,11 +16,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5913364548554854682` | black and silver heart | أسود فضي قلب قلوب | 🖤 | yes |
 | 3 | `5913764311225864335` | pink heart maze | وردي قلب قلوب | 💗 | yes |
 | 4 | `5913753646822068907` | pink heart with sparkles | وردي قلب قلوب لمعة بريق | 💖 | yes |
-| 5 | `5913508056297115807` | two red hearts | أحمر | 💞 | yes |
+| 5 | `5913508056297115807` | two red hearts | أحمر قلوب قلب | 💞 | yes |
 | 6 | `5913413103160136433` | light grey heart | فاتح رمادي قلب قلوب | ❤️ | yes |
 | 7 | `5916005137398108340` | black melting heart red inside | أسود قلب قلوب أحمر | 🖤 | yes |
 | 8 | `5913448455035949334` | black heart with orange fire | أسود قلب قلوب برتقالي نار | 🖤 | yes |
-| 9 | `5915740979729535606` | two red hearts tilted | أحمر | 💞 | yes |
+| 9 | `5915740979729535606` | two red hearts tilted | أحمر قلوب قلب | 💞 | yes |
 | 10 | `5969892232340181782` | hands holding red heart | يد أيادي شايل أحمر قلب قلوب | ❤️ | yes |
 | 11 | `5970078187244228978` | orange blue heart circle | برتقالي أزرق قلب قلوب دائرة | 💜 | yes |
 | 12 | `5913352630020608263` | purple broken heart | بنفسجي مكسور قلب قلوب | 💜 | yes |
@@ -48,13 +48,13 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 7 | `5913273744356283222` | black glitch verified badge | أسود توثيق موثق شارة | ☑️ | yes |
 | 8 | `5969686726745002775` | star outline | نجمة نجوم | ☑️ | yes |
 | 9 | `5913446058444198736` | gold pixel star | ذهبي بكسل نجمة نجوم | ☑️ | yes |
-| 10 | `5915881184641947433` | purple blue verified badge black check | بنفسجي أزرق توثيق موثق شارة أسود صح | ☑️ | yes |
-| 11 | `5915954031582253964` | orange pink verified badge black check | برتقالي وردي توثيق موثق شارة أسود صح | ☑️ | yes |
-| 12 | `5915612959639343994` | green red verified badge black check | أخضر أحمر توثيق موثق شارة أسود صح | ☑️ | yes |
-| 13 | `5915620205249172312` | dark purple verified badge black check | غامق بنفسجي توثيق موثق شارة أسود صح | ☑️ | yes |
-| 14 | `5915512981390627309` | dark red verified badge black check | غامق أحمر توثيق موثق شارة أسود صح | ☑️ | yes |
-| 15 | `5931372504613393084` | many laughing emoji faces | ضحك يضحك إيموجي | ⚡️ | yes |
-| 16 | `5931578040273342586` | many laughing emoji faces small | ضحك يضحك إيموجي | ⚡️ | yes |
+| 10 | `5915881184641947433` | purple blue verified badge black check | بنفسجي أزرق توثيق موثق شارة أسود صح موافق قبول تأكيد | ☑️ | yes |
+| 11 | `5915954031582253964` | orange pink verified badge black check | برتقالي وردي توثيق موثق شارة أسود صح موافق قبول تأكيد | ☑️ | yes |
+| 12 | `5915612959639343994` | green red verified badge black check | أخضر أحمر توثيق موثق شارة أسود صح موافق قبول تأكيد | ☑️ | yes |
+| 13 | `5915620205249172312` | dark purple verified badge black check | غامق بنفسجي توثيق موثق شارة أسود صح موافق قبول تأكيد | ☑️ | yes |
+| 14 | `5915512981390627309` | dark red verified badge black check | غامق أحمر توثيق موثق شارة أسود صح موافق قبول تأكيد | ☑️ | yes |
+| 15 | `5931372504613393084` | many laughing emoji faces | ضحك يضحك هههه ضحكة إيموجي | ⚡️ | yes |
+| 16 | `5931578040273342586` | many laughing emoji faces small | ضحك يضحك هههه ضحكة إيموجي | ⚡️ | yes |
 | 17 | `5931489078615740875` | no clowns sign | لا علامة لافتة | ⚡️ | yes |
 | 18 | `5958822078688793240` | lightning bolt Iran flag colors | برق إيران علم أعلام | ⚡️ | yes |
 | 19 | `5915951441716973724` | dark red lightning bolt | غامق أحمر برق | ⚡️ | yes |
@@ -103,7 +103,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5958605483488055761` | Telegram shield logo | تليجرام تلكرام درع شعار شعارات | 🐈‍⬛️ | yes |
 | 9 | `5929300264497453950` | smiling white cat meme | مبتسم يبتسم أبيض قطة بزونة قطط | 🐈‍⬛️ | yes |
 | 10 | `5929421975280686705` | cat with open mouth meme | قطة بزونة قطط مفتوح حلك فم | 🐈‍⬛️ | yes |
-| 11 | `5931604492976919205` | grey cat holding head shocked | رمادي قطة بزونة قطط شايل راس مصدوم | 🫱‍🫲 | yes |
+| 11 | `5931604492976919205` | grey cat holding head shocked | رمادي قطة بزونة قطط شايل راس مصدوم صدمة | 🫱‍🫲 | yes |
 | 12 | `5929210886228022616` | old scientist with white hair | قديم أبيض شعر | 🧠 | yes |
 | 13 | `5931432200363840018` | cartoon portrait of man in suit | كرتون صورة شخص رجل | 🧠 | yes |
 | 14 | `5931281283802993509` | cartoon portrait of blond older man | كرتون صورة شخص رجل | 🧑‍🍳 | yes |
@@ -150,20 +150,20 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 1 | `5934007771992166535` | black deer head | أسود غزال راس | 🦌 | yes |
 | 2 | `5931586617323033782` | black deer jumping | أسود غزال | 🦌 | yes |
 | 3 | `5934016520840548513` | brown marmot standing | بني واقف | 🐿 | yes |
-| 4 | `5931793617566830931` | brown otter in water | بني ماء | 🦦 | yes |
+| 4 | `5931793617566830931` | brown otter in water | بني ماء ماي | 🦦 | yes |
 | 5 | `5931569188345747285` | white grey wolf circle logo | أبيض رمادي ذئب دائرة شعار شعارات | 🐺 | yes |
 | 6 | `5934005740472636774` | muscular dog meme | عضلات قوة كلب كلاب | 🐕‍🦺 | yes |
 | 7 | `5931247976331614682` | dog meme with pixel sunglasses | كلب كلاب بكسل نظارة شمسية | 🐕‍🦺 | yes |
 | 8 | `5931593510745543120` | dog meme shiba | كلب كلاب شيبا | 🐕‍🦺 | yes |
-| 9 | `5931765335207187475` | soldier aiming rifle | جندي بندقية سلاح | 🔫 | yes |
-| 10 | `5931793742120882882` | soldier with backpack from behind | جندي | 🔫 | yes |
+| 9 | `5931765335207187475` | soldier aiming rifle | جندي جيش عسكري بندقية سلاح | 🔫 | yes |
+| 10 | `5931793742120882882` | soldier with backpack from behind | جندي جيش عسكري | 🔫 | yes |
 | 11 | `5931258335792730971` | bald warrior with red face paint | محارب أحمر وجه وجوه صبغ رسم | 👨‍🎤 | yes |
 | 12 | `5931309995659366593` | warrior face with red paint | محارب وجه وجوه أحمر صبغ رسم | 👨‍🎤 | yes |
 | 13 | `5958337039442121702` | black Nike logo | أسود نايك شعار شعارات | 😍 | yes |
 | 14 | `5933495159055454161` | red Jordan logo | أحمر شعار شعارات | 😍 | yes |
 | 15 | `5933636721177530300` | white face with black hat and sunglasses | أبيض وجه وجوه أسود قبعة نظارة شمسية | 🧪 | yes |
-| 16 | `5931315952779006206` | green chemical elements Br Ba | أخضر | 🧪 | yes |
-| 17 | `5931606782194487211` | chemical molecule structure |  | 🧪 | yes |
+| 16 | `5931315952779006206` | green chemical elements Br Ba | أخضر كيمياء كيميائي | 🧪 | yes |
+| 17 | `5931606782194487211` | chemical molecule structure | كيمياء كيميائي جزيء ذرة | 🧪 | yes |
 | 18 | `5953807274873983232` | orange shield adult site logo (not for general use) | برتقالي درع شعار شعارات | 😈 | yes |
 | 19 | `5952027096829137959` | black and orange adult site logo (not for general use) | أسود برتقالي شعار شعارات | 😈 | yes |
 | 20 | `5933673653601309219` | green sound bars circle | أخضر صوت دائرة | 🎵 | yes |
@@ -190,10 +190,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5962840643364459451` | red heart wrapped in barbed wire | أحمر قلب قلوب | ❤️ | yes |
 | 15 | `5960861462304919633` | yellow TOP sign with trophies | أصفر الأفضل أفضل توب علامة لافتة | 🏆 | yes |
 | 16 | `5960661243814481760` | black label with adult word CUM (not for general use) | أسود ليبل علامة كلمة | 💦 | yes |
-| 17 | `5958429991124341920` | purple gold royal crown | بنفسجي ذهبي ملكي تاج | 🤴 | yes |
-| 18 | `5960876898417382176` | red white royal crown | أحمر أبيض ملكي تاج | 🤴 | yes |
-| 19 | `5960906185799373190` | red gold royal crown | أحمر ذهبي ملكي تاج | 🤴 | yes |
-| 20 | `5960615867485000189` | skull with gold crown | جمجمة ذهبي تاج | 💀 | yes |
+| 17 | `5958429991124341920` | purple gold royal crown | بنفسجي ذهبي ملكي تاج كراون ملك | 🤴 | yes |
+| 18 | `5960876898417382176` | red white royal crown | أحمر أبيض ملكي تاج كراون ملك | 🤴 | yes |
+| 19 | `5960906185799373190` | red gold royal crown | أحمر ذهبي ملكي تاج كراون ملك | 🤴 | yes |
+| 20 | `5960615867485000189` | skull with gold crown | جمجمة ذهبي تاج كراون ملك | 💀 | yes |
 
 ## Patriot_Pack, picture 8
 
@@ -201,9 +201,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5960765323756965837` | ornate red silver royal crown | أحمر فضي ملكي تاج | 👑 | yes |
+| 1 | `5960765323756965837` | ornate red silver royal crown | أحمر فضي ملكي تاج كراون ملك | 👑 | yes |
 | 2 | `5958331374380257713` | gold order medal with ribbon | ذهبي طلب طلبات ميدالية | 🎖 | yes |
-| 3 | `5960812061591081425` | king frog with gold crown | ملك ملوك ضفدع ضفادع ذهبي تاج | 🐸 | yes |
+| 3 | `5960812061591081425` | king frog with gold crown | ملك ملوك ضفدع ضفادع ذهبي تاج كراون | 🐸 | yes |
 | 4 | `5956201444263597935` | worker frog with helmet and wrench | عامل ضفدع ضفادع خوذة | 👁 | yes |
 | 5 | `5956194894438471038` | ancient Persian king emblem black white | ملك ملوك شعار أسود أبيض | 👁 | yes |
 | 6 | `5969901805822283934` | green neon Arabic word كفتار | أخضر نيون عربي كلمة | 🧼 | yes |
@@ -213,7 +213,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 10 | `5970055600011221236` | red digital word NOW | أحمر كلمة | ⏰ | yes |
 | 11 | `6008121482838806461` | man in orange shirt looking | رجل برتقالي تيشيرت | 🟠 | yes |
 | 12 | `6008001923834187797` | man in orange shirt gesturing | رجل برتقالي تيشيرت | 🟠 | yes |
-| 13 | `6008095352257777752` | man in tuxedo with red rose | رجل أحمر وردة | 👨‍🦳 | yes |
+| 13 | `6008095352257777752` | man in tuxedo with red rose | رجل أحمر وردة جوري | 👨‍🦳 | yes |
 | 14 | `6008018850300302465` | man in tuxedo pointing | رجل يأشر | 👨‍🦳 | yes |
 | 15 | `6008286972223689153` | man in dark coat vintage style | رجل غامق | 👨‍💼 | yes |
 | 16 | `6008237154898022434` | portrait of man with side parted hair and small mustache (not for general use) | صورة شخص رجل شعر | 👤 | yes |
@@ -232,7 +232,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `6046524331620569211` | Persian winged emblem | مجنح شعار | 👑 | yes |
 | 3 | `5929541405436286015` | old scientist white hair portrait | قديم أبيض شعر صورة شخص | 🗼 | yes |
 | 4 | `6037584511812768115` | brown marmot eating | بني ياكل | 🦫 | yes |
-| 5 | `6039788109208490319` | king frog with crown and robe | ملك ملوك ضفدع ضفادع تاج | 🐸 | yes |
+| 5 | `6039788109208490319` | king frog with crown and robe | ملك ملوك ضفدع ضفادع تاج كراون | 🐸 | yes |
 | 6 | `6039450116757131543` | frog with party hat | ضفدع ضفادع حفلة قبعة | 🐸 | yes |
 | 7 | `5818994019593622761` | purple red spinning letters on black | بنفسجي أحمر أسود | ❤️ | yes |
 | 8 | `5875481760183097070` | old bearded frog with glasses | قديم ملتحي لحية ضفدع ضفادع نظارة | 😍 | yes |
@@ -242,11 +242,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 12 | `6050927759725697441` | bone heart | قلب قلوب | ❤️ | yes |
 | 13 | `6050812332479617331` | red heart drawn on paper | أحمر قلب قلوب ورقة | ❤️ | yes |
 | 14 | `6050749643136964549` | red broken heart purple outline | أحمر مكسور قلب قلوب بنفسجي | 💔 | yes |
-| 15 | `6048334351098189482` | two pink hearts | وردي | 💕 | yes |
+| 15 | `6048334351098189482` | two pink hearts | وردي قلوب قلب | 💕 | yes |
 | 16 | `6051044204879026156` | pink heart in spider web | وردي قلب قلوب عنكبوت | ❤️ | yes |
-| 17 | `6048613425188181785` | pink dotted heart | وردي قلب قلوب | ❤️ | yes |
-| 18 | `6050841117350434865` | two dotted hearts |  | 💕 | yes |
-| 19 | `6051004622460425918` | broken dotted heart | مكسور قلب قلوب | 💔 | yes |
+| 17 | `6048613425188181785` | pink dotted heart | وردي منقط قلب قلوب | ❤️ | yes |
+| 18 | `6050841117350434865` | two dotted hearts | منقط قلوب قلب | 💕 | yes |
+| 19 | `6051004622460425918` | broken dotted heart | مكسور منقط قلب قلوب | 💔 | yes |
 | 20 | `6051074080671537093` | cyan burning heart | سمائي يحترق قلب قلوب | 🩵 | yes |
 
 ## Patriot_Pack, picture 10
@@ -266,14 +266,14 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `6050874300267763921` | white cigar red band | أبيض سيجار أحمر | 🚬 | yes |
 | 10 | `6050608287173318542` | rainbow cigar smoking | قوس قزح سيجار يدخن تدخين | 🚬 | yes |
 | 11 | `6050906830350063526` | ghost white cigar | شبح أبيض سيجار | 🚬 | yes |
-| 12 | `6050706414291131468` | dark rose in glass dome with spider web | غامق وردة زجاج عنكبوت | 🌺 | yes |
-| 13 | `6050791446053656263` | golden rose in glass dome | ذهبي وردة زجاج | 🌺 | yes |
-| 14 | `6050942890895481084` | dark gold rose in glass dome | غامق ذهبي وردة زجاج | 🌺 | yes |
-| 15 | `6050881180805371897` | fire rose in glass dome | نار وردة زجاج | 🌺 | yes |
-| 16 | `6050746636659856796` | dark gold rose in glass dome | غامق ذهبي وردة زجاج | 🌺 | yes |
-| 17 | `6051031053689166178` | dark red rose in glass dome | غامق أحمر وردة زجاج | 🌺 | yes |
-| 18 | `6050750446295848547` | gold rose in chained glass dome | ذهبي وردة زجاج | 🌺 | yes |
-| 19 | `6051072117871482469` | neon rose in glass dome Telegram | نيون وردة زجاج تليجرام تلكرام | 🌺 | yes |
+| 12 | `6050706414291131468` | dark rose in glass dome with spider web | غامق وردة جوري زجاج عنكبوت | 🌺 | yes |
+| 13 | `6050791446053656263` | golden rose in glass dome | ذهبي وردة جوري زجاج | 🌺 | yes |
+| 14 | `6050942890895481084` | dark gold rose in glass dome | غامق ذهبي وردة جوري زجاج | 🌺 | yes |
+| 15 | `6050881180805371897` | fire rose in glass dome | نار وردة جوري زجاج | 🌺 | yes |
+| 16 | `6050746636659856796` | dark gold rose in glass dome | غامق ذهبي وردة جوري زجاج | 🌺 | yes |
+| 17 | `6051031053689166178` | dark red rose in glass dome | غامق أحمر وردة جوري زجاج | 🌺 | yes |
+| 18 | `6050750446295848547` | gold rose in chained glass dome | ذهبي وردة جوري زجاج | 🌺 | yes |
+| 19 | `6051072117871482469` | neon rose in glass dome Telegram | نيون وردة جوري زجاج تليجرام تلكرام | 🌺 | yes |
 
 ## Emoji_iRaQsTore_by_fStikBot, picture 1
 
@@ -290,13 +290,13 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 7 | `5852723338366950923` | purple party popper confetti | بنفسجي حفلة احتفال | 👏 | yes |
 | 8 | `5852971089260451370` | golden star | ذهبي نجمة نجوم | ⭐ | yes |
 | 9 | `5852840913096676638` | yellow Binance logo | أصفر بايننس شعار شعارات | 🤍 | yes |
-| 10 | `5852583726160025633` | green dollar sign | أخضر دولار علامة لافتة | 🤍 | yes |
+| 10 | `5852583726160025633` | green dollar sign | أخضر دولار رصيد علامة لافتة | 🤍 | yes |
 | 11 | `5854862614332447558` | blue lightning circle | أزرق برق دائرة | ⚡ | yes |
-| 12 | `5852544431504234283` | green check mark | أخضر صح علامة | ✅ | yes |
-| 13 | `5852688776765117401` | red cross mark | أحمر غلط علامة | 👎 | yes |
+| 12 | `5852544431504234283` | green check mark | أخضر صح موافق قبول تأكيد علامة | ✅ | yes |
+| 13 | `5852688776765117401` | red cross mark | أحمر غلط رفض إلغاء ممنوع علامة | 👎 | yes |
 | 14 | `5852724394928905160` | yellow sparkles | أصفر لمعة بريق | ✨ | yes |
-| 15 | `5852702108343604716` | white dollar coin outline | أبيض دولار عملة | 🪙 | yes |
-| 16 | `5852806433099225341` | blue wallet | أزرق محفظة | 👛 | yes |
+| 15 | `5852702108343604716` | white dollar coin outline | أبيض دولار رصيد عملة | 🪙 | yes |
+| 16 | `5852806433099225341` | blue wallet | أزرق محفظة رصيد | 👛 | yes |
 | 17 | `5852921662776809366` | blue Telegram logo tilted | أزرق تليجرام تلكرام شعار شعارات | 💻 | yes |
 | 18 | `5852565159016417673` | green toggle switch on | أخضر تفعيل زر | 📱 | yes |
 | 19 | `5852897782758643041` | toggle switch off | تفعيل زر | ✔ | yes |
@@ -308,8 +308,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5852804431644465571` | green check circle | أخضر صح دائرة | ☑️ | yes |
-| 2 | `5855064567989673201` | red cross circle | أحمر غلط دائرة | ❌ | yes |
+| 1 | `5852804431644465571` | green check circle | أخضر صح موافق قبول تأكيد دائرة | ☑️ | yes |
+| 2 | `5855064567989673201` | red cross circle | أحمر غلط رفض إلغاء ممنوع دائرة | ❌ | yes |
 | 3 | `5852882668768728287` | green word YES | أخضر كلمة نعم | 👍 | yes |
 | 4 | `5855067454207695266` | red word NO | أحمر كلمة لا | 🙅 | yes |
 | 5 | `5852565339405030835` | yellow word OK | أصفر كلمة أوكي | 🆗 | yes |
@@ -338,9 +338,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 1 | `5852669475182090523` | bright yellow right arrow | أصفر يمين سهم أسهم | ▶️ | yes |
 | 2 | `5852580977380956488` | bright yellow left arrow | أصفر يسار سهم أسهم | ⬅️ | yes |
 | 3 | `5855216974904171412` | green word UPD | أخضر كلمة تحديث | 🔄 | yes |
-| 4 | `5855051433979681272` | gold crown with blue gem | ذهبي تاج أزرق جوهرة | 👑 | yes |
+| 4 | `5855051433979681272` | gold crown with blue gem | ذهبي تاج كراون ملك أزرق جوهرة | 👑 | yes |
 | 5 | `5857000339814750575` | purple padlock | بنفسجي قفل | 🔓 | yes |
-| 6 | `5857192694220069451` | Zain Cash logo black | زين كاش نقد شعار شعارات أسود | 💸 | no |
+| 6 | `5857192694220069451` | Zain Cash logo black | زين كاش نقد سحب شعار شعارات أسود | 💸 | no |
 | 7 | `5857394381589321508` | red warning triangle | أحمر تحذير مثلث | ❗️ | yes |
 | 8 | `5856973290110719391` | black neon thumbs up | أسود نيون لايك إعجاب فوق | 👍 | yes |
 | 9 | `5857385387927803652` | black speed right arrow | أسود سرعة يمين سهم أسهم | ▶️ | yes |
@@ -350,11 +350,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `5857329716561712904` | nearly invisible grey frog | رمادي ضفدع ضفادع | ➖ | yes |
 | 14 | `5857377626921899904` | two grey lines divider | رمادي خطوط فاصل | ➖ | yes |
 | 15 | `5857352153470867637` | pink exclamation mark | وردي تعجب علامة | ❗️ | yes |
-| 16 | `5917922762986363751` | green check circle | أخضر صح دائرة | #⃣ | yes |
-| 17 | `5918042656998430240` | dark red cross circle | غامق أحمر غلط دائرة | #⃣ | yes |
+| 16 | `5917922762986363751` | green check circle | أخضر صح موافق قبول تأكيد دائرة | #⃣ | yes |
+| 17 | `5918042656998430240` | dark red cross circle | غامق أحمر غلط رفض إلغاء ممنوع دائرة | #⃣ | yes |
 | 18 | `5918059802507875775` | Telegram shield logo | تليجرام تلكرام درع شعار شعارات | 🩵 | yes |
 | 19 | `5918112939843263052` | TikTok shield logo | تيك توك درع شعار شعارات | 🩶 | yes |
-| 20 | `5918280894539372491` | dollar and TON coin exchange | دولار تون عملة تحويل تبديل | 💵 | yes |
+| 20 | `5918280894539372491` | dollar and TON coin exchange | دولار رصيد تون عملة تحويل تبديل | 💵 | yes |
 
 ## Emoji_iRaQsTore_by_fStikBot, picture 4
 
@@ -366,7 +366,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5916008285609138612` | green Arabic riyal shield | أخضر عربي درع | 💵 | yes |
 | 3 | `5915758816728718414` | Tether USDT shield logo | تيثر درع شعار شعارات | 💵 | yes |
 | 4 | `5918044203186658009` | Binance yellow shield logo | بايننس أصفر درع شعار شعارات | 💳 | yes |
-| 5 | `5917965888752982688` | Trust wallet dark blue shield logo | ثقة محفظة غامق أزرق درع شعار شعارات | 💳 | yes |
+| 5 | `5917965888752982688` | Trust wallet dark blue shield logo | ثقة محفظة رصيد غامق أزرق درع شعار شعارات | 💳 | yes |
 | 6 | `5918121972159485094` | Binance black shield logo | بايننس أسود درع شعار شعارات | 💳 | yes |
 | 7 | `5918256683808725399` | Google Play logo | كوكل جوجل تشغيل شعار شعارات | 🛒 | yes |
 | 8 | `5917989476713371097` | toggle switch off | تفعيل زر | 👍 | yes |
@@ -374,7 +374,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 10 | `5915954581338068740` | purple dot button | بنفسجي نقطة زر | 🟣 | yes |
 | 11 | `5918075981649679952` | red dot button | أحمر نقطة زر | 🔴 | yes |
 | 12 | `5917790551008091872` | yellow bell | أصفر جرس تنبيه إشعارات | 🛎 | yes |
-| 13 | `5918220984040560357` | orange crown with pink gem | برتقالي تاج وردي جوهرة | 👑 | yes |
+| 13 | `5918220984040560357` | orange crown with pink gem | برتقالي تاج كراون ملك وردي جوهرة | 👑 | yes |
 | 14 | `5915674450686123137` | teal percent sign | تركوازي بالمية نسبة علامة لافتة | 🛍 | yes |
 | 15 | `5917922449453750255` | red exclamation mark | أحمر تعجب علامة | ❗ | yes |
 | 16 | `5918060820415125361` | red 100 percent | أحمر بالمية نسبة | 💯 | yes |
@@ -402,7 +402,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 11 | `5943003589583574304` | football player celebrating | كرة قدم لاعب لاعبين | 🔥 | yes |
 | 12 | `5942924532120559360` | purple heart gift with gold ribbon | بنفسجي قلب قلوب هدية هدايا ذهبي | 💝 | yes |
 | 13 | `5947367134622389288` | red Vodafone logo | أحمر فودافون شعار شعارات | 🇪🇬 | no |
-| 14 | `5944775370967357165` | red check circle timer | أحمر صح دائرة مؤقت | ✅ | yes |
+| 14 | `5944775370967357165` | red check circle timer | أحمر صح موافق قبول تأكيد دائرة مؤقت | ✅ | yes |
 | 15 | `5945206916396357400` | blue chain link | أزرق سلسلة رابط | 🔗 | yes |
 | 16 | `5944999654159554016` | burning red heart | يحترق أحمر قلب قلوب | ❤️‍🔥 | yes |
 | 17 | `5944875005618690817` | YouTube shield logo | يوتيوب درع شعار شعارات | 📹 | yes |
@@ -428,7 +428,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 10 | `5951511090868263327` | nearly invisible grey frog | رمادي ضفدع ضفادع | 👈 | yes |
 | 11 | `5956391732789646927` | yellow chat bubbles | أصفر دردشة محادثة | 💭 | yes |
 | 12 | `5958685305455254372` | orange fire flame | برتقالي نار لهب | 🔥 | yes |
-| 13 | `5958532907130689334` | gold dollar sign | ذهبي دولار علامة لافتة | 🤑 | yes |
+| 13 | `5958532907130689334` | gold dollar sign | ذهبي دولار رصيد علامة لافتة | 🤑 | yes |
 | 14 | `5958446556813203771` | gold word BOSS | ذهبي كلمة بوس مدير | 🔥 | yes |
 | 15 | `5958595106847070339` | word HOT with fire | كلمة حار نار | 🔥 | yes |
 | 16 | `5958665123403930193` | gold ornament border part 1 | ذهبي زخرفة إطار | ⚡ | yes |
@@ -454,15 +454,15 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 9 | `5958395506831922299` | bearded man in white shirt | ملتحي لحية رجل أبيض تيشيرت | 😘 | yes |
 | 10 | `5958468237808113324` | shirtless man dancing | رجل يركص رقص | 💃 | yes |
 | 11 | `5958752556053174359` | bearded man looking down | ملتحي لحية رجل جوه أسفل | 😂 | yes |
-| 12 | `5958758637726864945` | gold crown border part 1 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 13 | `5958313670525065814` | gold crown border part 2 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 14 | `5958282665156155184` | gold crown border part 3 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 15 | `5958393024340825346` | gold crown border part 4 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 16 | `5958520168257689864` | gold crown border part 5 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 17 | `5958428994691929843` | gold crown border part 6 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 18 | `5958494411338816195` | gold crown border part 7 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 19 | `5958556868753233765` | gold crown border part 8 | ذهبي تاج إطار زخرفة | ⚡ | yes |
-| 20 | `5963130317433739204` | two pink hearts | وردي | 💕 | yes |
+| 12 | `5958758637726864945` | gold crown border part 1 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 13 | `5958313670525065814` | gold crown border part 2 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 14 | `5958282665156155184` | gold crown border part 3 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 15 | `5958393024340825346` | gold crown border part 4 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 16 | `5958520168257689864` | gold crown border part 5 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 17 | `5958428994691929843` | gold crown border part 6 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 18 | `5958494411338816195` | gold crown border part 7 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 19 | `5958556868753233765` | gold crown border part 8 | ذهبي تاج كراون ملك إطار زخرفة | ⚡ | yes |
+| 20 | `5963130317433739204` | two pink hearts | وردي قلوب قلب | 💕 | yes |
 
 ## Emoji_iRaQsTore_by_fStikBot, picture 8
 
@@ -486,7 +486,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5962799304304237006` | cyan line part 2 | سمائي خط | ⚡ | yes |
 | 15 | `5962781063578130250` | cyan line part 4 | سمائي خط | ⚡ | yes |
 | 16 | `5963142137183736673` | white round smirking face | أبيض ابتسامة خبيثة وجه وجوه | 😊 | yes |
-| 17 | `5963192688948811454` | purple shield with check mark | بنفسجي درع صح علامة | 🛡 | yes |
+| 17 | `5963192688948811454` | purple shield with check mark | بنفسجي درع صح موافق قبول تأكيد علامة | 🛡 | yes |
 | 18 | `5965357077588088002` | heart in speech bubble | قلب قلوب كلام فقاعة | 👍 | yes |
 | 19 | `5963132172859611053` | red bookmark | أحمر حفظ علامة | 🔖 | yes |
 | 20 | `5963231884820355829` | bearded man eating | ملتحي لحية رجل ياكل | ☕️ | yes |
@@ -513,7 +513,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5962929484762978659` | blue right arrow | أزرق يمين سهم أسهم | ➡️ | yes |
 | 15 | `5963044022950828818` | orange word TOP | برتقالي كلمة الأفضل أفضل توب | 🔝 | yes |
 | 16 | `5967446613537331933` | red rune symbol | أحمر | 🔥 | no |
-| 17 | `5971819826547529785` | red Vodafone badge with check | أحمر فودافون شارة توثيق صح | 🔴 | no |
+| 17 | `5971819826547529785` | red Vodafone badge with check | أحمر فودافون شارة توثيق صح موافق قبول تأكيد | 🔴 | no |
 | 18 | `5969872797613168990` | gold UC game coins | ذهبي لعبة ألعاب عملات | 💰 | yes |
 | 19 | `5969696910112463071` | black white ID logo | أسود أبيض شعار شعارات | 🆔 | no |
 | 20 | `5971945935377274460` | red neon up arrows | أحمر نيون فوق | ⤴️ | yes |
@@ -528,14 +528,14 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5969941877867158169` | Palestine flag | فلسطين علم أعلام | 🇵🇸 | yes |
 | 3 | `5978929663869720531` | finger heart hand with pink heart | إصبع قلب قلوب يد وردي | 🫰 | yes |
 | 4 | `5989921296929003564` | QR code (not for general use) | باركود | ℹ️ | no |
-| 5 | `5989970482894476668` | PAYMENT METHODS banner part 1 wallet | دفع طرق بانر لافتة محفظة | 👛 | yes |
+| 5 | `5989970482894476668` | PAYMENT METHODS banner part 1 wallet | دفع طرق بانر لافتة محفظة رصيد | 👛 | yes |
 | 6 | `5992476394448231424` | PAYMENT METHODS banner part 2 | دفع طرق بانر لافتة | 🔤 | yes |
 | 7 | `5992141807905937664` | PAYMENT METHODS banner part 3 | دفع طرق بانر لافتة | 🔤 | yes |
 | 8 | `5989892765461256426` | PAYMENT METHODS banner part 4 | دفع طرق بانر لافتة | 🔤 | yes |
 | 9 | `5990121420930160893` | PAYMENT METHODS banner part 5 | دفع طرق بانر لافتة | 🔤 | yes |
 | 10 | `5992160289150211754` | PAYMENT METHODS banner part 6 | دفع طرق بانر لافتة | 🔤 | yes |
 | 11 | `5994687258928617105` | pink orange double right arrow | وردي برتقالي مزدوج يمين سهم أسهم | ➡️ | yes |
-| 12 | `5994658804770282221` | pink orange check mark | وردي برتقالي صح علامة | ✔️ | yes |
+| 12 | `5994658804770282221` | pink orange check mark | وردي برتقالي صح موافق قبول تأكيد علامة | ✔️ | yes |
 | 13 | `5992200296770574364` | green chart going up | أخضر مخطط إحصائيات فوق | 📈 | yes |
 | 14 | `5994338554828822909` | red chart going down | أحمر مخطط إحصائيات جوه أسفل | 📉 | yes |
 | 15 | `5994611603079700779` | hand flipping gold coin | يد ذهبي عملة | 🪙 | yes |
@@ -557,7 +557,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 6 | `5289898724976240966` | orange verified badge | برتقالي توثيق موثق شارة | ⭐️ | yes |
 | 7 | `5291929991104179314` | gold eye triangle | ذهبي عين مثلث | ⭐️ | yes |
 | 8 | `5289873693906841494` | gold CWDINFO logo | ذهبي شعار شعارات | ⭐️ | yes |
-| 9 | `5291845148320214624` | gold ticket CWD | ذهبي | ⭐️ | yes |
+| 9 | `5291845148320214624` | gold ticket CWD | ذهبي تذكرة مسابقة | ⭐️ | yes |
 | 10 | `5292054476436285520` | orange label VIP | برتقالي ليبل علامة في آي بي | ⭐️ | yes |
 | 11 | `5289596393638341532` | red label SCAM | أحمر ليبل علامة نصب احتيال | ⭐️ | yes |
 | 12 | `5289776777969806231` | green label TOP in Russian | أخضر ليبل علامة الأفضل أفضل توب روسي | ⭐️ | yes |
@@ -592,8 +592,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5291909169102728531` | red exclamation mark | أحمر تعجب علامة | ⭐️ | yes |
 | 15 | `5289767629689467506` | smartphone with gold wallpaper | ذهبي | ⭐️ | yes |
 | 16 | `5289886235211344606` | two purple blue stars | بنفسجي أزرق نجوم | ⭐️ | yes |
-| 17 | `5292179202286563408` | gold hexagon crown | ذهبي سداسي تاج | ⭐️ | yes |
-| 18 | `5291745088467119634` | orange laughing flame skull | برتقالي ضحك يضحك لهب جمجمة | ⭐️ | yes |
+| 17 | `5292179202286563408` | gold hexagon crown | ذهبي سداسي تاج كراون ملك | ⭐️ | yes |
+| 18 | `5291745088467119634` | orange laughing flame skull | برتقالي ضحك يضحك هههه ضحكة لهب جمجمة | ⭐️ | yes |
 | 19 | `5292288887161366055` | gold winged star badge | ذهبي مجنح نجمة نجوم شارة توثيق | ⭐️ | yes |
 | 20 | `5289558177019341804` | colorful hexagon petals | ملون سداسي | ⭐️ | yes |
 
@@ -622,7 +622,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 17 | `5291736451287886298` | orange angel with halo | برتقالي ملاك | ⭐️ | yes |
 | 18 | `5292079679304378894` | grey ball sphere | رمادي كرة | ⭐️ | yes |
 | 19 | `5291855756889436325` | pink dice cube | وردي زار نرد مكعب | ⭐️ | yes |
-| 20 | `5291747433519262993` | green check circle | أخضر صح دائرة | ⭐️ | yes |
+| 20 | `5291747433519262993` | green check circle | أخضر صح موافق قبول تأكيد دائرة | ⭐️ | yes |
 
 ## ucuccVip, picture 4
 
@@ -719,7 +719,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 6 | `5292129896062002227` | chat sorting bubble with icons | دردشة محادثة فقاعة | ⭐️ | yes |
 | 7 | `5292186684119591112` | blue gears settings | أزرق إعدادات تروس اعدادات | ⭐️ | yes |
 | 8 | `5289606877653511635` | orange bitcoin coin | برتقالي بيتكوين عملة | ⭐️ | yes |
-| 9 | `5292252487313533574` | 1000 at-sign counter |  | ⭐️ | yes |
+| 9 | `5292252487313533574` | 1000 at-sign counter | عداد | ⭐️ | yes |
 | 10 | `5292280868457426548` | yellow Snapchat logo | أصفر سناب شعار شعارات | ⭐️ | yes |
 
 ## CenterOfEmoji22890889, picture 1
@@ -744,7 +744,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 14 | `5895654525787705071` | Apple Photos flower logo | أبل تفاحة وردة زهرة شعار شعارات | 🖼️ | yes |
 | 15 | `5895501169685433852` | Safari compass logo | شعار شعارات | 🧭 | yes |
 | 16 | `5895577117592128901` | iPhone settings gear logo | آيفون إعدادات اعدادات ترس شعار شعارات | ⚙️ | yes |
-| 17 | `5895217654599257520` | purple blue premium star | بنفسجي أزرق بريميوم مميز نجمة نجوم | ⭐️ | yes |
+| 17 | `5895217654599257520` | purple blue premium star | بنفسجي أزرق بريميوم مميز اشتراك نجمة نجوم | ⭐️ | yes |
 | 18 | `5895512031657725404` | many falling purple stars | بنفسجي نجوم | ✨ | yes |
 | 19 | `5895666298293063443` | dark star with sparkles | غامق نجمة نجوم لمعة بريق | ⭐️ | yes |
 | 20 | `5895674952652164342` | purple star with sparkles | بنفسجي نجمة نجوم لمعة بريق | ⭐️ | yes |
@@ -782,10 +782,10 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5895576786879647172` | grey shield check mark | رمادي درع صح علامة | 🛡 | yes |
+| 1 | `5895576786879647172` | grey shield check mark | رمادي درع صح موافق قبول تأكيد علامة | 🛡 | yes |
 | 2 | `5895685239098838464` | blue padlock with shield | أزرق قفل درع | 🔐 | yes |
 | 3 | `5895394134805450291` | white battery charging lightning | أبيض بطارية شحن برق | 🔋 | yes |
-| 4 | `5895284342556462599` | red battery empty | أحمر بطارية شحن | 🔋 | yes |
+| 4 | `5895284342556462599` | red battery empty | أحمر بطارية شحن فارغ | 🔋 | yes |
 | 5 | `5895681313498729745` | orange battery low | برتقالي بطارية شحن | 🔋 | yes |
 | 6 | `5895280133488513531` | yellow battery half | أصفر بطارية شحن | 🔋 | yes |
 | 7 | `5895396247929359598` | green battery almost full | أخضر بطارية شحن | 🔋 | yes |
@@ -799,7 +799,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 15 | `5895664374147715079` | orange circuit network | برتقالي شبكة | 🫥 | yes |
 | 16 | `5895682417305325765` | purple brain line drawing | بنفسجي دماغ خط | 🧠 | yes |
 | 17 | `5895704875689316106` | blue gears settings | أزرق إعدادات تروس اعدادات | ⚙️ | yes |
-| 18 | `5895409390529286271` | coffee cup with orange tea | قهوة كأس برتقالي شاي | ☕️ | yes |
+| 18 | `5895409390529286271` | coffee cup with orange tea | قهوة كأس كوب استكان برتقالي شاي جاي | ☕️ | yes |
 | 19 | `5895425908973506277` | light blue dot loading | فاتح أزرق نقطة تحميل انتظار | 🤔 | yes |
 | 20 | `5895682004988464287` | sky blue dot loading | سما أزرق نقطة تحميل انتظار | 🤔 | yes |
 
@@ -839,11 +839,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 1 | `5895557811714133547` | purple blue gradient verified badge | بنفسجي أزرق توثيق موثق شارة | 🧡 | yes |
 | 2 | `5895465280938709039` | sky blue star | سما أزرق نجمة نجوم | ⭐️ | yes |
 | 3 | `5895565366561606879` | sky blue star | سما أزرق نجمة نجوم | ⭐️ | yes |
-| 4 | `5895229289665662952` | purple blue check mark | بنفسجي أزرق صح علامة | ☑️ | yes |
+| 4 | `5895229289665662952` | purple blue check mark | بنفسجي أزرق صح موافق قبول تأكيد علامة | ☑️ | yes |
 | 5 | `5895627677947138311` | white blue star | أبيض أزرق نجمة نجوم | 🤍 | yes |
 | 6 | `5895362317687723000` | white red star | أبيض أحمر نجمة نجوم | 🤍 | yes |
-| 7 | `5895544351286628104` | pink blue premium star | وردي أزرق بريميوم مميز نجمة نجوم | 🤍 | yes |
-| 8 | `5895591338228846213` | large pink blue premium star | وردي أزرق بريميوم مميز نجمة نجوم | 🤍 | yes |
+| 7 | `5895544351286628104` | pink blue premium star | وردي أزرق بريميوم مميز اشتراك نجمة نجوم | 🤍 | yes |
+| 8 | `5895591338228846213` | large pink blue premium star | وردي أزرق بريميوم مميز اشتراك نجمة نجوم | 🤍 | yes |
 | 9 | `5895284252362149161` | Uzbekistan flag verified badge | أوزبكستان علم أعلام توثيق موثق شارة | ✅ | yes |
 | 10 | `5895325492638125139` | green label SOQQA | أخضر ليبل علامة | 💸 | yes |
 | 11 | `5895717395518984341` | Uzbekistan flag Apple logo | أوزبكستان علم أعلام أبل تفاحة شعار شعارات | 🍎 | yes |
@@ -873,7 +873,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 8 | `5895593395518181007` | red YouTube logo | أحمر يوتيوب شعار شعارات | ▶️ | yes |
 | 9 | `5895458739703517004` | green square | أخضر مربع | ✅ | yes |
 | 10 | `5895567170447871570` | orange fleur-de-lis | برتقالي | ⚜️ | yes |
-| 11 | `5895592506459950634` | gold hexagon crown | ذهبي سداسي تاج | 👑 | yes |
+| 11 | `5895592506459950634` | gold hexagon crown | ذهبي سداسي تاج كراون ملك | 👑 | yes |
 | 12 | `5895704205674418525` | two purple blue stars | بنفسجي أزرق نجوم | 🤩 | yes |
 | 13 | `5895755491878899321` | Uzbekistan flag star | أوزبكستان علم أعلام نجمة نجوم | 🤩 | yes |
 | 14 | `5895665142946859880` | blue verified badge | أزرق توثيق موثق شارة | ✅ | yes |
@@ -905,8 +905,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `5895578414672252671` | purple star on black circle | بنفسجي نجمة نجوم أسود دائرة | ⭐️ | yes |
 | 14 | `5895347444215975839` | purple gift icon circle with star | بنفسجي هدية هدايا أيقونة أيقونات دائرة نجمة نجوم | 🎁 | yes |
 | 15 | `5895488357797990890` | purple flag with star | بنفسجي علم أعلام نجمة نجوم | ⭐️ | yes |
-| 16 | `5895671830210940904` | green check circle | أخضر صح دائرة | 😄 | yes |
-| 17 | `5895714560840568825` | red cross circle | أحمر غلط دائرة | ❌ | yes |
+| 16 | `5895671830210940904` | green check circle | أخضر صح موافق قبول تأكيد دائرة | 😄 | yes |
+| 17 | `5895714560840568825` | red cross circle | أحمر غلط رفض إلغاء ممنوع دائرة | ❌ | yes |
 | 18 | `5895638385300606573` | blue lightning circle | أزرق برق دائرة | ⚡ | yes |
 | 19 | `5895304150945633173` | blue and green circles overlapping | أزرق أخضر | 🔵 | yes |
 | 20 | `5895651600914975891` | purple sparkly star | بنفسجي نجمة نجوم | ⭐ | yes |
@@ -951,7 +951,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 16 | `5895646833501279501` | pink gold heart brooch | وردي ذهبي قلب قلوب | 💖 | yes |
 | 17 | `5900273638560503862` | red ice cream cone | أحمر ثلج | 🍦 | yes |
 | 18 | `5906766555370232803` | red ice cream in gold bowl | أحمر ثلج ذهبي | 🍧 | yes |
-| 19 | `5913268573215660720` | blue 1 MILLION trophy | أزرق كأس جائزة | 🏆 | yes |
+| 19 | `5913268573215660720` | blue 1 MILLION trophy | أزرق كأس جائزة مسابقة بطولة | 🏆 | yes |
 | 20 | `5922356217207854950` | gold pendant necklace face | ذهبي قلادة وجه وجوه | 🥇 | yes |
 
 ## Tyler_Emojis, picture 2
@@ -977,7 +977,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 15 | `6048380874183942064` | black diamond with yellow star | أسود ألماسة أصفر نجمة نجوم | ✨ | yes |
 | 16 | `6050732862699740110` | black MRKT logo | أسود شعار شعارات | 🏆 | yes |
 | 17 | `6048779966840054384` | dark grey MRKT button | غامق رمادي زر | 🕺 | yes |
-| 18 | `6048426379362443459` | black yellow money printer | أسود أصفر فلوس مال | 🤑 | yes |
+| 18 | `6048426379362443459` | black yellow money printer | أسود أصفر فلوس مال أرباح سحب | 🤑 | yes |
 | 19 | `6048652706959072146` | black MRKT brick | أسود طابوق | 🧱 | yes |
 | 20 | `6037237190692445535` | three men in car | سيارة سيارات | 🕺 | yes |
 
@@ -996,8 +996,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 7 | `5773739735902068288` | green MRKT brick | أخضر طابوق | 🧼 | yes |
 | 8 | `5776006271748545679` | yellow MRKT hanging banner | أصفر بانر لافتة | 💛 | yes |
 | 9 | `5917951444777967212` | scale with frog and bitcoin | ميزان ضفدع ضفادع بيتكوين | ⚖️ | yes |
-| 10 | `5918027976800213150` | scale with man and dollar | ميزان رجل دولار | ⚖️ | yes |
-| 11 | `5922287162723672188` | purple orange hooded dog toy | بنفسجي برتقالي كلب كلاب | 🐶 | yes |
+| 10 | `5918027976800213150` | scale with man and dollar | ميزان رجل دولار رصيد | ⚖️ | yes |
+| 11 | `5922287162723672188` | purple orange hooded dog toy | بنفسجي برتقالي كلب كلاب لعبة | 🐶 | yes |
 | 12 | `6014614949404351746` | shiny purple candy | لامع بنفسجي حلويات | 🍬 | yes |
 | 13 | `6019617667181190094` | astronaut in space bowl | رائد فضاء | 🧘 | yes |
 | 14 | `6026205051796593823` | gold silver wristwatch | ذهبي فضي ساعة يد | 👩‍🚀 | yes |
@@ -1020,7 +1020,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `6048463019728445543` | yellow frog in battery | أصفر ضفدع ضفادع بطارية شحن | 👑 | yes |
 | 5 | `6048655159385400290` | yellow frog on red heart | أصفر ضفدع ضفادع أحمر قلب قلوب | 🤑 | yes |
 | 6 | `6048559235585810900` | yellow frog riding MRKT rocket | أصفر ضفدع ضفادع صاروخ | 🕺 | yes |
-| 7 | `6048572176322273549` | yellow frog shocked on red | أصفر ضفدع ضفادع مصدوم أحمر | 🏆 | yes |
+| 7 | `6048572176322273549` | yellow frog shocked on red | أصفر ضفدع ضفادع مصدوم صدمة أحمر | 🏆 | yes |
 | 8 | `6048816912148734412` | yellow MRKT truck car | أصفر شاحنة توصيل سيارة سيارات التوصيل | 👑 | yes |
 | 9 | `6051137105021639978` | yellow birthday frog with cake | أصفر عيد ميلاد ضفدع ضفادع كيك | 🎂 | yes |
 | 10 | `5902292131455705435` | black diamond with sparkle | أسود ألماسة لمعة بريق | 💎 | yes |
@@ -1035,17 +1035,17 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5429349728892522445` | galaxy dark blue hooded dog toy | مجرة غامق أزرق كلب كلاب | 🐶 | yes |
-| 2 | `5427328491513224187` | purple orange hooded dog toy | بنفسجي برتقالي كلب كلاب | 🐶 | yes |
-| 3 | `5429245339712391471` | black white hooded dog toy | أسود أبيض كلب كلاب | 🐶 | yes |
-| 4 | `5429382220320116815` | red hooded dog toy | أحمر كلب كلاب | 🐶 | yes |
-| 5 | `5429446125138512793` | Arab scarf hooded dog toy | وشاح كلب كلاب | 🐶 | yes |
-| 6 | `5258071376635398741` | black hooded dog toy red scarf | أسود كلب كلاب أحمر وشاح | 🧸 | yes |
+| 1 | `5429349728892522445` | galaxy dark blue hooded dog toy | مجرة غامق أزرق كلب كلاب لعبة | 🐶 | yes |
+| 2 | `5427328491513224187` | purple orange hooded dog toy | بنفسجي برتقالي كلب كلاب لعبة | 🐶 | yes |
+| 3 | `5429245339712391471` | black white hooded dog toy | أسود أبيض كلب كلاب لعبة | 🐶 | yes |
+| 4 | `5429382220320116815` | red hooded dog toy | أحمر كلب كلاب لعبة | 🐶 | yes |
+| 5 | `5429446125138512793` | Arab scarf hooded dog toy | وشاح كلب كلاب لعبة | 🐶 | yes |
+| 6 | `5258071376635398741` | black hooded dog toy red scarf | أسود كلب كلاب لعبة أحمر وشاح | 🧸 | yes |
 | 7 | `5445398243561219330` | blue star badge | أزرق نجمة نجوم شارة توثيق | ⭐️ | yes |
-| 8 | `5426939487735289331` | light purple blue hooded dog toy | فاتح بنفسجي أزرق كلب كلاب | 🐶 | yes |
-| 9 | `5429615157871414036` | pink cat costume hooded dog toy | وردي قطة بزونة قطط كلب كلاب | 🐶 | yes |
+| 8 | `5426939487735289331` | light purple blue hooded dog toy | فاتح بنفسجي أزرق كلب كلاب لعبة | 🐶 | yes |
+| 9 | `5429615157871414036` | pink cat costume hooded dog toy | وردي قطة بزونة قطط كلب كلاب لعبة | 🐶 | yes |
 | 10 | `5447657898870086204` | purple tarot cards | بنفسجي بطاقات أوراق | 🃏 | yes |
-| 11 | `5449577822265840863` | silver book with star | فضي كتاب نجمة نجوم | 🎁 | yes |
+| 11 | `5449577822265840863` | silver book with star | فضي كتاب قرآن قراءة نجمة نجوم | 🎁 | yes |
 | 12 | `5258033752721884482` | black red burning heart | أسود أحمر يحترق قلب قلوب | ❤️ | yes |
 | 13 | `5258021357446268553` | black horned cat red eyes | أسود بقرون قطة بزونة قطط أحمر عيون | 😽 | yes |
 | 14 | `5258347573097303596` | black horned cat white flames | أسود بقرون قطة بزونة قطط أبيض لهب | 😽 | yes |
@@ -1062,8 +1062,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5257977213772400201` | black calendar 2 FEB | أسود تقويم | 🗓 | yes |
-| 2 | `5258431732981465770` | black MOON SPELLS book | أسود قمر كتاب | 💀 | no |
+| 1 | `5257977213772400201` | black calendar 2 FEB | أسود تقويم يومي موعد | 🗓 | yes |
+| 2 | `5258431732981465770` | black MOON SPELLS book | أسود قمر كتاب قرآن قراءة | 💀 | no |
 | 3 | `5258417847352199367` | black burning heart | أسود يحترق قلب قلوب | 🖤 | yes |
 | 4 | `5258089552936994416` | black planet with rainbow rings | أسود كوكب قوس قزح | 🟢 | yes |
 | 5 | `5260337444330440694` | long hair man playing bass guitar | شعر رجل يلعب كيتار | 😂 | yes |
@@ -1077,11 +1077,11 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 13 | `5258128499700434730` | dark blue bow tie | غامق أزرق فيونكة شريط | 🎁 | yes |
 | 14 | `5258249403029818728` | black star | أسود نجمة نجوم | 🌟 | yes |
 | 15 | `5260384637431087880` | purple verified badge | بنفسجي توثيق موثق شارة | ✔️ | yes |
-| 16 | `5258421455124728392` | galaxy purple rose | مجرة بنفسجي وردة | 🌹 | yes |
+| 16 | `5258421455124728392` | galaxy purple rose | مجرة بنفسجي وردة جوري | 🌹 | yes |
 | 17 | `5258197201997304930` | purple cigar smoking | بنفسجي سيجار يدخن تدخين | 🚬 | yes |
 | 18 | `5258494916245359398` | purple blue record player | بنفسجي أزرق تسجيل لاعب لاعبين | 🎁 | yes |
 | 19 | `5260691173541970181` | galaxy planet with ring | مجرة كوكب خاتم حلقة | 🎁 | yes |
-| 20 | `5258178411515382761` | purple classic car trophy | بنفسجي كلاسيك سيارة سيارات كأس جائزة | 🎁 | yes |
+| 20 | `5258178411515382761` | purple classic car trophy | بنفسجي كلاسيك سيارة سيارات كأس جائزة مسابقة بطولة | 🎁 | yes |
 
 ## iartash, picture 3
 
@@ -1094,19 +1094,19 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 3 | `5258334563641363972` | blue burning heart | أزرق يحترق قلب قلوب | 💙 | yes |
 | 4 | `5257956894282122445` | dark blue cigar smoking | غامق أزرق سيجار يدخن تدخين | 🚬 | yes |
 | 5 | `5258420785109830474` | dark blue space crew character | غامق أزرق فضاء | 🤍 | yes |
-| 6 | `5429229684556601716` | golden hooded dog toy | ذهبي كلب كلاب | 🐶 | yes |
+| 6 | `5429229684556601716` | golden hooded dog toy | ذهبي كلب كلاب لعبة | 🐶 | yes |
 | 7 | `5260542576263464098` | yellow duck smoking HAHA CLASSIC | أصفر بطة يدخن تدخين كلاسيك | 🤤 | yes |
 | 8 | `5258213767686163209` | dark cigar with gold ring | غامق سيجار ذهبي خاتم حلقة | 🎁 | yes |
 | 9 | `5260491208454604697` | pink blue yellow sparkles | وردي أزرق أصفر لمعة بريق | ✨ | yes |
 | 10 | `5258463794912329990` | frozen blue cigar smoking | أزرق سيجار يدخن تدخين | 🎁 | yes |
-| 11 | `5258057735819266575` | teal classic car trophy | تركوازي كلاسيك سيارة سيارات كأس جائزة | 🎁 | yes |
+| 11 | `5258057735819266575` | teal classic car trophy | تركوازي كلاسيك سيارة سيارات كأس جائزة مسابقة بطولة | 🎁 | yes |
 | 12 | `5258111865292099953` | frozen blue CR 7 sign | أزرق علامة لافتة | ❄️ | yes |
 | 13 | `5258197459695338311` | gold luxury watch green dial | ذهبي فخم ساعة يد أخضر | 🎁 | yes |
 | 14 | `5258440017973380560` | golden cat arching | ذهبي قطة بزونة قطط | 🐈‍⬛ | yes |
 | 15 | `5260636713356660994` | golden cigar smoking | ذهبي سيجار يدخن تدخين | 🎁 | yes |
-| 16 | `5260344462307004575` | gold classic car trophy | ذهبي كلاسيك سيارة سيارات كأس جائزة | 🎁 | yes |
-| 17 | `5260264876563006996` | gold tricycle trophy | ذهبي كأس جائزة | 🎁 | yes |
-| 18 | `5258282122090681045` | gold airplane trophy | ذهبي طيارة كأس جائزة | 🎁 | yes |
+| 16 | `5260344462307004575` | gold classic car trophy | ذهبي كلاسيك سيارة سيارات كأس جائزة مسابقة بطولة | 🎁 | yes |
+| 17 | `5260264876563006996` | gold tricycle trophy | ذهبي كأس جائزة مسابقة بطولة | 🎁 | yes |
+| 18 | `5258282122090681045` | gold airplane trophy | ذهبي طيارة كأس جائزة مسابقة بطولة | 🎁 | yes |
 | 19 | `5258200264308982106` | gold wing left | ذهبي جناح يسار | 🪶 | yes |
 | 20 | `5258300895392733758` | gold wing right | ذهبي جناح يمين | 🪶 | yes |
 
@@ -1120,8 +1120,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5258108949009302950` | gold eagle flying | ذهبي نسر صقر يطير | 🖤 | no |
 | 3 | `5258259741016098410` | gold angel statue | ذهبي ملاك تمثال | 🖤 | no |
 | 4 | `5258512590035781874` | gold Santa hat | ذهبي بابا نويل قبعة | 🎁 | yes |
-| 5 | `5260625383232932661` | gold muscle arm trophy | ذهبي كأس جائزة | 🎁 | yes |
-| 6 | `5260445698981135599` | gold lion with crown | ذهبي أسد تاج | 🖤 | no |
+| 5 | `5260625383232932661` | gold muscle arm trophy | ذهبي كأس جائزة مسابقة بطولة | 🎁 | yes |
+| 6 | `5260445698981135599` | gold lion with crown | ذهبي أسد تاج كراون ملك | 🖤 | no |
 | 7 | `5262776088106403688` | angry yellow duck | عصبي غضبان زعلان أصفر بطة | 🤔 | yes |
 | 8 | `5260373762573897624` | crying yellow duck | يبكي بكاء يبجي أصفر بطة | 😢 | yes |
 | 9 | `5258249961375566684` | yellow duck with sunglasses | أصفر بطة نظارة شمسية | 😎 | yes |
@@ -1129,7 +1129,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 11 | `5260345759387127131` | green sign Arabic word تهون | أخضر علامة لافتة عربي كلمة | ⚡️ | yes |
 | 12 | `5258467355440220913` | neon green black cat | نيون أخضر أسود قطة بزونة قطط | 🐈‍⬛ | yes |
 | 13 | `5258321674444507418` | cyan burning heart | سمائي يحترق قلب قلوب | 🩵 | yes |
-| 14 | `5258090643858688257` | green eyeball | أخضر | 👁 | yes |
+| 14 | `5258090643858688257` | green eyeball | أخضر عين | 👁 | yes |
 | 15 | `5258207746142017360` | Italy flag | إيطاليا علم أعلام | 🇮🇹 | yes |
 | 16 | `5258091833564628882` | HAPPY B-DAY candle | فرحان سعيد شمعة | 🎁 | yes |
 | 17 | `5258073382385125941` | red sign Arabic word البارون | أحمر علامة لافتة عربي كلمة | ⚡️ | yes |
@@ -1144,9 +1144,9 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5258372389418338947` | red white cigarette pack | أحمر أبيض سيجارة | 🚬 | yes |
-| 2 | `5258475391324031806` | dark red metal rose | غامق أحمر وردة | 🌹 | yes |
+| 2 | `5258475391324031806` | dark red metal rose | غامق أحمر وردة جوري | 🌹 | yes |
 | 3 | `5257963143459538835` | red Wasted spray gun | أحمر مسدس سلاح | 🔥 | yes |
-| 4 | `5258032262368234182` | red lips kiss mark | أحمر شفايف بوسة علامة | 🤩 | yes |
+| 4 | `5258032262368234182` | red lips kiss mark | أحمر شفايف بوسة بوسه علامة | 🤩 | yes |
 | 5 | `5258303489552974076` | black melting heart red inside | أسود قلب قلوب أحمر | 🖤 | yes |
 | 6 | `5260576811447778838` | red number 2006 on black | أحمر رقم أرقام أسود | 🌟 | no |
 | 7 | `5260458424969233289` | black white photo man in suit smoking | أسود أبيض صورة رجل يدخن تدخين | 🫠 | yes |
@@ -1170,7 +1170,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
-| 1 | `5262933807895446582` | child face close kiss lips (not for general use) | طفل وجه وجوه بوسة شفايف | 💩 | yes |
+| 1 | `5262933807895446582` | child face close kiss lips (not for general use) | طفل وجه وجوه بوسة بوسه شفايف | 💩 | yes |
 | 2 | `5258190587747665407` | little boy smiling (not for general use) | ولد مبتسم يبتسم | 😂 | yes |
 | 3 | `5260571455623561124` | dark photo of person lying on floor (not for general use) | غامق صورة شخص | 💘 | yes |
 | 4 | `5258043218829803399` | child dancing with face covered (not for general use) | طفل يركص رقص وجه وجوه | 🥳 | yes |

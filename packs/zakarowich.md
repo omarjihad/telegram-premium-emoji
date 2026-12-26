@@ -22,7 +22,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5442756288918346705` | P2P PRIVATE blue banner part 4 | أزرق بانر لافتة | 🇦🇹 | yes |
 | 5 | `5440402530876022438` | P2P PRIVATE blue banner part 5 | أزرق بانر لافتة | 🇨🇳 | yes |
 | 6 | `5440434171900107210` | blue whale with P2P word | أزرق حوت كلمة | 🐳 | yes |
-| 7 | `5440732603407686073` | blue laughing crying face | أزرق ضحك يضحك يبكي بكاء يبجي وجه وجوه | 😂 | yes |
+| 7 | `5440732603407686073` | blue laughing crying face | أزرق ضحك يضحك هههه ضحكة يبكي بكاء يبجي وجه وجوه | 😂 | yes |
 | 8 | `5440742825429851015` | blue heart eyes face | أزرق قلب قلوب عيون وجه وجوه | 😍 | yes |
 | 9 | `5440491660037345013` | blue cool face with glasses | أزرق كول وجه وجوه نظارة | 😎 | yes |
 | 10 | `5440653906721919894` | blue exploding head face | أزرق راس وجه وجوه | 🤯 | yes |
@@ -44,8 +44,8 @@ Button: `"icon_custom_emoji_id": "ID"`
 | Number | ID | What it looks like | Arabic words | Fallback | Moves |
 |--|--|--|--|--|--|
 | 1 | `5440377392432436286` | blue exclamation mark | أزرق تعجب علامة | ❗️ | yes |
-| 2 | `5440547189669516347` | blue check mark | أزرق صح علامة تأكيد نجاح | ✅ | yes |
-| 3 | `5440681540541502133` | blue cross mark | أزرق غلط علامة إلغاء | ❌ | yes |
+| 2 | `5440547189669516347` | blue check mark | أزرق صح موافق قبول تأكيد علامة نجاح | ✅ | yes |
+| 3 | `5440681540541502133` | blue cross mark | أزرق غلط رفض إلغاء ممنوع علامة | ❌ | yes |
 | 4 | `5440455363268728434` | blue no-entry circle | أزرق دائرة خطأ | ⛔️ | yes |
 | 5 | `5440630065358459541` | blue bookmark | أزرق حفظ علامة | ⬜️ | yes |
 | 6 | `5440530555261179472` | blue eyes looking | أزرق عيون | 👀 | yes |

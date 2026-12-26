@@ -86,6 +86,7 @@ def _grade(row, forms):
 
 
 def _forms(w):
+    w = re.sub(r"([^\W\d_])\1{2,}", r"\1", w)
     o, x = [w], re.sub("^(ال|لل|بال)(?=.{2})", "", w)
     if x != w:
         o.append(x)
@@ -98,19 +99,75 @@ def _forms(w):
     return o + {"gold": ["golden"], "grey": ["gray"], "gray": ["grey"]}.get(w, [])
 
 
+@lru_cache(None)
+def _known():
+    """Every word of the list, with how many emoji have it."""
+    m = {}
+    for _, _, look, ar, tags, rest in _rows():
+        for w in dict.fromkeys((look + ar + tags + rest).split(" ")):
+            if len(w) > 2:
+                m[w] = m.get(w, 0) + 1
+    return m
+
+
+def _distance(a, b, most):
+    """Letters to change, add, remove or swap to turn a into b."""
+    if abs(len(a) - len(b)) > most:
+        return most + 1
+    p, c = None, list(range(len(b) + 1))
+    for i in range(1, len(a) + 1):
+        n = [i]
+        for j in range(1, len(b) + 1):
+            n.append(min(c[j] + 1, n[j - 1] + 1, c[j - 1] + (a[i - 1] != b[j - 1])))
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                n[j] = min(n[j], p[j - 2] + 1)
+        p, c = c, n
+    return c[-1]
+
+
+def _fix(forms):
+    """The closest word of the list for a misspelled word, or None."""
+    m = _known()
+    if any(f in m or (len(f) > 2 and any(w.startswith(f) for w in m)) for f in forms):
+        return None
+    best = None
+    for f in forms:
+        if len(f) < 4 or re.search("[0-9]", f):
+            continue
+        most = 2 if len(f) > 7 else 1
+        for w, count in m.items():
+            if f[0] in w[:2]:
+                d = _distance(f, w, most)
+                if d <= most and (best is None or (d, -count, w) < best):
+                    best = (d, -count, w)
+    return best and best[2]
+
+
 def search(query="", *, color=None, animated=None, category=None, pack=None, limit=10, unsafe=False):
-    """Return the emoji that fit best. The query can be English or Arabic."""
+    """Return the emoji that fit best. The query can be English or Arabic, and small spelling mistakes are fine."""
     colors = _NEAR.get(_norm(color), (_norm(color),)) if color else None
     words = _pad(query).split()
     words = [_forms(w) for w in ([w for w in words if w not in _STOP or (w == "a" and {"letter", "حرف"} & set(words))] or words)]
-    hits = []
+    rows = []
     for row in _rows():
         e = row[0]
-        if (not unsafe and not e.safe) or (colors and not set(colors) & set(e.colors)) or (animated is not None and e.animated != animated) or (category and e.category != category) or (pack and e.pack != pack):
-            continue
-        g = [x for x in (_grade(row, w) for w in words) if x]
+        if not ((not unsafe and not e.safe) or (colors and not set(colors) & set(e.colors)) or (animated is not None and e.animated != animated) or (category and e.category != category) or (pack and e.pack != pack)):
+            rows.append(row)
+
+    def scan():
+        grades = [[_grade(row, w) for w in words] for row in rows]
+        return grades, [max((g[i] for g in grades), default=0) for i in range(len(words))]
+
+    grades, top = scan()
+    fixes = [None if g else _fix(w) for g, w in zip(top, words)]
+    if any(fixes):
+        words = [[x] if x else w for x, w in zip(fixes, words)]
+        grades, top = scan()
+    hits = []
+    for row, all_ in zip(rows, grades):
+        g = [x for x, t in zip(all_, top) if x >= 1 or (x and t < 1)]  # the start of a word counts only if the whole word is nowhere
         if g or not words:
-            hits.append((len(g), sum(g) - len(e.look) / 100, e))
+            hits.append((len(g), sum(g) - len(row[0].look) / 100, row[0]))
     most = max((h[0] for h in hits), default=0)
     seen, out = set(), []
     for _, _, e in sorted((h for h in hits if h[0] == most), key=lambda h: -h[1]):
@@ -130,7 +187,7 @@ def get(emoji_id):
 
 
 def pick_set(buttons, pack=None):
-    """Return {button: Emoji or None}, taking every emoji from one pack where possible."""
+    """Return {button: Emoji or None}, taking every emoji from one pack where possible. If you name a pack, only that pack is used."""
     roles = _roles()
 
     def key(n):
@@ -144,7 +201,7 @@ def pick_set(buttons, pack=None):
 
     packs = [pack] if pack else ["GiftNews_icons", "NewsEmoji", "IconsInTg", "business_emojis"]
     best = max(packs, key=lambda p: sum(find(n, p) is not None for n in buttons))
-    return {n: find(n, best) or (get(roles[key(n)]["picks"][0]["id"]) if key(n) else next(iter(search(n, limit=1)), None)) for n in buttons}
+    return {n: find(n, best) or (None if pack else get(roles[key(n)]["picks"][0]["id"]) if key(n) else next(iter(search(n, limit=1)), None)) for n in buttons}
 
 
 def tag(e):

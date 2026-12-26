@@ -62,7 +62,7 @@ Button, inline or reply keyboard:
 - [emojis.jsonl](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.jsonl): one emoji per line, large. Best for a text search with a shell
 - [emojis.json](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.json): grouped by pack
 - [emojis.csv](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/emojis.csv): as a table
-- [roles.json](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/roles.json): IDs for 70 common buttons
+- [roles.json](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/roles.json): IDs for 76 common buttons
 - [packs.json](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/packs.json): the packs
 - [schema.json](https://raw.githubusercontent.com/omarjihad/telegram-premium-emoji/main/data/schema.json): the fields
 

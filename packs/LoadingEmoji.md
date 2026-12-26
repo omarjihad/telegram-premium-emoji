@@ -101,7 +101,7 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 2 | `5310291070783857885` | small blue square | أزرق مربع | 🫥 | yes |
 | 3 | `5310247214872797064` | dark blue vertical line | غامق أزرق خط | 🫥 | yes |
 | 4 | `5310189005181036109` | green snake line loading | أخضر حية ثعبان خط تحميل انتظار | 🐍 | yes |
-| 5 | `5310192647313301616` | coffee cup with orange tea | قهوة كأس برتقالي شاي | ☕️ | yes |
+| 5 | `5310192647313301616` | coffee cup with orange tea | قهوة كأس كوب استكان برتقالي شاي جاي | ☕️ | yes |
 | 6 | `5310041868191407556` | red drops loading | أحمر قطرات تحميل انتظار | 🩸 | yes |
 | 7 | `5307779382499090971` | yellow square corners loading | أصفر مربع تحميل انتظار | 🫥 | yes |
 | 8 | `5325787248363314644` | light purple circle | فاتح بنفسجي دائرة | 🫥 | yes |
@@ -130,15 +130,15 @@ Button: `"icon_custom_emoji_id": "ID"`
 | 4 | `5334694808671756040` | three blue squares loading | أزرق تحميل انتظار | 🧊 | yes |
 | 5 | `5307721370375823902` | thin wavy circle loading | دائرة تحميل انتظار | 🫥 | yes |
 | 6 | `5328272518304243616` | white circle hexagon loading | أبيض دائرة سداسي تحميل انتظار | 💠 | yes |
-| 7 | `5332533929020761310` | red check circle timer | أحمر صح دائرة مؤقت | ✅ | yes |
-| 8 | `5335043177764101699` | white dotted ring loading | أبيض خاتم حلقة تحميل انتظار | ⏲ | yes |
+| 7 | `5332533929020761310` | red check circle timer | أحمر صح موافق قبول تأكيد دائرة مؤقت | ✅ | yes |
+| 8 | `5335043177764101699` | white dotted ring loading | أبيض منقط خاتم حلقة تحميل انتظار | ⏲ | yes |
 | 9 | `5332627104041281019` | purple star sphere | بنفسجي نجمة نجوم | 🪐 | yes |
 | 10 | `5334734562889047862` | purple star sphere | بنفسجي نجمة نجوم | 🌐 | yes |
 | 11 | `5334675996714999970` | thin wavy circle loading | دائرة تحميل انتظار | 🔹 | yes |
 | 12 | `5332377841319290604` | dark spoon | غامق | 🍴 | yes |
 | 13 | `5334960765931626355` | colored squares loading | تحميل انتظار | 🎲 | yes |
 | 14 | `5332688706757206999` | red blue pendulum balls loading | أحمر أزرق تحميل انتظار | ⏳ | yes |
-| 15 | `5332498907857429304` | airplane with dotted path | طيارة | ✈️ | yes |
+| 15 | `5332498907857429304` | airplane with dotted path | طيارة منقط | ✈️ | yes |
 | 16 | `5334680648164580850` | teal circle running logo | تركوازي دائرة يركض شعار شعارات | 🫥 | yes |
 | 17 | `5334677912270415274` | teal word Loading | تركوازي كلمة تحميل انتظار | 😑 | yes |
 | 18 | `5332447767681836043` | colored dots circle loading | نقاط دائرة تحميل انتظار | 🫥 | yes |
